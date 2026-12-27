@@ -86,7 +86,9 @@
 
     mcuList.textContent = '';
     var mcu = films.filter(function (film) {
-      return Array.isArray(film.cast) && film.cast.indexOf(key) !== -1;
+      return Array.isArray(film.cast) && film.cast.some(function (credit) {
+        return credit && (credit === key || credit.id === key);
+      });
     });
     mcu.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     mcu.forEach(function (film) {

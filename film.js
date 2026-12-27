@@ -70,7 +70,9 @@
         } catch (err) {}
         if (now !== key) return;
         var fragment = document.createDocumentFragment();
-        film.cast.forEach(function (id) {
+        film.cast.forEach(function (entry) {
+          var id = entry && typeof entry === 'object' ? String(entry.id || '') : String(entry || '');
+          var roleText = entry && typeof entry === 'object' ? String(entry.role || '') : '';
           var person = cast && cast[id];
           if (!person) return;
           var item = document.createElement('li');
@@ -81,6 +83,13 @@
           name.href = './person.html#' + encodeURIComponent(id);
           name.textContent = String(person.name || '');
           item.appendChild(name);
+
+          if (roleText) {
+            var role = document.createElement('span');
+            role.className = 'film-cast-role';
+            role.textContent = 'Plays ' + roleText;
+            item.appendChild(role);
+          }
 
           var works = Array.isArray(person.other) ? person.other : [];
           var line = document.createElement('span');

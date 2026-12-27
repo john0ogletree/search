@@ -18,7 +18,7 @@ The search page builds its rows from this file in the browser with `search.js`, 
 
 `film.html` shows one film from the lineup, named in the address hash, for example `film.html#iron-man`. It shows the film's title, description, year, phase, saga, director and place in release order. A film that is not in the list shows a short message and a link back to the search page. The search page shows the same film data on each result card, and a result opens its film page.
 
-Each film page also shows its main cast under "Cast and other work". Each film in `data/mcu.json` has a `cast` array of actor ids, and the linked file `data/cast.json` holds each id with the actor's name, a short `description` and a list of their other films and TV, as `title`, `year` and `kind` (`film` or `TV`). The film page loads `data/cast.json` in the browser and shows the list.
+Each film page also shows its full cast under "Cast and other work". Each film in `data/mcu.json` has a `cast` array of `id` (from `data/cast.json`) and `role` for every cast credit on IMDb, in IMDb order. A role gives the character names, with a note for voice parts, archive footage, deleted scenes and uncredited parts. The linked file `data/cast.json` holds each id with the actor's name, a short `description` and a list of their other films and TV, as `title`, `year` and `kind` (`film` or `TV`). The film page loads `data/cast.json` in the browser and shows the list.
 
 Each name in a film's cast list opens a cast member page, `person.html`, named in the address hash, for example `person.html#robert-downey-jr`. The page shows the person's name and description, the MCU films from `data/mcu.json` that list them in `cast` (each links to its film page), other work pages from `data/works.json` that list them in `cast`, and their other films and TV from `data/cast.json`. A listed other title links to its other work page when the site has one. A person who is not in the list shows a short message and a link back to the search page. To add a person, add them to `data/cast.json`, add their id to the film's `cast` array and bump the cache name in `sw.js`.
 
@@ -32,7 +32,7 @@ Until 26 December 2026 the search also covered the pages, reviews, updates and l
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v25`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v26`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
@@ -50,10 +50,10 @@ The page is one centred column of results at every width, on phones and on deskt
 - `person.js` — builds the cast member page from `data/cast.json`, `data/mcu.json` and `data/works.json` and registers the offline worker.
 - `work.html` — the other work page; `work.js` fills it from `data/works.json` and `data/cast.json` for the title named in the address hash.
 - `work.js` — builds the other work page from `data/works.json` and `data/cast.json` and registers the offline worker.
-- `data/mcu.json` — the MCU film lineup in release order: `order`, `title`, `year`, `phase`, `director`, `description`, `cast` (ids in `data/cast.json`), `list` and the optional `saga` and `review`.
-- `data/cast.json` — the actors and actresses by id: `name`, `description` and `other`, a list of other films and TV with `title`, `year` and `kind` (`film` or `TV`). It holds the 120 MCU cast members and the actors outside the MCU lineup who appear on an other work page.
+- `data/mcu.json` — the MCU film lineup in release order: `order`, `title`, `year`, `phase`, `director`, `description`, `cast` (a list of `id` in `data/cast.json` and `role`), `list` and the optional `saga` and `review`.
+- `data/cast.json` — the actors and actresses by id: `name`, `description` and `other`, a list of other films and TV with `title`, `year` and `kind` (`film` or `TV`). It holds the 4,356 people in the MCU film cast lists and the actors outside the MCU lineup who appear on an other work page.
 - `data/works.json` — films and TV outside the MCU lineup with a page: `id`, `title`, `year`, `kind`, `director`, `runtime`, `description` and `cast` (a list of `id` and `role`).
-- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the three data files and the shared files for offline use. The cache is named `search-page-v25`.
+- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the three data files and the shared files for offline use. The cache is named `search-page-v26`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.
