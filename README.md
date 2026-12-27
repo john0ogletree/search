@@ -8,6 +8,8 @@ The site is plain static files: `index.html` (the search page), `search.js` (the
 
 The search box looks for every typed word in the title, the description, the year, the director, the phase, the saga, the cast names, the roles and the rest of the text, on the MCU films and on the other work pages. So a search for an actor or a role name lists the MCU films and other work pages that person is in. MCU results show under their saga heading and then their phase heading, in release order inside each phase: The Infinity Saga covers Phases One to Three, and The Multiverse Saga covers Phases Four to Six. Other work pages show under an "Other films and TV" heading, best match first. So "phase three" lists the Phase Three films, "multiverse saga" lists Phases Four, Five and Six, "mcu" lists all 39 films, and "mcu 2026" lists the 2026 films. The `/` key jumps to the search box, and the page keeps the query in the address bar as `?q=`, so a search link can be shared.
 
+Every page shows a notice that the site is a work in progress: a box under the title (under the back link on the film, cast and other work pages) and a line in the footer. The notice uses the `.search-wip` rule in `kernel.css`.
+
 The search runs in the browser from `data/mcu.json`, `data/works.json` and the two small cast search indexes `data/mcu-cast-search.json` and `data/work-cast-search.json`, so there is no search service, no request to another site and no cookie. The indexes hold one text per title, with each cast member's name and role. They are not the full cast lists: the search page does not load `data/mcu-cast.json` or `data/cast.json`. The search covers the MCU film lineup and the other work pages: the pages, reviews, updates and link cards from the other sites are not in the search.
 
 ## The film list
@@ -32,7 +34,7 @@ Until 26 December 2026 the search also covered the pages, reviews, updates and l
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v30`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v31`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
@@ -56,7 +58,7 @@ The page is one centred column of results at every width, on phones and on deskt
 - `data/work-cast-search.json` — the cast search index for the other work pages, keyed by work id: one text with each cast member's name and role, used by `search.js`.
 - `data/cast.json` — the actors and actresses by id: `name`, `description` and `other`, a list of other films and TV with `title`, `year` and `kind` (`film` or `TV`). It holds the 4,356 people in the MCU film cast lists and the actors outside the MCU lineup who appear on an other work page.
 - `data/works.json` — films and TV outside the MCU lineup with a page: `id`, `title`, `year`, `kind`, `director`, `runtime`, `description` and `cast` (a list of `id` and `role`).
-- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the data files and the shared files for offline use. The cache is named `search-page-v30`.
+- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the data files and the shared files for offline use. The cache is named `search-page-v31`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

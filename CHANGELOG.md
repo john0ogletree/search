@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 03:55 ET
+
+- Tell visitors that the site is a work in progress: add a notice box to the search page, the film page, the cast member page and the other work page (`.search-wip`), and add the same note to the footer of each page. Bump the cache to `search-page-v31` and update the README.
+
+## 2026-12-27
+
 ### 03:20 ET
 
 - Make the search cover the other work pages in `data/works.json`: a search for a film title, an actor or a role there now finds those pages too, under an "Other films and TV" heading. Add `data/work-cast-search.json`, a small index with each work page's cast names and roles as one text, and `search.js` loads it with `data/works.json`, so the search page does not load `data/cast.json`. Update the search hint and the lead text, keep the new file in the offline cache, bump the cache to `search-page-v30` and update the README.
