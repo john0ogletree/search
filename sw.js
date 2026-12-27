@@ -2,20 +2,19 @@
 // the browser, so the site opens with no network. The network answers first
 // when there is one, and a changed file shows on the next visit.
 
-const CACHE = 'search-page-v47';
+const CACHE = 'search-page-v48';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
-const TIP = 'https://tip.jao.life/tip.embed.js';
 const FILES = ['./', './index.html', './search.js', './data/catalog.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(FILES);
-    // Keep the shared stylesheet, helper script and tip widget too, so the
-    // page keeps its look, theme switch and tip badge offline. An opaque
-    // answer is enough; a failure here does not stop the page cache.
-    for (const url of [CSS, SITE, TIP]) {
+    // Keep the shared stylesheet and helper script too, so the page keeps
+    // its look and theme switch offline. An opaque answer is enough; a
+    // failure here does not stop the page cache.
+    for (const url of [CSS, SITE]) {
       try {
         const shared = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
         if (shared.ok || shared.type === 'opaque') await cache.put(url, shared);
@@ -42,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   // Every own file and the shared files are asked for with 'no-cache', so a
   // changed file shows on the next visit instead of waiting on the host's
   // stored copy.
-  const fresh = request.url === CSS || request.url === SITE || request.url === TIP || new URL(request.url).origin === self.location.origin;
+  const fresh = request.url === CSS || request.url === SITE || new URL(request.url).origin === self.location.origin;
   const network = fresh
     ? fetch(request, { cache: 'no-cache' })
     : fetch(request);

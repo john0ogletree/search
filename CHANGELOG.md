@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:08 ET
+
+- Remove the compact tip badge from the catalog page. Remove the `tip.jao.life` script tag, remove `https://tip.jao.life` from `script-src` and `'unsafe-inline'` from `style-src` in the content security policy, take the tip widget script out of the service worker cache, bump the cache to `search-page-v48` and update the README.
+
+## 2026-12-27
+
 ### 17:03 ET
 
 - Add paging to the catalog: show 16 cards per page in four rows of four, in one grid without the group headings (each card still shows its category). The order stays MCU films in release order, then other films and TV by year, then music by year, and search results keep the same group order with the best match first within each group. Add Previous and Next buttons under the status line, hide them when there is one page, and reset to page 1 on a new search or clear. Remove the old 60-result limit on search. Bump the cache to `search-page-v47` and update the README.
