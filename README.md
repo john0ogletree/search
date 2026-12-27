@@ -6,7 +6,7 @@ A catalog of films, TV and music with links to IMDb, where to stream, Wikipedia 
 
 The site is one static page: `index.html` (the catalog page), `search.js` (the search and filter logic), `data/catalog.json` (the catalog entries and links), `sw.js`, `manifest.webmanifest` and `404.html`. Its styles come from the shared stylesheet at [css.jao.life](https://css.jao.life), with the catalog page rules (`.search-page`) in `kernel.css`. There is no framework, no server, no build step and no `package.json`.
 
-The catalog has 104 entries: 39 MCU films, 30 other films, 8 other TV titles and 27 songs. Each entry has `id`, `title`, `year`, `kind` (`film`, `TV` or `song`), `category` (`MCU film`, `Other film`, `Other TV` or `Music`), `order` (the MCU release order, or `null`), `meta` (a short line with the phase, saga, director, runtime, artist or album) and `links`, a list of `name` and `url`. Films and TV titles link to their IMDb title page, a JustWatch search, a Wikipedia search and a YouTube trailer search. Songs link to YouTube, Spotify, Apple Music and a Wikipedia search. Songs do not have IMDb or JustWatch links because those sites do not have pages for most songs.
+The catalog has 160 entries: 39 MCU films, 56 other films, 8 other TV titles and 57 songs. Each entry has `id`, `title`, `year`, `kind` (`film`, `TV` or `song`), `category` (`MCU film`, `Other film`, `Other TV` or `Music`), `order` (the MCU release order, or `null`), `meta` (a short line with the phase, saga, director, runtime, artist or album) and `links`, a list of `name` and `url`. Films and TV titles link to their IMDb title page, a JustWatch search, a Wikipedia search and a YouTube trailer search. Songs link to YouTube, Spotify, Apple Music and a Wikipedia search. Songs do not have IMDb or JustWatch links because those sites do not have pages for most songs.
 
 ## How the page works
 
@@ -18,7 +18,7 @@ The links open other sites in a new tab. The site has no accounts, no analytics 
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v43`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v44`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
@@ -31,7 +31,7 @@ The page is one centred column of results at every width, on phones and on deskt
 - `index.html` — the catalog page.
 - `search.js` — the filter, the result cards with links, the `/` key and the offline worker registration. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta` and `links` (`name` and `url`).
-- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files for offline use. The cache is named `search-page-v43`.
+- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files for offline use. The cache is named `search-page-v44`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:20 ET
+
+- Add 26 more big films and 30 more songs to `data/catalog.json`, for 160 entries in all: 39 MCU films, 56 other films, 8 other TV titles and 57 songs. The new films are The Blues Brothers (1980), Raging Bull (1980), Airplane! (1980), The Thing (1982), Scarface (1983), Beverly Hills Cop (1984), The Karate Kid (1984), The Goonies (1985), Ferris Bueller's Day Off (1986), Platoon (1986), Predator (1987), Indiana Jones and the Last Crusade (1989), GoodFellas (1990), Home Alone (1990), Terminator 2: Judgment Day (1991), The Silence of the Lambs (1991), Reservoir Dogs (1992), Jurassic Park (1993), Schindler's List (1993), Forrest Gump (1994), The Shawshank Redemption (1994), Pulp Fiction (1994), Toy Story (1995), Titanic (1997), Saving Private Ryan (1998) and The Matrix (1999). Add 12 1980s songs and 18 1990s songs, from Tainted Love to Smooth. Each film has IMDb, JustWatch, Wikipedia and trailer links; each song has YouTube, Spotify, Apple Music and Wikipedia links. Bump the cache to `search-page-v44` and update the README.
+
+## 2026-12-27
+
 ### 16:12 ET
 
 - Rework the site into a catalog of links. Replace the film, cast, other work and music pages and their data files with one `data/catalog.json` of 104 entries: 39 MCU films, 30 other films, 8 other TV titles and 27 songs. Each entry shows its title, year, category and meta line, with outbound links: IMDb, JustWatch, Wikipedia and a trailer search for films and TV, and YouTube, Spotify, Apple Music and Wikipedia for songs. `search.js` now lists the whole catalog, filters it in the browser and shows the links. Remove `film.html`, `film.js`, `person.html`, `person.js`, `work.html`, `work.js`, `music.html`, `music.js`, `data/mcu.json`, `data/mcu-cast.json`, `data/cast.json`, `data/works.json`, `data/cast-search.json` and `data/music.json`. Update the manifest, the 404 page and the README, bump the cache to `search-page-v43`.

@@ -2079,6 +2079,708 @@
     ]
   },
   {
+    "id": "the-blues-brothers",
+    "title": "The Blues Brothers",
+    "year": "1980",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John Landis · 2h 13m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0080455/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Blues+Brothers"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Blues+Brothers+1980+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Blues+Brothers+1980+trailer"
+      }
+    ]
+  },
+  {
+    "id": "raging-bull",
+    "title": "Raging Bull",
+    "year": "1980",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Martin Scorsese · 2h 9m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0081398/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Raging+Bull"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Raging+Bull+1980+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Raging+Bull+1980+trailer"
+      }
+    ]
+  },
+  {
+    "id": "airplane",
+    "title": "Airplane!",
+    "year": "1980",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Jim Abrahams, David Zucker and Jerry Zucker · 1h 28m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0080339/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Airplane%21"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Airplane%21+1980+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Airplane%21+1980+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-thing",
+    "title": "The Thing",
+    "year": "1982",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John Carpenter · 1h 49m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0084787/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Thing"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Thing+1982+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Thing+1982+trailer"
+      }
+    ]
+  },
+  {
+    "id": "scarface",
+    "title": "Scarface",
+    "year": "1983",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Brian De Palma · 2h 50m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0086250/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Scarface"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Scarface+1983+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Scarface+1983+trailer"
+      }
+    ]
+  },
+  {
+    "id": "beverly-hills-cop",
+    "title": "Beverly Hills Cop",
+    "year": "1984",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Martin Brest · 1h 45m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0086960/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Beverly+Hills+Cop"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Beverly+Hills+Cop+1984+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Beverly+Hills+Cop+1984+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-karate-kid",
+    "title": "The Karate Kid",
+    "year": "1984",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John G. Avildsen · 2h 6m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0087538/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Karate+Kid"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Karate+Kid+1984+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Karate+Kid+1984+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-goonies",
+    "title": "The Goonies",
+    "year": "1985",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Richard Donner · 1h 54m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0089218/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Goonies"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Goonies+1985+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Goonies+1985+trailer"
+      }
+    ]
+  },
+  {
+    "id": "ferris-bueller-s-day-off",
+    "title": "Ferris Bueller's Day Off",
+    "year": "1986",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John Hughes · 1h 43m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0091042/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Ferris+Bueller%27s+Day+Off"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ferris+Bueller%27s+Day+Off+1986+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Ferris+Bueller%27s+Day+Off+1986+trailer"
+      }
+    ]
+  },
+  {
+    "id": "platoon",
+    "title": "Platoon",
+    "year": "1986",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Oliver Stone · 2h",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0091763/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Platoon"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Platoon+1986+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Platoon+1986+trailer"
+      }
+    ]
+  },
+  {
+    "id": "predator",
+    "title": "Predator",
+    "year": "1987",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John McTiernan · 1h 47m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0093773/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Predator"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Predator+1987+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Predator+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "indiana-jones-and-the-last-crusade",
+    "title": "Indiana Jones and the Last Crusade",
+    "year": "1989",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 2h 7m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0097576/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Indiana+Jones+and+the+Last+Crusade"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Indiana+Jones+and+the+Last+Crusade+1989+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Indiana+Jones+and+the+Last+Crusade+1989+trailer"
+      }
+    ]
+  },
+  {
+    "id": "goodfellas",
+    "title": "GoodFellas",
+    "year": "1990",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Martin Scorsese · 2h 25m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0099685/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=GoodFellas"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=GoodFellas+1990+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=GoodFellas+1990+trailer"
+      }
+    ]
+  },
+  {
+    "id": "home-alone",
+    "title": "Home Alone",
+    "year": "1990",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Chris Columbus · 1h 43m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0099785/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Home+Alone"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Home+Alone+1990+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Home+Alone+1990+trailer"
+      }
+    ]
+  },
+  {
+    "id": "terminator-2-judgment-day",
+    "title": "Terminator 2: Judgment Day",
+    "year": "1991",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by James Cameron · 2h 17m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0103064/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Terminator+2%3A+Judgment+Day"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Terminator+2%3A+Judgment+Day+1991+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Terminator+2%3A+Judgment+Day+1991+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-silence-of-the-lambs",
+    "title": "The Silence of the Lambs",
+    "year": "1991",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Jonathan Demme · 1h 58m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0102926/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Silence+of+the+Lambs"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Silence+of+the+Lambs+1991+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Silence+of+the+Lambs+1991+trailer"
+      }
+    ]
+  },
+  {
+    "id": "reservoir-dogs",
+    "title": "Reservoir Dogs",
+    "year": "1992",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Quentin Tarantino · 1h 39m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0105236/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Reservoir+Dogs"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Reservoir+Dogs+1992+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Reservoir+Dogs+1992+trailer"
+      }
+    ]
+  },
+  {
+    "id": "jurassic-park",
+    "title": "Jurassic Park",
+    "year": "1993",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 2h 7m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0107290/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Jurassic+Park"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Jurassic+Park+1993+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Jurassic+Park+1993+trailer"
+      }
+    ]
+  },
+  {
+    "id": "schindler-s-list",
+    "title": "Schindler's List",
+    "year": "1993",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 3h 16m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0108052/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Schindler%27s+List"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Schindler%27s+List+1993+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Schindler%27s+List+1993+trailer"
+      }
+    ]
+  },
+  {
+    "id": "forrest-gump",
+    "title": "Forrest Gump",
+    "year": "1994",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Robert Zemeckis · 2h 21m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0109830/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Forrest+Gump"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Forrest+Gump+1994+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Forrest+Gump+1994+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-shawshank-redemption",
+    "title": "The Shawshank Redemption",
+    "year": "1994",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Frank Darabont · 2h 22m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0111161/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Shawshank+Redemption"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Shawshank+Redemption+1994+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Shawshank+Redemption+1994+trailer"
+      }
+    ]
+  },
+  {
+    "id": "pulp-fiction",
+    "title": "Pulp Fiction",
+    "year": "1994",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Quentin Tarantino · 2h 34m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0110912/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Pulp+Fiction"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Pulp+Fiction+1994+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Pulp+Fiction+1994+trailer"
+      }
+    ]
+  },
+  {
+    "id": "toy-story",
+    "title": "Toy Story",
+    "year": "1995",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John Lasseter · 1h 21m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0114709/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Toy+Story"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Toy+Story+1995+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Toy+Story+1995+trailer"
+      }
+    ]
+  },
+  {
+    "id": "titanic",
+    "title": "Titanic",
+    "year": "1997",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by James Cameron · 3h 14m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0120338/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Titanic"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Titanic+1997+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Titanic+1997+trailer"
+      }
+    ]
+  },
+  {
+    "id": "saving-private-ryan",
+    "title": "Saving Private Ryan",
+    "year": "1998",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 2h 49m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0120815/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Saving+Private+Ryan"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Saving+Private+Ryan+1998+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Saving+Private+Ryan+1998+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-matrix",
+    "title": "The Matrix",
+    "year": "1999",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by The Wachowskis · 2h 16m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0133093/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Matrix"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Matrix+1999+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Matrix+1999+trailer"
+      }
+    ]
+  },
+  {
     "id": "another-one-bites-the-dust",
     "title": "Another One Bites the Dust",
     "year": "1980",
@@ -2804,6 +3506,816 @@
       {
         "name": "Wikipedia",
         "url": "https://en.wikipedia.org/w/index.php?search=Like+a+Prayer+Madonna+song"
+      }
+    ]
+  },
+  {
+    "id": "tainted-love",
+    "title": "Tainted Love",
+    "year": "1981",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Soft Cell · Non-Stop Erotic Cabaret · 2m 42s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Tainted+Love+Soft+Cell"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Tainted%20Love%20Soft%20Cell"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Tainted+Love+Soft+Cell"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Tainted+Love+Soft+Cell+song"
+      }
+    ]
+  },
+  {
+    "id": "don-t-you-want-me",
+    "title": "Don't You Want Me",
+    "year": "1981",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By The Human League · Dare · 3m 57s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Don%27t+You+Want+Me+The+Human+League"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Don%27t%20You%20Want%20Me%20The%20Human%20League"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Don%27t+You+Want+Me+The+Human+League"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Don%27t+You+Want+Me+The+Human+League+song"
+      }
+    ]
+  },
+  {
+    "id": "come-on-eileen",
+    "title": "Come On Eileen",
+    "year": "1982",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Dexys Midnight Runners · Too-Rye-Ay · 4m 12s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Come+On+Eileen+Dexys+Midnight+Runners"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Come%20On%20Eileen%20Dexys%20Midnight%20Runners"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Come+On+Eileen+Dexys+Midnight+Runners"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Come+On+Eileen+Dexys+Midnight+Runners+song"
+      }
+    ]
+  },
+  {
+    "id": "when-doves-cry",
+    "title": "When Doves Cry",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Prince · Purple Rain · 5m 52s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=When+Doves+Cry+Prince"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/When%20Doves%20Cry%20Prince"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=When+Doves+Cry+Prince"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=When+Doves+Cry+Prince+song"
+      }
+    ]
+  },
+  {
+    "id": "like-a-virgin",
+    "title": "Like a Virgin",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Madonna · Like a Virgin · 3m 38s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Like+a+Virgin+Madonna"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Like%20a%20Virgin%20Madonna"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Like+a+Virgin+Madonna"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Like+a+Virgin+Madonna+song"
+      }
+    ]
+  },
+  {
+    "id": "dancing-in-the-dark",
+    "title": "Dancing in the Dark",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Bruce Springsteen · Born in the U.S.A. · 4m 2s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Dancing+in+the+Dark+Bruce+Springsteen"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Dancing%20in%20the%20Dark%20Bruce%20Springsteen"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Dancing+in+the+Dark+Bruce+Springsteen"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Dancing+in+the+Dark+Bruce+Springsteen+song"
+      }
+    ]
+  },
+  {
+    "id": "wake-me-up-before-you-go-go",
+    "title": "Wake Me Up Before You Go-Go",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Wham! · Make It Big · 3m 51s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Wake+Me+Up+Before+You+Go-Go+Wham%21"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Wake%20Me%20Up%20Before%20You%20Go-Go%20Wham%21"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Wake+Me+Up+Before+You+Go-Go+Wham%21"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Wake+Me+Up+Before+You+Go-Go+Wham%21+song"
+      }
+    ]
+  },
+  {
+    "id": "the-power-of-love",
+    "title": "The Power of Love",
+    "year": "1985",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Huey Lewis and the News · Back to the Future soundtrack · 3m 53s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=The+Power+of+Love+Huey+Lewis+and+the+News"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/The%20Power%20of%20Love%20Huey%20Lewis%20and%20the%20News"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=The+Power+of+Love+Huey+Lewis+and+the+News"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Power+of+Love+Huey+Lewis+and+the+News+song"
+      }
+    ]
+  },
+  {
+    "id": "welcome-to-the-jungle",
+    "title": "Welcome to the Jungle",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Guns N' Roses · Appetite for Destruction · 4m 31s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Welcome+to+the+Jungle+Guns+N%27+Roses"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Welcome%20to%20the%20Jungle%20Guns%20N%27%20Roses"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Welcome+to+the+Jungle+Guns+N%27+Roses"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Welcome+to+the+Jungle+Guns+N%27+Roses+song"
+      }
+    ]
+  },
+  {
+    "id": "faith",
+    "title": "Faith",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By George Michael · Faith · 3m 16s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Faith+George+Michael"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Faith%20George%20Michael"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Faith+George+Michael"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Faith+George+Michael+song"
+      }
+    ]
+  },
+  {
+    "id": "i-still-haven-t-found-what-i-m-looking-for",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By U2 · The Joshua Tree · 4m 37s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=I+Still+Haven%27t+Found+What+I%27m+Looking+For+U2"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/I%20Still%20Haven%27t%20Found%20What%20I%27m%20Looking%20For%20U2"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=I+Still+Haven%27t+Found+What+I%27m+Looking+For+U2"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=I+Still+Haven%27t+Found+What+I%27m+Looking+For+U2+song"
+      }
+    ]
+  },
+  {
+    "id": "free-fallin",
+    "title": "Free Fallin'",
+    "year": "1989",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Tom Petty · Full Moon Fever · 4m 14s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Free+Fallin%27+Tom+Petty"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Free%20Fallin%27%20Tom%20Petty"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Free+Fallin%27+Tom+Petty"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Free+Fallin%27+Tom+Petty+song"
+      }
+    ]
+  },
+  {
+    "id": "nothing-else-matters",
+    "title": "Nothing Else Matters",
+    "year": "1991",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Metallica · Metallica · 6m 28s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Nothing+Else+Matters+Metallica"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Nothing%20Else%20Matters%20Metallica"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Nothing+Else+Matters+Metallica"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Nothing+Else+Matters+Metallica+song"
+      }
+    ]
+  },
+  {
+    "id": "losing-my-religion",
+    "title": "Losing My Religion",
+    "year": "1991",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By R.E.M. · Out of Time · 4m 29s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Losing+My+Religion+R.E.M."
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Losing%20My%20Religion%20R.E.M."
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Losing+My+Religion+R.E.M."
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Losing+My+Religion+R.E.M.+song"
+      }
+    ]
+  },
+  {
+    "id": "november-rain",
+    "title": "November Rain",
+    "year": "1991",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Guns N' Roses · Use Your Illusion I · 8m 57s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=November+Rain+Guns+N%27+Roses"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/November%20Rain%20Guns%20N%27%20Roses"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=November+Rain+Guns+N%27+Roses"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=November+Rain+Guns+N%27+Roses+song"
+      }
+    ]
+  },
+  {
+    "id": "smells-like-teen-spirit",
+    "title": "Smells Like Teen Spirit",
+    "year": "1991",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Nirvana · Nevermind · 5m 1s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Smells+Like+Teen+Spirit+Nirvana"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Smells%20Like%20Teen%20Spirit%20Nirvana"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Smells+Like+Teen+Spirit+Nirvana"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Smells+Like+Teen+Spirit+Nirvana+song"
+      }
+    ]
+  },
+  {
+    "id": "i-will-always-love-you",
+    "title": "I Will Always Love You",
+    "year": "1992",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Whitney Houston · The Bodyguard soundtrack · 4m 31s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=I+Will+Always+Love+You+Whitney+Houston"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/I%20Will%20Always%20Love%20You%20Whitney%20Houston"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=I+Will+Always+Love+You+Whitney+Houston"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=I+Will+Always+Love+You+Whitney+Houston+song"
+      }
+    ]
+  },
+  {
+    "id": "creep",
+    "title": "Creep",
+    "year": "1992",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Radiohead · Pablo Honey · 3m 58s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Creep+Radiohead"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Creep%20Radiohead"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Creep+Radiohead"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Creep+Radiohead+song"
+      }
+    ]
+  },
+  {
+    "id": "zombie",
+    "title": "Zombie",
+    "year": "1994",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By The Cranberries · No Need to Argue · 5m 6s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Zombie+The+Cranberries"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Zombie%20The%20Cranberries"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Zombie+The+Cranberries"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Zombie+The+Cranberries+song"
+      }
+    ]
+  },
+  {
+    "id": "ironic",
+    "title": "Ironic",
+    "year": "1995",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Alanis Morissette · Jagged Little Pill · 3m 48s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Ironic+Alanis+Morissette"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Ironic%20Alanis%20Morissette"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Ironic+Alanis+Morissette"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ironic+Alanis+Morissette+song"
+      }
+    ]
+  },
+  {
+    "id": "gangsta-s-paradise",
+    "title": "Gangsta's Paradise",
+    "year": "1995",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Coolio · Gangsta's Paradise · 4m 1s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Gangsta%27s+Paradise+Coolio"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Gangsta%27s%20Paradise%20Coolio"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Gangsta%27s+Paradise+Coolio"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Gangsta%27s+Paradise+Coolio+song"
+      }
+    ]
+  },
+  {
+    "id": "wonderwall",
+    "title": "Wonderwall",
+    "year": "1995",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Oasis · (What's the Story) Morning Glory? · 4m 18s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Wonderwall+Oasis"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Wonderwall%20Oasis"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Wonderwall+Oasis"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Wonderwall+Oasis+song"
+      }
+    ]
+  },
+  {
+    "id": "wannabe",
+    "title": "Wannabe",
+    "year": "1996",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Spice Girls · Spice · 2m 52s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Wannabe+Spice+Girls"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Wannabe%20Spice%20Girls"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Wannabe+Spice+Girls"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Wannabe+Spice+Girls+song"
+      }
+    ]
+  },
+  {
+    "id": "killing-me-softly-with-his-song",
+    "title": "Killing Me Softly with His Song",
+    "year": "1996",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Fugees · The Score · 4m 58s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Killing+Me+Softly+with+His+Song+Fugees"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Killing%20Me%20Softly%20with%20His%20Song%20Fugees"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Killing+Me+Softly+with+His+Song+Fugees"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Killing+Me+Softly+with+His+Song+Fugees+song"
+      }
+    ]
+  },
+  {
+    "id": "bitter-sweet-symphony",
+    "title": "Bitter Sweet Symphony",
+    "year": "1997",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By The Verve · Urban Hymns · 5m 58s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Bitter+Sweet+Symphony+The+Verve"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Bitter%20Sweet%20Symphony%20The%20Verve"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Bitter+Sweet+Symphony+The+Verve"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Bitter+Sweet+Symphony+The+Verve+song"
+      }
+    ]
+  },
+  {
+    "id": "i-don-t-want-to-miss-a-thing",
+    "title": "I Don't Want to Miss a Thing",
+    "year": "1998",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Aerosmith · Armageddon soundtrack · 4m 59s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=I+Don%27t+Want+to+Miss+a+Thing+Aerosmith"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/I%20Don%27t%20Want%20to%20Miss%20a%20Thing%20Aerosmith"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=I+Don%27t+Want+to+Miss+a+Thing+Aerosmith"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=I+Don%27t+Want+to+Miss+a+Thing+Aerosmith+song"
+      }
+    ]
+  },
+  {
+    "id": "baby-one-more-time",
+    "title": "...Baby One More Time",
+    "year": "1998",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Britney Spears · ...Baby One More Time · 3m 31s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=...Baby+One+More+Time+Britney+Spears"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/...Baby%20One%20More%20Time%20Britney%20Spears"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=...Baby+One+More+Time+Britney+Spears"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=...Baby+One+More+Time+Britney+Spears+song"
+      }
+    ]
+  },
+  {
+    "id": "i-want-it-that-way",
+    "title": "I Want It That Way",
+    "year": "1999",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Backstreet Boys · Millennium · 3m 33s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=I+Want+It+That+Way+Backstreet+Boys"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/I%20Want%20It%20That%20Way%20Backstreet%20Boys"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=I+Want+It+That+Way+Backstreet+Boys"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=I+Want+It+That+Way+Backstreet+Boys+song"
+      }
+    ]
+  },
+  {
+    "id": "livin-la-vida-loca",
+    "title": "Livin' la Vida Loca",
+    "year": "1999",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Ricky Martin · Ricky Martin · 4m 3s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Livin%27+la+Vida+Loca+Ricky+Martin"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Livin%27%20la%20Vida%20Loca%20Ricky%20Martin"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Livin%27+la+Vida+Loca+Ricky+Martin"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Livin%27+la+Vida+Loca+Ricky+Martin+song"
+      }
+    ]
+  },
+  {
+    "id": "smooth",
+    "title": "Smooth",
+    "year": "1999",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Santana and Rob Thomas · Supernatural · 4m 58s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Smooth+Santana+and+Rob+Thomas"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Smooth%20Santana%20and%20Rob%20Thomas"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Smooth+Santana+and+Rob+Thomas"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Smooth+Santana+and+Rob+Thomas+song"
       }
     ]
   }
