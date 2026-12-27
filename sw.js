@@ -2,10 +2,10 @@
 // the browser, so the site opens with no network. The network answers first
 // when there is one, and a changed file shows on the next visit.
 
-const CACHE = 'search-page-v39';
+const CACHE = 'search-page-v40';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
-const FILES = ['./', './index.html', './search.js', './film.html', './film.js', './person.html', './person.js', './work.html', './work.js', './data/mcu.json', './data/mcu-cast-search.json', './data/work-cast-search.json', './data/mcu-cast.json', './data/cast.json', './data/works.json'];
+const FILES = ['./', './index.html', './search.js', './film.html', './film.js', './person.html', './person.js', './work.html', './work.js', './data/mcu.json', './data/cast-search.json', './data/mcu-cast.json', './data/cast.json', './data/works.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {

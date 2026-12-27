@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 15:41 ET
+
+- Combine the two cast search indexes `data/mcu-cast-search.json` and `data/work-cast-search.json` into one file `data/cast-search.json`, keyed by film slug or work id, with 77 entries in all. Update `search.js` to load the one index, remove the two old files, update the offline file list, bump the cache to `search-page-v40` and update the README. Keep `data/cast.json` separate.
+
+## 2026-12-27
+
 ### 15:36 ET
 
 - Add 14 other work pages for big 1980s films from IMDb cast lists: Star Wars: Episode V - The Empire Strikes Back (1980), The Shining (1980), E.T. the Extra-Terrestrial (1982), Blade Runner (1982), Star Wars: Episode VI - Return of the Jedi (1983), The Terminator (1984), Ghostbusters (1984), The Breakfast Club (1985), Aliens (1986), Top Gun (1986), The Princess Bride (1987), Full Metal Jacket (1987), Die Hard (1988) and Batman (1989), with each director, runtime, description and credited cast in IMDb order with roles. Add 550 new people to `data/cast.json`, add the new titles and roles to the other films and TV and descriptions of 24 cast members already on the site, add the titles to `data/work-cast-search.json`, bump the cache to `search-page-v39` and update the README.

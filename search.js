@@ -1,7 +1,7 @@
 // Searches the MCU film lineup from data/mcu.json and the other work pages
-// from data/works.json, with cast names and roles from the small indexes
-// data/mcu-cast-search.json and data/work-cast-search.json. The page loads
-// these files once and searches them in the browser: no request leaves the
+// from data/works.json, with cast names and roles from the small index
+// data/cast-search.json. The page loads these files once and searches them in
+// the browser: no request leaves the
 // site, and there are no cookies. MCU films that match show under their saga
 // and phase headings, in release order, and other work pages show under their
 // own heading.
@@ -58,23 +58,19 @@
       if (!response.ok) throw new Error('bad status ' + response.status);
       return response.json();
     });
-    // The cast indexes and the work list are small; when they fail, the film
+    // The cast index and the work list are small; when they fail, the film
     // search still works.
-    var castPromise = fetch('./data/mcu-cast-search.json', { cache: 'no-cache' })
+    var castPromise = fetch('./data/cast-search.json', { cache: 'no-cache' })
       .then(function (response) { return response.ok ? response.json() : {}; })
       .catch(function () { return {}; });
     var worksPromise = fetch('./data/works.json', { cache: 'no-cache' })
       .then(function (response) { return response.ok ? response.json() : []; })
       .catch(function () { return []; });
-    var workCastPromise = fetch('./data/work-cast-search.json', { cache: 'no-cache' })
-      .then(function (response) { return response.ok ? response.json() : {}; })
-      .catch(function () { return {}; });
-    Promise.all([filmsPromise, castPromise, worksPromise, workCastPromise])
+    Promise.all([filmsPromise, worksPromise, castPromise])
       .then(function (results) {
         var films = Array.isArray(results[0]) ? results[0] : [];
-        var castText = results[1] && typeof results[1] === 'object' ? results[1] : {};
-        var works = Array.isArray(results[2]) ? results[2] : [];
-        var workCast = results[3] && typeof results[3] === 'object' ? results[3] : {};
+        var works = Array.isArray(results[1]) ? results[1] : [];
+        var castText = results[2] && typeof results[2] === 'object' ? results[2] : {};
         items = films.map(function (film) {
           var title = String(film.title || '');
           var year = String(film.year || '');
@@ -113,7 +109,7 @@
           var text = site + ' ' + title + ' ' + year + ' ' + kind + ' '
             + String(work.description || '') + ' directed by ' + director
             + ' runtime ' + runtime + ' other work page outside the MCU film lineup';
-          var cast = workCast[String(work.id || '')];
+          var cast = castText[String(work.id || '')];
           if (typeof cast === 'string' && cast) text += ' Cast: ' + cast;
           var name = title + ' (' + year + ')';
           return {
