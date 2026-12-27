@@ -180,5 +180,96 @@
         "role": "Captain Tanner"
       }
     ]
+  },
+  {
+    "id": "fellowship-of-the-ring",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": "2001",
+    "kind": "film",
+    "director": "Peter Jackson",
+    "runtime": "2h 58m",
+    "description": "A young hobbit named Frodo Baggins inherits a gold ring with great power. He and eight companions set out to destroy the ring and save Middle-earth from the Dark Lord Sauron.",
+    "cast": [
+      {
+        "id": "elijah-wood",
+        "role": "Frodo"
+      },
+      {
+        "id": "ian-mckellen",
+        "role": "Gandalf"
+      },
+      {
+        "id": "orlando-bloom",
+        "role": "Legolas"
+      },
+      {
+        "id": "sean-astin",
+        "role": "Sam"
+      },
+      {
+        "id": "sean-bean",
+        "role": "Boromir"
+      },
+      {
+        "id": "billy-boyd",
+        "role": "Pippin"
+      },
+      {
+        "id": "andy-serkis",
+        "role": "Gollum"
+      },
+      {
+        "id": "viggo-mortensen",
+        "role": "Aragorn"
+      },
+      {
+        "id": "cate-blanchett",
+        "role": "Galadriel"
+      },
+      {
+        "id": "ian-holm",
+        "role": "Bilbo"
+      },
+      {
+        "id": "christopher-lee",
+        "role": "Saruman"
+      },
+      {
+        "id": "john-rhys-davies",
+        "role": "Gimli"
+      },
+      {
+        "id": "dominic-monaghan",
+        "role": "Merry"
+      },
+      {
+        "id": "liv-tyler",
+        "role": "Arwen"
+      },
+      {
+        "id": "hugo-weaving",
+        "role": "Elrond"
+      },
+      {
+        "id": "marton-csokas",
+        "role": "Celeborn"
+      },
+      {
+        "id": "sala-baker",
+        "role": "Sauron"
+      },
+      {
+        "id": "lawrence-makoare",
+        "role": "Lurtz"
+      },
+      {
+        "id": "harry-sinclair",
+        "role": "Isildur"
+      },
+      {
+        "id": "craig-parker",
+        "role": "Haldir"
+      }
+    ]
   }
 ]

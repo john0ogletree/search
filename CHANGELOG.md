@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 02:15 ET
+
+- Add a third other work page: The Lord of the Rings: The Fellowship of the Ring (2001), directed by Peter Jackson, in `data/works.json`, with its description and 20 cast members with roles. Add 17 new people to `data/cast.json` for the cast outside the MCU lineup (Elijah Wood, Ian McKellen, Orlando Bloom, Sean Astin, Sean Bean, Billy Boyd, Andy Serkis, Viggo Mortensen, Ian Holm, Christopher Lee, John Rhys-Davies, Dominic Monaghan, Marton Csokas, Sala Baker, Lawrence Makoare, Harry Sinclair and Craig Parker). Add the Galadriel, Elrond and Arwen roles to the descriptions of Cate Blanchett, Hugo Weaving and Liv Tyler. Bump the cache to `search-page-v24` and update the README.
+
+## 2026-12-27
+
 ### 02:10 ET
 
 - Add a second other work page: Sherlock Holmes (2009), directed by Guy Ritchie, in `data/works.json`, with its description and 13 cast members with roles. Add 10 new people to `data/cast.json` for the cast outside the MCU lineup (Mark Strong, Eddie Marsan, Robert Maillet, Geraldine James, Kelly Reilly, William Houston, Hans Matheson, James Fox, William Hope and Clive Russell). Add Sherlock Holmes to Rachel McAdams's other work and add the Sherlock Holmes role to the descriptions of Robert Downey Jr., Jude Law and Rachel McAdams. Bump the cache to `search-page-v23` and update the README.

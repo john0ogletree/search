@@ -300,7 +300,7 @@
   },
   "cate-blanchett": {
     "name": "Cate Blanchett",
-    "description": "Cate Blanchett plays Hela, in the Marvel Cinematic Universe. Other films and TV include Elizabeth, The Lord of the Rings: The Fellowship of the Ring, Blue Jasmine and Carol.",
+    "description": "Cate Blanchett plays Hela in the Marvel Cinematic Universe, and Galadriel in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include Elizabeth, Blue Jasmine and Carol.",
     "other": [
       {
         "title": "Elizabeth",
@@ -882,7 +882,7 @@
   },
   "hugo-weaving": {
     "name": "Hugo Weaving",
-    "description": "Hugo Weaving plays Johann Schmidt, also known as the Red Skull, in the Marvel Cinematic Universe. Other films and TV include The Matrix, The Lord of the Rings: The Fellowship of the Ring and V for Vendetta.",
+    "description": "Hugo Weaving plays Johann Schmidt, also known as the Red Skull, in the Marvel Cinematic Universe, and Elrond in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include The Matrix and V for Vendetta.",
     "other": [
       {
         "title": "The Matrix",
@@ -1340,7 +1340,7 @@
   },
   "liv-tyler": {
     "name": "Liv Tyler",
-    "description": "Liv Tyler plays Betty Ross, in the Marvel Cinematic Universe. Other films and TV include The Lord of the Rings: The Fellowship of the Ring, Armageddon and The Leftovers.",
+    "description": "Liv Tyler plays Betty Ross in the Marvel Cinematic Universe, and Arwen in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include Armageddon and The Leftovers.",
     "other": [
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -3235,6 +3235,378 @@
       {
         "title": "Outlander",
         "year": "2014",
+        "kind": "TV"
+      }
+    ]
+  },
+  "elijah-wood": {
+    "name": "Elijah Wood",
+    "description": "Elijah Wood plays Frodo in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Sin City and Yellowjackets.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Sin City",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Yellowjackets",
+        "year": "2021",
+        "kind": "TV"
+      }
+    ]
+  },
+  "ian-mckellen": {
+    "name": "Ian McKellen",
+    "description": "Ian McKellen plays Gandalf in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include X-Men, Gods and Monsters and The Hobbit: An Unexpected Journey.",
+    "other": [
+      {
+        "title": "X-Men",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "Gods and Monsters",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "The Hobbit: An Unexpected Journey",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "orlando-bloom": {
+    "name": "Orlando Bloom",
+    "description": "Orlando Bloom plays Legolas in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Pirates of the Caribbean: The Curse of the Black Pearl and Kingdom of Heaven.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Kingdom of Heaven",
+        "year": "2005",
+        "kind": "film"
+      }
+    ]
+  },
+  "sean-astin": {
+    "name": "Sean Astin",
+    "description": "Sean Astin plays Sam in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Goonies, Rudy, The Lord of the Rings: The Return of the King and Stranger Things.",
+    "other": [
+      {
+        "title": "The Goonies",
+        "year": "1985",
+        "kind": "film"
+      },
+      {
+        "title": "Rudy",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
+  },
+  "sean-bean": {
+    "name": "Sean Bean",
+    "description": "Sean Bean plays Boromir in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include GoldenEye, Troy and Game of Thrones.",
+    "other": [
+      {
+        "title": "GoldenEye",
+        "year": "1995",
+        "kind": "film"
+      },
+      {
+        "title": "Troy",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      }
+    ]
+  },
+  "billy-boyd": {
+    "name": "Billy Boyd",
+    "description": "Billy Boyd plays Pippin in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King and Seed of Chucky.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Seed of Chucky",
+        "year": "2004",
+        "kind": "film"
+      }
+    ]
+  },
+  "andy-serkis": {
+    "name": "Andy Serkis",
+    "description": "Andy Serkis plays Gollum in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Black Panther and Star Wars: The Force Awakens.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Black Panther",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: The Force Awakens",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "viggo-mortensen": {
+    "name": "Viggo Mortensen",
+    "description": "Viggo Mortensen plays Aragorn in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include A History of Violence, Eastern Promises, Captain Fantastic and Green Book.",
+    "other": [
+      {
+        "title": "A History of Violence",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Eastern Promises",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "Captain Fantastic",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Green Book",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
+  },
+  "ian-holm": {
+    "name": "Ian Holm",
+    "description": "Ian Holm plays Bilbo in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include Alien, Chariots of Fire, The Fifth Element and The Lord of the Rings: The Return of the King.",
+    "other": [
+      {
+        "title": "Alien",
+        "year": "1979",
+        "kind": "film"
+      },
+      {
+        "title": "Chariots of Fire",
+        "year": "1981",
+        "kind": "film"
+      },
+      {
+        "title": "The Fifth Element",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  },
+  "christopher-lee": {
+    "name": "Christopher Lee",
+    "description": "Christopher Lee plays Saruman in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include Dracula, The Wicker Man, Star Wars: Episode II - Attack of the Clones and The Lord of the Rings: The Return of the King.",
+    "other": [
+      {
+        "title": "Dracula",
+        "year": "1958",
+        "kind": "film"
+      },
+      {
+        "title": "The Wicker Man",
+        "year": "1973",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode II - Attack of the Clones",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  },
+  "john-rhys-davies": {
+    "name": "John Rhys-Davies",
+    "description": "John Rhys-Davies plays Gimli in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include Raiders of the Lost Ark, Sliders and The Lord of the Rings: The Return of the King.",
+    "other": [
+      {
+        "title": "Raiders of the Lost Ark",
+        "year": "1981",
+        "kind": "film"
+      },
+      {
+        "title": "Sliders",
+        "year": "1995",
+        "kind": "TV"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  },
+  "dominic-monaghan": {
+    "name": "Dominic Monaghan",
+    "description": "Dominic Monaghan plays Merry in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King and Lost.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Lost",
+        "year": "2004",
+        "kind": "TV"
+      }
+    ]
+  },
+  "marton-csokas": {
+    "name": "Marton Csokas",
+    "description": "Marton Csokas plays Celeborn in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Bourne Supremacy, Kingdom of Heaven and The Amazing Spider-Man 2.",
+    "other": [
+      {
+        "title": "The Bourne Supremacy",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Kingdom of Heaven",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "The Amazing Spider-Man 2",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "sala-baker": {
+    "name": "Sala Baker",
+    "description": "Sala Baker plays Sauron in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers and The Lord of the Rings: The Return of the King.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  },
+  "lawrence-makoare": {
+    "name": "Lawrence Makoare",
+    "description": "Lawrence Makoare plays Lurtz in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Return of the King, The Hobbit: The Desolation of Smaug and The Hobbit: The Battle of the Five Armies.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "The Hobbit: The Desolation of Smaug",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "The Hobbit: The Battle of the Five Armies",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "harry-sinclair": {
+    "name": "Harry Sinclair",
+    "description": "Harry Sinclair plays Isildur in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Return of the King.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  },
+  "craig-parker": {
+    "name": "Craig Parker",
+    "description": "Craig Parker plays Haldir in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers and Spartacus: Blood and Sand.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Spartacus: Blood and Sand",
+        "year": "2010",
         "kind": "TV"
       }
     ]
