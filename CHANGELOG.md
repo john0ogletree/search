@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 15:52 ET
+
+- Add music pages: add `data/music.json` with the song "In the Air Tonight" by Phil Collins (1981, from the album Face Value), and add `music.html` and `music.js` to show a song page at `music.html#in-the-air-tonight`. Add songs to the search under a "Music" heading, add the new files to the offline cache, bump the cache to `search-page-v41` and update the README.
+
+## 2026-12-27
+
 ### 15:41 ET
 
 - Combine the two cast search indexes `data/mcu-cast-search.json` and `data/work-cast-search.json` into one file `data/cast-search.json`, keyed by film slug or work id, with 77 entries in all. Update `search.js` to load the one index, remove the two old files, update the offline file list, bump the cache to `search-page-v40` and update the README. Keep `data/cast.json` separate.

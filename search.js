@@ -1,10 +1,10 @@
-// Searches the MCU film lineup from data/mcu.json and the other work pages
-// from data/works.json, with cast names and roles from the small index
-// data/cast-search.json. The page loads these files once and searches them in
-// the browser: no request leaves the
-// site, and there are no cookies. MCU films that match show under their saga
-// and phase headings, in release order, and other work pages show under their
-// own heading.
+// Searches the MCU film lineup from data/mcu.json, the other work pages from
+// data/works.json and the songs from data/music.json, with cast names and
+// roles from the small index data/cast-search.json. The page loads these files
+// once and searches them in the browser: no request leaves the site, and there
+// are no cookies. MCU films that match show under their saga and phase
+// headings, in release order, other work pages show under "Other films and
+// TV", and songs show under "Music".
 (function () {
   'use strict';
 
@@ -20,6 +20,7 @@
   var MAX = 50;
   var FILM_URL = 'https://search.jao.life/film.html#';
   var WORK_URL = 'https://search.jao.life/work.html#';
+  var MUSIC_URL = 'https://search.jao.life/music.html#';
   var SAGA_BY_PHASE = {
     'Phase One': 'The Infinity Saga',
     'Phase Two': 'The Infinity Saga',
@@ -30,6 +31,7 @@
   };
   var items = null;
   var workItems = null;
+  var musicItems = null;
   var loading = false;
   var failed = false;
   var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -66,11 +68,15 @@
     var worksPromise = fetch('./data/works.json', { cache: 'no-cache' })
       .then(function (response) { return response.ok ? response.json() : []; })
       .catch(function () { return []; });
-    Promise.all([filmsPromise, worksPromise, castPromise])
+    var musicPromise = fetch('./data/music.json', { cache: 'no-cache' })
+      .then(function (response) { return response.ok ? response.json() : []; })
+      .catch(function () { return []; });
+    Promise.all([filmsPromise, worksPromise, castPromise, musicPromise])
       .then(function (results) {
         var films = Array.isArray(results[0]) ? results[0] : [];
         var works = Array.isArray(results[1]) ? results[1] : [];
         var castText = results[2] && typeof results[2] === 'object' ? results[2] : {};
+        var music = Array.isArray(results[3]) ? results[3] : [];
         items = films.map(function (film) {
           var title = String(film.title || '');
           var year = String(film.year || '');
@@ -118,6 +124,35 @@
             url: WORK_URL + encodeURIComponent(String(work.id || '')),
             text: text,
             work: true,
+            year: parseInt(year, 10) || 0,
+            order: null,
+            phase: '',
+            saga: '',
+            lowerTitle: name.toLowerCase(),
+            lowerSite: site.toLowerCase(),
+            lowerText: text.toLowerCase(),
+            hay: (name + ' ' + site + ' ' + text).toLowerCase()
+          };
+        });
+        musicItems = music.map(function (song) {
+          var title = String(song.title || '');
+          var year = String(song.year || '');
+          var artist = String(song.artist || '');
+          var album = String(song.album || '');
+          var runtime = String(song.runtime || '');
+          var site = 'Music';
+          var text = site + ' ' + title + ' ' + year + ' song by ' + artist
+            + (album ? ' from the album ' + album : '')
+            + (runtime ? ' runtime ' + runtime : '')
+            + ' ' + String(song.description || '') + ' music page';
+          var name = title + ' (' + year + ')';
+          return {
+            title: name,
+            site: site,
+            url: MUSIC_URL + encodeURIComponent(String(song.id || '')),
+            text: text,
+            music: true,
+            work: false,
             year: parseInt(year, 10) || 0,
             order: null,
             phase: '',
@@ -227,7 +262,9 @@
       return;
     }
 
-    var list = workItems && workItems.length ? items.concat(workItems) : items;
+    var list = items;
+    if (workItems && workItems.length) list = list.concat(workItems);
+    if (musicItems && musicItems.length) list = list.concat(musicItems);
     var hits = [];
     for (var i = 0; i < list.length; i++) {
       var item = list[i];
@@ -263,7 +300,7 @@
       mcuBox.hidden = true;
       status.textContent = '';
       empty.hidden = false;
-      empty.textContent = 'No results for “' + query + '”. Try a film or TV title, an actor, a role, a year, a director, a phase or a saga.';
+      empty.textContent = 'No results for “' + query + '”. Try a film or TV title, an actor, a role, a year, a director, a phase, a saga, a song, an artist or an album.';
       return;
     }
     empty.hidden = true;
@@ -272,13 +309,16 @@
 
     var mcuHits = [];
     var workHits = [];
+    var musicHits = [];
     hits.slice(0, MAX).forEach(function (hit) {
-      if (hit.item.work) workHits.push(hit);
+      if (hit.item.music) musicHits.push(hit);
+      else if (hit.item.work) workHits.push(hit);
       else mcuHits.push(hit);
     });
     var fragment = document.createDocumentFragment();
     if (mcuHits.length) fragment.appendChild(buildMcuGroups(mcuHits, words));
-    if (workHits.length) fragment.appendChild(buildWorkGroup(workHits, words));
+    if (workHits.length) fragment.appendChild(buildWorkGroup(workHits, words, 'Other films and TV'));
+    if (musicHits.length) fragment.appendChild(buildWorkGroup(musicHits, words, 'Music'));
     mcuBox.appendChild(fragment);
     mcuBox.hidden = false;
   }
@@ -309,24 +349,24 @@
     return row;
   }
 
-  // Other work pages in one group, best match first and then by year.
-  function buildWorkGroup(workHits, words) {
+  // Other work pages or songs in one group, best match first and then by year.
+  function buildWorkGroup(groupHits, words, headingText) {
     var section = document.createElement('section');
     section.className = 'search-saga';
     var heading = document.createElement('h2');
     heading.className = 'search-saga-title';
-    heading.textContent = 'Other films and TV';
+    heading.textContent = headingText;
     section.appendChild(heading);
     var block = document.createElement('div');
     block.className = 'search-phase';
     var rows = document.createElement('ul');
     rows.className = 'search-results search-group-results';
-    workHits.sort(function (a, b) {
+    groupHits.sort(function (a, b) {
       if (b.score !== a.score) return b.score - a.score;
       if (a.item.year !== b.item.year) return a.item.year - b.item.year;
       return a.item.title.localeCompare(b.item.title);
     });
-    workHits.forEach(function (hit) {
+    groupHits.forEach(function (hit) {
       rows.appendChild(buildRow(hit, words));
     });
     block.appendChild(rows);
