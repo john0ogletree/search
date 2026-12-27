@@ -117,5 +117,68 @@
         "role": "Gordon Gray"
       }
     ]
+  },
+  {
+    "id": "sherlock-holmes",
+    "title": "Sherlock Holmes",
+    "year": "2009",
+    "kind": "film",
+    "director": "Guy Ritchie",
+    "runtime": "2h 8m",
+    "description": "Detective Sherlock Holmes and his partner Dr. John Watson fight a battle of wits with Lord Henry Blackwood, a killer whose plan threatens all of England.",
+    "cast": [
+      {
+        "id": "robert-downey-jr",
+        "role": "Sherlock Holmes"
+      },
+      {
+        "id": "jude-law",
+        "role": "Dr. John Watson"
+      },
+      {
+        "id": "rachel-mcadams",
+        "role": "Irene Adler"
+      },
+      {
+        "id": "mark-strong",
+        "role": "Lord Henry Blackwood"
+      },
+      {
+        "id": "eddie-marsan",
+        "role": "Inspector Lestrade"
+      },
+      {
+        "id": "robert-maillet",
+        "role": "Dredger"
+      },
+      {
+        "id": "geraldine-james",
+        "role": "Mrs. Hudson"
+      },
+      {
+        "id": "kelly-reilly",
+        "role": "Mary Morstan"
+      },
+      {
+        "id": "william-houston",
+        "role": "Constable Clark"
+      },
+      {
+        "id": "hans-matheson",
+        "role": "Lord Coward"
+      },
+      {
+        "id": "james-fox",
+        "role": "Sir Thomas Rotheram"
+      },
+      {
+        "id": "william-hope",
+        "role": "Ambassador Standish"
+      },
+      {
+        "id": "clive-russell",
+        "role": "Captain Tanner"
+      }
+    ]
   }
 ]

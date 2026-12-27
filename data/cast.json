@@ -1150,7 +1150,7 @@
   },
   "jude-law": {
     "name": "Jude Law",
-    "description": "Jude Law plays Yon-Rogg, in the Marvel Cinematic Universe. Other films and TV include The Talented Mr. Ripley, Road to Perdition and Sherlock Holmes.",
+    "description": "Jude Law plays Yon-Rogg in the Marvel Cinematic Universe, and Dr. John Watson in Sherlock Holmes. Other films and TV include The Talented Mr. Ripley and Road to Perdition.",
     "other": [
       {
         "title": "The Talented Mr. Ripley",
@@ -1749,7 +1749,7 @@
   },
   "rachel-mcadams": {
     "name": "Rachel McAdams",
-    "description": "Rachel McAdams plays Christine Palmer, in the Marvel Cinematic Universe. Other films and TV include Mean Girls, The Notebook and Spotlight.",
+    "description": "Rachel McAdams plays Christine Palmer in the Marvel Cinematic Universe, and Irene Adler in Sherlock Holmes. Other films and TV include Mean Girls, The Notebook and Spotlight.",
     "other": [
       {
         "title": "Mean Girls",
@@ -1764,6 +1764,11 @@
       {
         "title": "Spotlight",
         "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Sherlock Holmes",
+        "year": "2009",
         "kind": "film"
       }
     ]
@@ -1833,7 +1838,7 @@
   },
   "robert-downey-jr": {
     "name": "Robert Downey Jr.",
-    "description": "Robert Downey Jr. plays Tony Stark, also known as Iron Man, in the Marvel Cinematic Universe, and Lewis Strauss in Oppenheimer. Other films and TV include Sherlock Holmes, Zodiac and Chaplin.",
+    "description": "Robert Downey Jr. plays Tony Stark, also known as Iron Man, in the Marvel Cinematic Universe, Sherlock Holmes in Sherlock Holmes and Lewis Strauss in Oppenheimer. Other films and TV include Zodiac and Chaplin.",
     "other": [
       {
         "title": "Sherlock Holmes",
@@ -3020,6 +3025,216 @@
       {
         "title": "Scandal",
         "year": "2012",
+        "kind": "TV"
+      }
+    ]
+  },
+  "mark-strong": {
+    "name": "Mark Strong",
+    "description": "Mark Strong plays Lord Henry Blackwood in Sherlock Holmes (2009). Other films and TV include Tinker Tailor Soldier Spy, Kingsman: The Secret Service and RocknRolla.",
+    "other": [
+      {
+        "title": "Tinker Tailor Soldier Spy",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Kingsman: The Secret Service",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "RocknRolla",
+        "year": "2008",
+        "kind": "film"
+      }
+    ]
+  },
+  "eddie-marsan": {
+    "name": "Eddie Marsan",
+    "description": "Eddie Marsan plays Inspector Lestrade in Sherlock Holmes (2009). Other films and TV include Happy-Go-Lucky, Ray Donovan and The World's End.",
+    "other": [
+      {
+        "title": "Happy-Go-Lucky",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Ray Donovan",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "The World's End",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "robert-maillet": {
+    "name": "Robert Maillet",
+    "description": "Robert Maillet plays Dredger in Sherlock Holmes (2009). Other films and TV include 300 and Pacific Rim.",
+    "other": [
+      {
+        "title": "300",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Pacific Rim",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "geraldine-james": {
+    "name": "Geraldine James",
+    "description": "Geraldine James plays Mrs. Hudson in Sherlock Holmes (2009). Other films and TV include Gandhi, The Jewel in the Crown, Alice in Wonderland and Anne with an E.",
+    "other": [
+      {
+        "title": "Gandhi",
+        "year": "1982",
+        "kind": "film"
+      },
+      {
+        "title": "The Jewel in the Crown",
+        "year": "1984",
+        "kind": "TV"
+      },
+      {
+        "title": "Alice in Wonderland",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Anne with an E",
+        "year": "2017",
+        "kind": "TV"
+      }
+    ]
+  },
+  "kelly-reilly": {
+    "name": "Kelly Reilly",
+    "description": "Kelly Reilly plays Mary Morstan in Sherlock Holmes (2009). Other films and TV include Yellowstone, Pride & Prejudice and Flight.",
+    "other": [
+      {
+        "title": "Yellowstone",
+        "year": "2018",
+        "kind": "TV"
+      },
+      {
+        "title": "Pride & Prejudice",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Flight",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "william-houston": {
+    "name": "William Houston",
+    "description": "William Houston plays Constable Clark in Sherlock Holmes (2009). Other films and TV include Dracula Untold, The Last Duel and Wednesday.",
+    "other": [
+      {
+        "title": "Dracula Untold",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "The Last Duel",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Wednesday",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "hans-matheson": {
+    "name": "Hans Matheson",
+    "description": "Hans Matheson plays Lord Coward in Sherlock Holmes (2009). Other films and TV include Les Misérables, The Virgin Queen and Clash of the Titans.",
+    "other": [
+      {
+        "title": "Les Misérables",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "The Virgin Queen",
+        "year": "2005",
+        "kind": "TV"
+      },
+      {
+        "title": "Clash of the Titans",
+        "year": "2010",
+        "kind": "film"
+      }
+    ]
+  },
+  "james-fox": {
+    "name": "James Fox",
+    "description": "James Fox plays Sir Thomas Rotheram in Sherlock Holmes (2009). Other films and TV include The Remains of the Day, A Passage to India and Charlie and the Chocolate Factory.",
+    "other": [
+      {
+        "title": "The Remains of the Day",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "A Passage to India",
+        "year": "1984",
+        "kind": "film"
+      },
+      {
+        "title": "Charlie and the Chocolate Factory",
+        "year": "2005",
+        "kind": "film"
+      }
+    ]
+  },
+  "william-hope": {
+    "name": "William Hope",
+    "description": "William Hope plays Ambassador Standish in Sherlock Holmes (2009). Other films and TV include Aliens, Hellbound: Hellraiser II and Black Doves.",
+    "other": [
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      },
+      {
+        "title": "Hellbound: Hellraiser II",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "Black Doves",
+        "year": "2024",
+        "kind": "TV"
+      }
+    ]
+  },
+  "clive-russell": {
+    "name": "Clive Russell",
+    "description": "Clive Russell plays Captain Tanner in Sherlock Holmes (2009). Other films and TV include Game of Thrones, The 13th Warrior and Outlander.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "The 13th Warrior",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Outlander",
+        "year": "2014",
         "kind": "TV"
       }
     ]

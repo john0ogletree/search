@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 02:10 ET
+
+- Add a second other work page: Sherlock Holmes (2009), directed by Guy Ritchie, in `data/works.json`, with its description and 13 cast members with roles. Add 10 new people to `data/cast.json` for the cast outside the MCU lineup (Mark Strong, Eddie Marsan, Robert Maillet, Geraldine James, Kelly Reilly, William Houston, Hans Matheson, James Fox, William Hope and Clive Russell). Add Sherlock Holmes to Rachel McAdams's other work and add the Sherlock Holmes role to the descriptions of Robert Downey Jr., Jude Law and Rachel McAdams. Bump the cache to `search-page-v23` and update the README.
+
+## 2026-12-27
+
 ### 17:45 ET
 
 - Add an other work page: `work.html` and `work.js` show a film or TV title outside the MCU lineup from `data/works.json`, with its year, director, runtime, description and cast with roles. The first title is Oppenheimer (2023), which links from the film list entries that name it on cast member pages (Robert Downey Jr. and Florence Pugh). Add 25 new people to `data/cast.json` for the Oppenheimer cast, add Oppenheimer to Florence Pugh's other work, add a "Other pages on this site" list to `person.html`, add the `.film-cast-role` rule to `kernel.css`, keep the new page and list in the offline cache, bump the cache to `search-page-v22` and update the README.
