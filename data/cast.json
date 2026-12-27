@@ -854,11 +854,16 @@
   },
   "harrison-ford": {
     "name": "Harrison Ford",
-    "description": "Harrison Ford plays Thaddeus Ross, also known as the Red Hulk, in the Marvel Cinematic Universe. Other films and TV include Star Wars: Episode IV – A New Hope, Raiders of the Lost Ark, Blade Runner and The Fugitive.",
+    "description": "Harrison Ford plays Thaddeus Ross, also known as the Red Hulk, in the Marvel Cinematic Universe. Other films and TV include Star Wars: Episode IV – A New Hope, Raiders of the Lost Ark, Blade Runner and The Fugitive. Harrison Ford also plays Han Solo in Star Wars: Episode V - The Empire Strikes Back (1980). Harrison Ford also plays Deckard in Blade Runner (1982). Harrison Ford also plays Han Solo in Star Wars: Episode VI - Return of the Jedi (1983).",
     "other": [
       {
         "title": "Star Wars: Episode IV – A New Hope",
         "year": "1977",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode V - The Empire Strikes Back",
+        "year": "1980",
         "kind": "film"
       },
       {
@@ -869,6 +874,11 @@
       {
         "title": "Blade Runner",
         "year": "1982",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
         "kind": "film"
       },
       {
@@ -1613,7 +1623,7 @@
   },
   "michael-keaton": {
     "name": "Michael Keaton",
-    "description": "Michael Keaton plays Adrian Toomes, also known as the Vulture, in the Marvel Cinematic Universe. Other films and TV include Batman, Beetlejuice, Birdman and Spotlight.",
+    "description": "Michael Keaton plays Adrian Toomes, also known as the Vulture, in the Marvel Cinematic Universe. Other films and TV include Batman, Beetlejuice, Birdman and Spotlight. Michael Keaton also plays Batman/Bruce Wayne in Batman (1989).",
     "other": [
       {
         "title": "Batman",
@@ -2897,7 +2907,7 @@
   },
   "matthew-modine": {
     "name": "Matthew Modine",
-    "description": "Matthew Modine plays Vannevar Bush in Oppenheimer (2023). Other films and TV include Full Metal Jacket, Married to the Mob and Stranger Things. Matthew Modine also plays Foley in The Dark Knight Rises (2012).",
+    "description": "Matthew Modine plays Vannevar Bush in Oppenheimer (2023). Other films and TV include Full Metal Jacket, Married to the Mob and Stranger Things. Matthew Modine also plays Foley in The Dark Knight Rises (2012). Matthew Modine also plays Pvt. Joker in Full Metal Jacket (1987).",
     "other": [
       {
         "title": "Full Metal Jacket",
@@ -3359,7 +3369,7 @@
   },
   "william-hope": {
     "name": "William Hope",
-    "description": "William Hope plays SHIELD Lieutenant in the Marvel Cinematic Universe, and Ambassador Standish in Sherlock Holmes (2009). Other films and TV include Aliens, Hellbound: Hellraiser II and Black Doves.",
+    "description": "William Hope plays SHIELD Lieutenant in the Marvel Cinematic Universe, and Ambassador Standish in Sherlock Holmes (2009). Other films and TV include Aliens, Hellbound: Hellraiser II and Black Doves. William Hope also plays Lieutenant Gorman in Aliens (1986).",
     "other": [
       {
         "title": "Aliens",
@@ -10941,8 +10951,14 @@
   },
   "christopher-fairbank": {
     "name": "Christopher Fairbank",
-    "description": "Christopher Fairbank plays The Broker in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Christopher Fairbank plays The Broker in the Marvel Cinematic Universe. Christopher Fairbank also plays Nic in Batman (1989).",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
   },
   "krystian-godlewski": {
     "name": "Krystian Godlewski",
@@ -22850,8 +22866,13 @@
   },
   "sal-lopez": {
     "name": "Sal Lopez",
-    "description": "Sal Lopez plays Yucatan Elder in the Marvel Cinematic Universe, and Cigarillo in Westworld (2016).",
+    "description": "Sal Lopez plays Yucatan Elder in the Marvel Cinematic Universe, and Cigarillo in Westworld (2016). Sal Lopez also plays T.H.E. Rock in Full Metal Jacket (1987).",
     "other": [
+      {
+        "title": "Full Metal Jacket",
+        "year": "1987",
+        "kind": "film"
+      },
       {
         "title": "Westworld",
         "year": "2016",
@@ -23258,8 +23279,14 @@
   },
   "bill-murray": {
     "name": "Bill Murray",
-    "description": "Bill Murray plays Lord Krylar in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Bill Murray plays Lord Krylar in the Marvel Cinematic Universe. Bill Murray also plays Dr. Peter Venkman in Ghostbusters (1984).",
+    "other": [
+      {
+        "title": "Ghostbusters",
+        "year": "1984",
+        "kind": "film"
+      }
+    ]
   },
   "katy-o-brian": {
     "name": "Katy O'Brian",
@@ -27097,7 +27124,7 @@
   },
   "paul-reiser": {
     "name": "Paul Reiser",
-    "description": "Paul Reiser plays Dr. Sam Owens in Stranger Things (2016). Other films and TV include Aliens, Mad About You, Whiplash and Stranger Things.",
+    "description": "Paul Reiser plays Dr. Sam Owens in Stranger Things (2016). Other films and TV include Aliens, Mad About You, Whiplash and Stranger Things. Paul Reiser also plays Burke in Aliens (1986).",
     "other": [
       {
         "title": "Aliens",
@@ -27984,7 +28011,7 @@
   },
   "julian-glover": {
     "name": "Julian Glover",
-    "description": "Julian Glover plays Grand Maester Pycelle in Game of Thrones (2011). Other films and TV include Star Wars: Episode V - The Empire Strikes Back, For Your Eyes Only, Indiana Jones and the Last Crusade and Game of Thrones.",
+    "description": "Julian Glover plays Grand Maester Pycelle in Game of Thrones (2011). Other films and TV include Star Wars: Episode V - The Empire Strikes Back, For Your Eyes Only, Indiana Jones and the Last Crusade and Game of Thrones. Julian Glover also plays General Veers in Star Wars: Episode V - The Empire Strikes Back (1980).",
     "other": [
       {
         "title": "Star Wars: Episode V - The Empire Strikes Back",
@@ -28208,8 +28235,14 @@
   },
   "ron-dean": {
     "name": "Ron Dean",
-    "description": "Ron Dean plays Wuertz in The Dark Knight (2008).",
-    "other": []
+    "description": "Ron Dean plays Wuertz in The Dark Knight (2008). Ron Dean also plays Andy's Father in The Breakfast Club (1985).",
+    "other": [
+      {
+        "title": "The Breakfast Club",
+        "year": "1985",
+        "kind": "film"
+      }
+    ]
   },
   "nestor-carbonell": {
     "name": "Nestor Carbonell",
@@ -28239,8 +28272,14 @@
   },
   "anthony-michael-hall": {
     "name": "Anthony Michael Hall",
-    "description": "Anthony Michael Hall plays Engel in The Dark Knight (2008).",
-    "other": []
+    "description": "Anthony Michael Hall plays Engel in The Dark Knight (2008). Anthony Michael Hall also plays Brian Johnson in The Breakfast Club (1985).",
+    "other": [
+      {
+        "title": "The Breakfast Club",
+        "year": "1985",
+        "kind": "film"
+      }
+    ]
   },
   "keith-szarabajka": {
     "name": "Keith Szarabajka",
@@ -28446,8 +28485,14 @@
   },
   "paul-birchard": {
     "name": "Paul Birchard",
-    "description": "Paul Birchard plays Cop with Fat Thug in The Dark Knight (2008).",
-    "other": []
+    "description": "Paul Birchard plays Cop with Fat Thug in The Dark Knight (2008). Paul Birchard also plays Another Reporter in Batman (1989).",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
   },
   "walter-lewis": {
     "name": "Walter Lewis",
@@ -45557,8 +45602,14 @@
   },
   "richard-jones": {
     "name": "Richard Jones",
-    "description": "Richard Jones plays Soldier (uncredited) in Game of Thrones (2011).",
-    "other": []
+    "description": "Richard Jones plays Soldier (uncredited) in Game of Thrones (2011). Richard Jones also plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
   },
   "aaron-rodgers": {
     "name": "Aaron Rodgers",
@@ -45937,7 +45988,7 @@
   },
   "linda-hamilton": {
     "name": "Linda Hamilton",
-    "description": "Linda Hamilton plays Dr. Kay in Stranger Things (2016). Other films and TV include The Terminator, Terminator 2: Judgment Day, Stranger Things and Terminator: Dark Fate.",
+    "description": "Linda Hamilton plays Dr. Kay in Stranger Things (2016). Other films and TV include The Terminator, Terminator 2: Judgment Day, Stranger Things and Terminator: Dark Fate. Linda Hamilton also plays Sarah Connor in The Terminator (1984).",
     "other": [
       {
         "title": "The Terminator",
@@ -46551,7 +46602,7 @@
   },
   "cary-elwes": {
     "name": "Cary Elwes",
-    "description": "Cary Elwes plays Mayor Larry Kline in Stranger Things (2016). Other films and TV include The Princess Bride, Robin Hood: Men in Tights, Saw and Stranger Things.",
+    "description": "Cary Elwes plays Mayor Larry Kline in Stranger Things (2016). Other films and TV include The Princess Bride, Robin Hood: Men in Tights, Saw and Stranger Things. Cary Elwes also plays Westley in The Princess Bride (1987).",
     "other": [
       {
         "title": "The Princess Bride",
@@ -58212,8 +58263,14 @@
   },
   "william-hootkins": {
     "name": "William Hootkins",
-    "description": "William Hootkins plays Major Eaton in Raiders of the Lost Ark (1981).",
-    "other": []
+    "description": "William Hootkins plays Major Eaton in Raiders of the Lost Ark (1981). William Hootkins also plays Eckhardt in Batman (1989).",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
   },
   "bill-reimbold": {
     "name": "Bill Reimbold",
@@ -58267,8 +58324,14 @@
   },
   "kiran-shah": {
     "name": "Kiran Shah",
-    "description": "Kiran Shah plays Abu in Raiders of the Lost Ark (1981).",
-    "other": []
+    "description": "Kiran Shah plays Abu in Raiders of the Lost Ark (1981). Kiran Shah also plays Ewok/EG-6 in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
   },
   "souad-messaoudi": {
     "name": "Souad Messaoudi",
@@ -65157,8 +65220,19 @@
   },
   "mark-hamill": {
     "name": "Mark Hamill",
-    "description": "Mark Hamill plays EV-9D9/Luke Skywalker in The Mandalorian (2019).",
-    "other": []
+    "description": "Mark Hamill plays EV-9D9/Luke Skywalker in The Mandalorian (2019). Mark Hamill also plays Luke Skywalker in Star Wars: Episode V - The Empire Strikes Back (1980). Mark Hamill also plays Luke Skywalker in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode V - The Empire Strikes Back",
+        "year": "1980",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
   },
   "david-st-pierre": {
     "name": "David St. Pierre",
@@ -65197,8 +65271,19 @@
   },
   "michael-biehn": {
     "name": "Michael Biehn",
-    "description": "Michael Biehn plays Lang in The Mandalorian (2019).",
-    "other": []
+    "description": "Michael Biehn plays Lang in The Mandalorian (2019). Michael Biehn also plays Kyle Reese in The Terminator (1984). Michael Biehn also plays Corporal Hicks in Aliens (1986).",
+    "other": [
+      {
+        "title": "The Terminator",
+        "year": "1984",
+        "kind": "film"
+      },
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
   },
   "jake-cannavale": {
     "name": "Jake Cannavale",
@@ -66143,8 +66228,14 @@
   },
   "john-terry": {
     "name": "John Terry",
-    "description": "John Terry plays Dr. Christian Shephard in Lost (2004).",
-    "other": []
+    "description": "John Terry plays Dr. Christian Shephard in Lost (2004). John Terry also plays Lt. Lockhart in Full Metal Jacket (1987).",
+    "other": [
+      {
+        "title": "Full Metal Jacket",
+        "year": "1987",
+        "kind": "film"
+      }
+    ]
   },
   "francois-chau": {
     "name": "François Chau",
@@ -67023,8 +67114,19 @@
   },
   "william-atherton": {
     "name": "William Atherton",
-    "description": "William Atherton plays Principal Donald Reynolds in Lost (2004).",
-    "other": []
+    "description": "William Atherton plays Principal Donald Reynolds in Lost (2004). William Atherton also plays Walter Peck in Ghostbusters (1984). William Atherton also plays Thornburg in Die Hard (1988).",
+    "other": [
+      {
+        "title": "Ghostbusters",
+        "year": "1984",
+        "kind": "film"
+      },
+      {
+        "title": "Die Hard",
+        "year": "1988",
+        "kind": "film"
+      }
+    ]
   },
   "cas-anvar": {
     "name": "Cas Anvar",
@@ -67263,8 +67365,24 @@
   },
   "billy-dee-williams": {
     "name": "Billy Dee Williams",
-    "description": "Billy Dee Williams plays Billy Dee Williams in Lost (2004).",
-    "other": []
+    "description": "Billy Dee Williams plays Billy Dee Williams in Lost (2004). Billy Dee Williams also plays Lando Calrissian in Star Wars: Episode V - The Empire Strikes Back (1980). Billy Dee Williams also plays Lando Calrissian in Star Wars: Episode VI - Return of the Jedi (1983). Billy Dee Williams also plays Harvey Dent in Batman (1989).",
+    "other": [
+      {
+        "title": "Star Wars: Episode V - The Empire Strikes Back",
+        "year": "1980",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      },
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
   },
   "shishir-kurup": {
     "name": "Shishir Kurup",
@@ -67828,8 +67946,14 @@
   },
   "william-sanderson": {
     "name": "William Sanderson",
-    "description": "William Sanderson plays Oldham in Lost (2004).",
-    "other": []
+    "description": "William Sanderson plays Oldham in Lost (2004). William Sanderson also plays Sebastian in Blade Runner (1982).",
+    "other": [
+      {
+        "title": "Blade Runner",
+        "year": "1982",
+        "kind": "film"
+      }
+    ]
   },
   "p-d-mani": {
     "name": "P.D. Mani",
@@ -69978,8 +70102,14 @@
   },
   "james-tolkan": {
     "name": "James Tolkan",
-    "description": "James Tolkan plays Mr. Strickland in Back to the Future (1985).",
-    "other": []
+    "description": "James Tolkan plays Mr. Strickland in Back to the Future (1985). James Tolkan also plays Stinger in Top Gun (1986).",
+    "other": [
+      {
+        "title": "Top Gun",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
   },
   "j-j-cohen": {
     "name": "J.J. Cohen",
@@ -70144,6 +70274,2900 @@
   "robert-delapp": {
     "name": "Robert DeLapp",
     "description": "Robert DeLapp plays Pinhead in Back to the Future (1985).",
+    "other": []
+  },
+  "carrie-fisher": {
+    "name": "Carrie Fisher",
+    "description": "Carrie Fisher plays Princess Leia in Star Wars: Episode V - The Empire Strikes Back (1980). Carrie Fisher also plays Princess Leia in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "anthony-daniels": {
+    "name": "Anthony Daniels",
+    "description": "Anthony Daniels plays C-3PO in Star Wars: Episode V - The Empire Strikes Back (1980). Anthony Daniels also plays C-3PO in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "david-prowse": {
+    "name": "David Prowse",
+    "description": "David Prowse plays Darth Vader in Star Wars: Episode V - The Empire Strikes Back (1980). David Prowse also plays Darth Vader in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "peter-mayhew": {
+    "name": "Peter Mayhew",
+    "description": "Peter Mayhew plays Chewbacca in Star Wars: Episode V - The Empire Strikes Back (1980). Peter Mayhew also plays Chewbacca in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "kenny-baker": {
+    "name": "Kenny Baker",
+    "description": "Kenny Baker plays R2-D2 in Star Wars: Episode V - The Empire Strikes Back (1980). Kenny Baker also plays R2-D2/Paploo in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "frank-oz": {
+    "name": "Frank Oz",
+    "description": "Frank Oz plays Yoda (voice) in Star Wars: Episode V - The Empire Strikes Back (1980). Frank Oz also plays Yoda (voice) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "alec-guinness": {
+    "name": "Alec Guinness",
+    "description": "Alec Guinness plays Ben (Obi-Wan) Kenobi in Star Wars: Episode V - The Empire Strikes Back (1980). Alec Guinness also plays Ben 'Obi-Wan' Kenobi in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "jeremy-bulloch": {
+    "name": "Jeremy Bulloch",
+    "description": "Jeremy Bulloch plays Boba Fett in Star Wars: Episode V - The Empire Strikes Back (1980). Jeremy Bulloch also plays Boba Fett in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "john-hollis": {
+    "name": "John Hollis",
+    "description": "John Hollis plays Lobot - Lando's Aide in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "jack-purvis": {
+    "name": "Jack Purvis",
+    "description": "Jack Purvis plays Chief Ugnaught in Star Wars: Episode V - The Empire Strikes Back (1980). Jack Purvis also plays Teebo in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "des-webb": {
+    "name": "Des Webb",
+    "description": "Des Webb plays Snow Creature in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "clive-revill": {
+    "name": "Clive Revill",
+    "description": "Clive Revill plays Emperor (voice) in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "kenneth-colley": {
+    "name": "Kenneth Colley",
+    "description": "Kenneth Colley plays Admiral Piett in Star Wars: Episode V - The Empire Strikes Back (1980). Kenneth Colley also plays Admiral Piett in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "michael-sheard": {
+    "name": "Michael Sheard",
+    "description": "Michael Sheard plays Admiral Ozzel in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "michael-culver": {
+    "name": "Michael Culver",
+    "description": "Michael Culver plays Captain Needa in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "john-dicks": {
+    "name": "John Dicks",
+    "description": "John Dicks plays Imperial Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "milton-johns": {
+    "name": "Milton Johns",
+    "description": "Milton Johns plays Imperial Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "mark-jones": {
+    "name": "Mark Jones",
+    "description": "Mark Jones plays Imperial Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "oliver-maguire": {
+    "name": "Oliver Maguire",
+    "description": "Oliver Maguire plays Imperial Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "robin-scobey": {
+    "name": "Robin Scobey",
+    "description": "Robin Scobey plays Imperial Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "bruce-boa": {
+    "name": "Bruce Boa",
+    "description": "Bruce Boa plays Rebel Force General Rieekan in Star Wars: Episode V - The Empire Strikes Back (1980). Bruce Boa also plays Poge Colonel in Full Metal Jacket (1987).",
+    "other": [
+      {
+        "title": "Full Metal Jacket",
+        "year": "1987",
+        "kind": "film"
+      }
+    ]
+  },
+  "christopher-malcolm": {
+    "name": "Christopher Malcolm",
+    "description": "Christopher Malcolm plays Rebel Force Zev (Rogue 2) in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "denis-lawson": {
+    "name": "Denis Lawson",
+    "description": "Denis Lawson plays Rebel Force Wedge (Rogue 3) in Star Wars: Episode V - The Empire Strikes Back (1980). Denis Lawson also plays Wedge in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "richard-oldfield": {
+    "name": "Richard Oldfield",
+    "description": "Richard Oldfield plays Rebel Force Hobbie (Rogue 4) in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "john-morton": {
+    "name": "John Morton",
+    "description": "John Morton plays Rebel Force Dak (Luke's Gunner) in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "ian-liston": {
+    "name": "Ian Liston",
+    "description": "Ian Liston plays Rebel Force Janson (Wedge's Gunner) in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "john-ratzenberger": {
+    "name": "John Ratzenberger",
+    "description": "John Ratzenberger plays Rebel Force Major Derlin in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "jack-mckenzie": {
+    "name": "Jack McKenzie",
+    "description": "Jack McKenzie plays Rebel Force Deck Lieutenant in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "jerry-harte": {
+    "name": "Jerry Harte",
+    "description": "Jerry Harte plays Rebel Force Head Controller in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "norman-chancer": {
+    "name": "Norman Chancer",
+    "description": "Norman Chancer plays Other Rebel Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "norwich-duff": {
+    "name": "Norwich Duff",
+    "description": "Norwich Duff plays Other Rebel Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "ray-hassett": {
+    "name": "Ray Hassett",
+    "description": "Ray Hassett plays Other Rebel Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "brigitte-kahn": {
+    "name": "Brigitte Kahn",
+    "description": "Brigitte Kahn plays Other Rebel Officer in Star Wars: Episode V - The Empire Strikes Back (1980).",
+    "other": []
+  },
+  "burnell-tucker": {
+    "name": "Burnell Tucker",
+    "description": "Burnell Tucker plays Other Rebel Officer in Star Wars: Episode V - The Empire Strikes Back (1980). Burnell Tucker also plays Policeman in The Shining (1980).",
+    "other": [
+      {
+        "title": "The Shining",
+        "year": "1980",
+        "kind": "film"
+      }
+    ]
+  },
+  "jack-nicholson": {
+    "name": "Jack Nicholson",
+    "description": "Jack Nicholson plays Jack Torrance in The Shining (1980). Jack Nicholson also plays Joker/Jack Napier in Batman (1989).",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
+  },
+  "shelley-duvall": {
+    "name": "Shelley Duvall",
+    "description": "Shelley Duvall plays Wendy Torrance in The Shining (1980).",
+    "other": []
+  },
+  "danny-lloyd": {
+    "name": "Danny Lloyd",
+    "description": "Danny Lloyd plays Danny in The Shining (1980).",
+    "other": []
+  },
+  "scatman-crothers": {
+    "name": "Scatman Crothers",
+    "description": "Scatman Crothers plays Hallorann in The Shining (1980).",
+    "other": []
+  },
+  "barry-nelson": {
+    "name": "Barry Nelson",
+    "description": "Barry Nelson plays Ullman in The Shining (1980).",
+    "other": []
+  },
+  "philip-stone": {
+    "name": "Philip Stone",
+    "description": "Philip Stone plays Grady in The Shining (1980).",
+    "other": []
+  },
+  "joe-turkel": {
+    "name": "Joe Turkel",
+    "description": "Joe Turkel plays Lloyd in The Shining (1980). Joe Turkel also plays Tyrell in Blade Runner (1982).",
+    "other": [
+      {
+        "title": "Blade Runner",
+        "year": "1982",
+        "kind": "film"
+      }
+    ]
+  },
+  "anne-jackson": {
+    "name": "Anne Jackson",
+    "description": "Anne Jackson plays Doctor in The Shining (1980).",
+    "other": []
+  },
+  "tony-burton": {
+    "name": "Tony Burton",
+    "description": "Tony Burton plays Durkin in The Shining (1980).",
+    "other": []
+  },
+  "lia-beldam": {
+    "name": "Lia Beldam",
+    "description": "Lia Beldam plays Young Woman in Bath in The Shining (1980).",
+    "other": []
+  },
+  "billie-gibson": {
+    "name": "Billie Gibson",
+    "description": "Billie Gibson plays Old Woman in Bath in The Shining (1980).",
+    "other": []
+  },
+  "barry-dennen": {
+    "name": "Barry Dennen",
+    "description": "Barry Dennen plays Watson in The Shining (1980).",
+    "other": []
+  },
+  "david-baxt": {
+    "name": "David Baxt",
+    "description": "David Baxt plays Forest Ranger 1 in The Shining (1980). David Baxt also plays Dr. Wayne in Batman (1989).",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      }
+    ]
+  },
+  "manning-redwood": {
+    "name": "Manning Redwood",
+    "description": "Manning Redwood plays Forest Ranger 2 in The Shining (1980).",
+    "other": []
+  },
+  "lisa-burns": {
+    "name": "Lisa Burns",
+    "description": "Lisa Burns plays Grady Daughter in The Shining (1980).",
+    "other": []
+  },
+  "louise-burns": {
+    "name": "Louise Burns",
+    "description": "Louise Burns plays Grady Daughter in The Shining (1980).",
+    "other": []
+  },
+  "robin-pappas": {
+    "name": "Robin Pappas",
+    "description": "Robin Pappas plays Nurse in The Shining (1980).",
+    "other": []
+  },
+  "alison-coleridge": {
+    "name": "Alison Coleridge",
+    "description": "Alison Coleridge plays Secretary in The Shining (1980).",
+    "other": []
+  },
+  "jana-shelden": {
+    "name": "Jana Shelden",
+    "description": "Jana Shelden plays Stewardess in The Shining (1980).",
+    "other": []
+  },
+  "kate-phelps": {
+    "name": "Kate Phelps",
+    "description": "Kate Phelps plays Receptionist in The Shining (1980).",
+    "other": []
+  },
+  "norman-gay": {
+    "name": "Norman Gay",
+    "description": "Norman Gay plays Injured Guest in The Shining (1980).",
+    "other": []
+  },
+  "dee-wallace": {
+    "name": "Dee Wallace",
+    "description": "Dee Wallace plays Mary in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "henry-thomas": {
+    "name": "Henry Thomas",
+    "description": "Henry Thomas plays Elliott in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "peter-coyote": {
+    "name": "Peter Coyote",
+    "description": "Peter Coyote plays Keys in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "robert-macnaughton": {
+    "name": "Robert MacNaughton",
+    "description": "Robert MacNaughton plays Michael in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "drew-barrymore": {
+    "name": "Drew Barrymore",
+    "description": "Drew Barrymore plays Gertie in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "k-c-martel": {
+    "name": "K.C. Martel",
+    "description": "K.C. Martel plays Greg in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "sean-frye": {
+    "name": "Sean Frye",
+    "description": "Sean Frye plays Steve in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "c-thomas-howell": {
+    "name": "C. Thomas Howell",
+    "description": "C. Thomas Howell plays Tyler in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "erika-eleniak": {
+    "name": "Erika Eleniak",
+    "description": "Erika Eleniak plays Pretty Girl in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "david-m-o-dell": {
+    "name": "David M. O'Dell",
+    "description": "David M. O'Dell plays Schoolboy in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "richard-swingler": {
+    "name": "Richard Swingler",
+    "description": "Richard Swingler plays Science Teacher in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "frank-toth": {
+    "name": "Frank Toth",
+    "description": "Frank Toth plays Policeman in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "robert-barton": {
+    "name": "Robert Barton",
+    "description": "Robert Barton plays Ultra Sound Man in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "michael-darrell": {
+    "name": "Michael Darrell",
+    "description": "Michael Darrell plays Van Man in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "david-berkson": {
+    "name": "David Berkson",
+    "description": "David Berkson plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "david-carlberg": {
+    "name": "David Carlberg",
+    "description": "David Carlberg plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "milt-kogan": {
+    "name": "Milt Kogan",
+    "description": "Milt Kogan plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "alexander-lampone": {
+    "name": "Alexander Lampone",
+    "description": "Alexander Lampone plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "rhoda-makoff": {
+    "name": "Rhoda Makoff",
+    "description": "Rhoda Makoff plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "robert-d-murphy": {
+    "name": "Robert D. Murphy",
+    "description": "Robert D. Murphy plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "richard-pesavento": {
+    "name": "Richard Pesavento",
+    "description": "Richard Pesavento plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "tom-sherry": {
+    "name": "Tom Sherry",
+    "description": "Tom Sherry plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "susan-cameron": {
+    "name": "Susan Cameron",
+    "description": "Susan Cameron plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "will-fowler-jr": {
+    "name": "Will Fowler Jr.",
+    "description": "Will Fowler Jr. plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "barbara-hartnett": {
+    "name": "Barbara Hartnett",
+    "description": "Barbara Hartnett plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "diane-lampone": {
+    "name": "Diane Lampone",
+    "description": "Diane Lampone plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "mary-stein": {
+    "name": "Mary Stein",
+    "description": "Mary Stein plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "mitch-suskin": {
+    "name": "Mitch Suskin",
+    "description": "Mitch Suskin plays Medical Unit in E.T. the Extra-Terrestrial (1982).",
+    "other": []
+  },
+  "rutger-hauer": {
+    "name": "Rutger Hauer",
+    "description": "Rutger Hauer plays Batty in Blade Runner (1982).",
+    "other": []
+  },
+  "sean-young": {
+    "name": "Sean Young",
+    "description": "Sean Young plays Rachael in Blade Runner (1982).",
+    "other": []
+  },
+  "edward-james-olmos": {
+    "name": "Edward James Olmos",
+    "description": "Edward James Olmos plays Gaff in Blade Runner (1982).",
+    "other": []
+  },
+  "m-emmet-walsh": {
+    "name": "M. Emmet Walsh",
+    "description": "M. Emmet Walsh plays Bryant in Blade Runner (1982).",
+    "other": []
+  },
+  "daryl-hannah": {
+    "name": "Daryl Hannah",
+    "description": "Daryl Hannah plays Pris in Blade Runner (1982).",
+    "other": []
+  },
+  "brion-james": {
+    "name": "Brion James",
+    "description": "Brion James plays Leon in Blade Runner (1982).",
+    "other": []
+  },
+  "joanna-cassidy": {
+    "name": "Joanna Cassidy",
+    "description": "Joanna Cassidy plays Zhora in Blade Runner (1982).",
+    "other": []
+  },
+  "james-hong": {
+    "name": "James Hong",
+    "description": "James Hong plays Chew in Blade Runner (1982).",
+    "other": []
+  },
+  "morgan-paull": {
+    "name": "Morgan Paull",
+    "description": "Morgan Paull plays Holden in Blade Runner (1982).",
+    "other": []
+  },
+  "kevin-thompson": {
+    "name": "Kevin Thompson",
+    "description": "Kevin Thompson plays Bear in Blade Runner (1982). Kevin Thompson also plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": [
+      {
+        "title": "Star Wars: Episode VI - Return of the Jedi",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "john-edward-allen": {
+    "name": "John Edward Allen",
+    "description": "John Edward Allen plays Kaiser in Blade Runner (1982).",
+    "other": []
+  },
+  "hy-pyke": {
+    "name": "Hy Pyke",
+    "description": "Hy Pyke plays Taffey Lewis in Blade Runner (1982).",
+    "other": []
+  },
+  "kimiko-hiroshige": {
+    "name": "Kimiko Hiroshige",
+    "description": "Kimiko Hiroshige plays Cambodian Lady in Blade Runner (1982).",
+    "other": []
+  },
+  "bob-okazaki": {
+    "name": "Bob Okazaki",
+    "description": "Bob Okazaki plays Sushi Master in Blade Runner (1982).",
+    "other": []
+  },
+  "carolyn-demirjian": {
+    "name": "Carolyn DeMirjian",
+    "description": "Carolyn DeMirjian plays Saleslady in Blade Runner (1982).",
+    "other": []
+  },
+  "sebastian-shaw": {
+    "name": "Sebastian Shaw",
+    "description": "Sebastian Shaw plays Anakin Skywalker in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "ian-mcdiarmid": {
+    "name": "Ian McDiarmid",
+    "description": "Ian McDiarmid plays The Emperor in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "james-earl-jones": {
+    "name": "James Earl Jones",
+    "description": "James Earl Jones plays Darth Vader (voice) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "michael-pennington": {
+    "name": "Michael Pennington",
+    "description": "Michael Pennington plays Moff Jerjerrod in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "michael-carter": {
+    "name": "Michael Carter",
+    "description": "Michael Carter plays Bib Fortuna in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "tim-rose": {
+    "name": "Tim Rose",
+    "description": "Tim Rose plays Admiral Ackbar in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "dermot-crowley": {
+    "name": "Dermot Crowley",
+    "description": "Dermot Crowley plays General Madine in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "caroline-blakiston": {
+    "name": "Caroline Blakiston",
+    "description": "Caroline Blakiston plays Mon Mothma in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "warwick-davis": {
+    "name": "Warwick Davis",
+    "description": "Warwick Davis plays Wicket in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "femi-taylor": {
+    "name": "Femi Taylor",
+    "description": "Femi Taylor plays Oola in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "annie-arbogast": {
+    "name": "Annie Arbogast",
+    "description": "Annie Arbogast plays Sy Snootles in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "claire-davenport": {
+    "name": "Claire Davenport",
+    "description": "Claire Davenport plays Fat Dancer in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "mike-edmonds": {
+    "name": "Mike Edmonds",
+    "description": "Mike Edmonds plays Logray in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "jane-busby": {
+    "name": "Jane Busby",
+    "description": "Jane Busby plays Chief Chirpa in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "malcolm-dixon": {
+    "name": "Malcolm Dixon",
+    "description": "Malcolm Dixon plays Ewok Warrior in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "mike-cottrell": {
+    "name": "Mike Cottrell",
+    "description": "Mike Cottrell plays Ewok Warrior in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "nicolas-read": {
+    "name": "Nicolas Read",
+    "description": "Nicolas Read plays Nicki in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "adam-bareham": {
+    "name": "Adam Bareham",
+    "description": "Adam Bareham plays Stardestroyer Controller #1 in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "jonathan-oliver": {
+    "name": "Jonathan Oliver",
+    "description": "Jonathan Oliver plays Stardestroyer Controller #2 in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "pip-miller": {
+    "name": "Pip Miller",
+    "description": "Pip Miller plays Stardestroyer Captain #1 in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "tom-mannion": {
+    "name": "Tom Mannion",
+    "description": "Tom Mannion plays Stardestroyer Captain #2 in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "margo-apostolos": {
+    "name": "Margo Apostolos",
+    "description": "Margo Apostolos plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "ray-armstrong": {
+    "name": "Ray Armstrong",
+    "description": "Ray Armstrong plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "eileen-baker": {
+    "name": "Eileen Baker",
+    "description": "Eileen Baker plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "michael-henbury-ballan": {
+    "name": "Michael Henbury Ballan",
+    "description": "Michael Henbury Ballan plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "bobby-bell": {
+    "name": "Bobby Bell",
+    "description": "Bobby Bell plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "patty-bell": {
+    "name": "Patty Bell",
+    "description": "Patty Bell plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "alan-bennett": {
+    "name": "Alan Bennett",
+    "description": "Alan Bennett plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "sarah-bennett": {
+    "name": "Sarah Bennett",
+    "description": "Sarah Bennett plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "pamela-betts": {
+    "name": "Pamela Betts",
+    "description": "Pamela Betts plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "danny-blackner": {
+    "name": "Danny Blackner",
+    "description": "Danny Blackner plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "linda-bowley": {
+    "name": "Linda Bowley",
+    "description": "Linda Bowley plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "peter-burroughs": {
+    "name": "Peter Burroughs",
+    "description": "Peter Burroughs plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "debbie-lee-carrington": {
+    "name": "Debbie Lee Carrington",
+    "description": "Debbie Lee Carrington plays Romba Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "maureen-charlton": {
+    "name": "Maureen Charlton",
+    "description": "Maureen Charlton plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "willie-coppen": {
+    "name": "Willie Coppen",
+    "description": "Willie Coppen plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "sadie-corre": {
+    "name": "Sadie Corre",
+    "description": "Sadie Corre plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "tony-cox": {
+    "name": "Tony Cox",
+    "description": "Tony Cox plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "john-cumming": {
+    "name": "John Cumming",
+    "description": "John Cumming plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "jean-d-agostino": {
+    "name": "Jean D'Agostino",
+    "description": "Jean D'Agostino plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "luis-de-jesus": {
+    "name": "Luis De Jesus",
+    "description": "Luis De Jesus plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "debbie-dixon": {
+    "name": "Debbie Dixon",
+    "description": "Debbie Dixon plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "margarita-farrell": {
+    "name": "Margarita Farrell",
+    "description": "Margarita Farrell plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "phil-fondacaro": {
+    "name": "Phil Fondacaro",
+    "description": "Phil Fondacaro plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "sal-fondacaro": {
+    "name": "Sal Fondacaro",
+    "description": "Sal Fondacaro plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "tony-friel": {
+    "name": "Tony Friel",
+    "description": "Tony Friel plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "daniel-frishman": {
+    "name": "Daniel Frishman",
+    "description": "Daniel Frishman plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "john-ghavan": {
+    "name": "John Ghavan",
+    "description": "John Ghavan plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "michael-gilden": {
+    "name": "Michael Gilden",
+    "description": "Michael Gilden plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "paul-grant": {
+    "name": "Paul Grant",
+    "description": "Paul Grant plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "lydia-green": {
+    "name": "Lydia Green",
+    "description": "Lydia Green plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "lars-green": {
+    "name": "Lars Green",
+    "description": "Lars Green plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "pam-grizz": {
+    "name": "Pam Grizz",
+    "description": "Pam Grizz plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "andrew-herd": {
+    "name": "Andrew Herd",
+    "description": "Andrew Herd plays Ewok/Jawa in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "j-j-jackson": {
+    "name": "J.J. Jackson",
+    "description": "J.J. Jackson plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "trevor-jones": {
+    "name": "Trevor Jones",
+    "description": "Trevor Jones plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "glynn-jones": {
+    "name": "Glynn Jones",
+    "description": "Glynn Jones plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "karen-lay": {
+    "name": "Karen Lay",
+    "description": "Karen Lay plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "john-lummiss": {
+    "name": "John Lummiss",
+    "description": "John Lummiss plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "nancy-maclean": {
+    "name": "Nancy Maclean",
+    "description": "Nancy Maclean plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "peter-mandell": {
+    "name": "Peter Mandell",
+    "description": "Peter Mandell plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "carole-morris": {
+    "name": "Carole Morris",
+    "description": "Carole Morris plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "stacie-nichols": {
+    "name": "Stacie Nichols",
+    "description": "Stacie Nichols plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "chris-nunn": {
+    "name": "Chris Nunn",
+    "description": "Chris Nunn plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "barbara-o-laughlin": {
+    "name": "Barbara O'Laughlin",
+    "description": "Barbara O'Laughlin plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "brian-orenstein": {
+    "name": "Brian Orenstein",
+    "description": "Brian Orenstein plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "harrell-parker-jr": {
+    "name": "Harrell Parker Jr.",
+    "description": "Harrell Parker Jr. plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "john-pedrick": {
+    "name": "John Pedrick",
+    "description": "John Pedrick plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "april-perkins": {
+    "name": "April Perkins",
+    "description": "April Perkins plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "ronnie-phillips": {
+    "name": "Ronnie Phillips",
+    "description": "Ronnie Phillips plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "katie-purvis": {
+    "name": "Katie Purvis",
+    "description": "Katie Purvis plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "carol-read": {
+    "name": "Carol Read",
+    "description": "Carol Read plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "nicholas-read": {
+    "name": "Nicholas Read",
+    "description": "Nicholas Read plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "diana-reynolds": {
+    "name": "Diana Reynolds",
+    "description": "Diana Reynolds plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "daniel-rodgers": {
+    "name": "Daniel Rodgers",
+    "description": "Daniel Rodgers plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "chris-romano": {
+    "name": "Chris Romano",
+    "description": "Chris Romano plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "dean-shackelford": {
+    "name": "Dean Shackelford",
+    "description": "Dean Shackelford plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "felix-silla": {
+    "name": "Felix Silla",
+    "description": "Felix Silla plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "linda-spriggs": {
+    "name": "Linda Spriggs",
+    "description": "Linda Spriggs plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "gerald-staddon": {
+    "name": "Gerald Staddon",
+    "description": "Gerald Staddon plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "josephine-staddon": {
+    "name": "Josephine Staddon",
+    "description": "Josephine Staddon plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "kendra-wall": {
+    "name": "Kendra Wall",
+    "description": "Kendra Wall plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "brian-wheeler": {
+    "name": "Brian Wheeler",
+    "description": "Brian Wheeler plays Ewok/Jawa in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "butch-wilhelm": {
+    "name": "Butch Wilhelm",
+    "description": "Butch Wilhelm plays Ewok in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "dalyn-chew": {
+    "name": "Dalyn Chew",
+    "description": "Dalyn Chew plays Jedi Rocks Dancer (special edition) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "celia-fushille-burke": {
+    "name": "Celia Fushille-Burke",
+    "description": "Celia Fushille-Burke plays Jedi Rocks Dancer (special edition) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "mercedes-ngoh": {
+    "name": "Mercedes Ngoh",
+    "description": "Mercedes Ngoh plays Jedi Rocks Dancer (special edition) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "jennifer-jaffe": {
+    "name": "Jennifer Jaffe",
+    "description": "Jennifer Jaffe plays Jedi Rocks Dancer (special edition) in Star Wars: Episode VI - Return of the Jedi (1983).",
+    "other": []
+  },
+  "arnold-schwarzenegger": {
+    "name": "Arnold Schwarzenegger",
+    "description": "Arnold Schwarzenegger plays Terminator in The Terminator (1984).",
+    "other": []
+  },
+  "paul-winfield": {
+    "name": "Paul Winfield",
+    "description": "Paul Winfield plays Traxler in The Terminator (1984).",
+    "other": []
+  },
+  "lance-henriksen": {
+    "name": "Lance Henriksen",
+    "description": "Lance Henriksen plays Vukovich in The Terminator (1984). Lance Henriksen also plays Bishop in Aliens (1986).",
+    "other": [
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
+  },
+  "rick-rossovich": {
+    "name": "Rick Rossovich",
+    "description": "Rick Rossovich plays Matt in The Terminator (1984). Rick Rossovich also plays Slider in Top Gun (1986).",
+    "other": [
+      {
+        "title": "Top Gun",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
+  },
+  "bess-motta": {
+    "name": "Bess Motta",
+    "description": "Bess Motta plays Ginger in The Terminator (1984).",
+    "other": []
+  },
+  "earl-boen": {
+    "name": "Earl Boen",
+    "description": "Earl Boen plays Silberman in The Terminator (1984).",
+    "other": []
+  },
+  "dick-miller": {
+    "name": "Dick Miller",
+    "description": "Dick Miller plays Pawn Shop Clerk in The Terminator (1984).",
+    "other": []
+  },
+  "shawn-schepps": {
+    "name": "Shawn Schepps",
+    "description": "Shawn Schepps plays Nancy in The Terminator (1984).",
+    "other": []
+  },
+  "bruce-m-kerner": {
+    "name": "Bruce M. Kerner",
+    "description": "Bruce M. Kerner plays Desk Sergeant in The Terminator (1984).",
+    "other": []
+  },
+  "franco-columbu": {
+    "name": "Franco Columbu",
+    "description": "Franco Columbu plays Future Terminator in The Terminator (1984).",
+    "other": []
+  },
+  "bill-paxton": {
+    "name": "Bill Paxton",
+    "description": "Bill Paxton plays Punk Leader in The Terminator (1984). Bill Paxton also plays Private Hudson in Aliens (1986).",
+    "other": [
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
+  },
+  "brad-rearden": {
+    "name": "Brad Rearden",
+    "description": "Brad Rearden plays Punk (scenes deleted) in The Terminator (1984).",
+    "other": []
+  },
+  "brian-thompson": {
+    "name": "Brian Thompson",
+    "description": "Brian Thompson plays Punk in The Terminator (1984).",
+    "other": []
+  },
+  "william-wisher": {
+    "name": "William Wisher",
+    "description": "William Wisher plays Policeman in The Terminator (1984).",
+    "other": []
+  },
+  "ken-fritz": {
+    "name": "Ken Fritz",
+    "description": "Ken Fritz plays Policeman in The Terminator (1984).",
+    "other": []
+  },
+  "tom-oberhaus": {
+    "name": "Tom Oberhaus",
+    "description": "Tom Oberhaus plays Policeman in The Terminator (1984).",
+    "other": []
+  },
+  "ed-dogans": {
+    "name": "Ed Dogans",
+    "description": "Ed Dogans plays Cop in Alley in The Terminator (1984).",
+    "other": []
+  },
+  "joe-farago": {
+    "name": "Joe Farago",
+    "description": "Joe Farago plays TV Anchorman in The Terminator (1984).",
+    "other": []
+  },
+  "hettie-lynne-hurtes": {
+    "name": "Hettie Lynne Hurtes",
+    "description": "Hettie Lynne Hurtes plays TV Anchorwoman in The Terminator (1984).",
+    "other": []
+  },
+  "tony-mirelez": {
+    "name": "Tony Mirelez",
+    "description": "Tony Mirelez plays Station Attendant in The Terminator (1984).",
+    "other": []
+  },
+  "philip-gordon": {
+    "name": "Philip Gordon",
+    "description": "Philip Gordon plays Mexican Boy in The Terminator (1984).",
+    "other": []
+  },
+  "anthony-trujillo": {
+    "name": "Anthony Trujillo",
+    "description": "Anthony Trujillo plays Mexican Boy in The Terminator (1984).",
+    "other": []
+  },
+  "stan-yale": {
+    "name": "Stan Yale",
+    "description": "Stan Yale plays Derelict in The Terminator (1984).",
+    "other": []
+  },
+  "al-kahn": {
+    "name": "Al Kahn",
+    "description": "Al Kahn plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "leslie-morris": {
+    "name": "Leslie Morris",
+    "description": "Leslie Morris plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "hugh-farrington": {
+    "name": "Hugh Farrington",
+    "description": "Hugh Farrington plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "harriet-medin": {
+    "name": "Harriet Medin",
+    "description": "Harriet Medin plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "loree-frazier": {
+    "name": "Loree Frazier",
+    "description": "Loree Frazier plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "james-ralston": {
+    "name": "James Ralston",
+    "description": "James Ralston plays Customer in The Terminator (1984).",
+    "other": []
+  },
+  "norman-friedman": {
+    "name": "Norman Friedman",
+    "description": "Norman Friedman plays Cleaning Man in The Terminator (1984).",
+    "other": []
+  },
+  "barbara-powers": {
+    "name": "Barbara Powers",
+    "description": "Barbara Powers plays Ticket Taker in The Terminator (1984).",
+    "other": []
+  },
+  "wayne-stone": {
+    "name": "Wayne Stone",
+    "description": "Wayne Stone plays Tanker Driver in The Terminator (1984).",
+    "other": []
+  },
+  "david-michels": {
+    "name": "David Michels",
+    "description": "David Michels plays Tanker Partner in The Terminator (1984).",
+    "other": []
+  },
+  "john-e-bristol": {
+    "name": "John E. Bristol",
+    "description": "John E. Bristol plays Phone Booth Man in The Terminator (1984).",
+    "other": []
+  },
+  "webster-williams": {
+    "name": "Webster Williams",
+    "description": "Webster Williams plays Reporter in The Terminator (1984).",
+    "other": []
+  },
+  "patrick-pinney": {
+    "name": "Patrick Pinney",
+    "description": "Patrick Pinney plays Bar Customer in The Terminator (1984).",
+    "other": []
+  },
+  "bill-w-richmond": {
+    "name": "Bill W. Richmond",
+    "description": "Bill W. Richmond plays Bartender in The Terminator (1984).",
+    "other": []
+  },
+  "chino-fats-williams": {
+    "name": "Chino 'Fats' Williams",
+    "description": "Chino 'Fats' Williams plays Truck Driver in The Terminator (1984).",
+    "other": []
+  },
+  "greg-robbins": {
+    "name": "Greg Robbins",
+    "description": "Greg Robbins plays Motel Customer in The Terminator (1984).",
+    "other": []
+  },
+  "marianne-muellerleile": {
+    "name": "Marianne Muellerleile",
+    "description": "Marianne Muellerleile plays Wrong Sarah in The Terminator (1984).",
+    "other": []
+  },
+  "john-durban": {
+    "name": "John Durban",
+    "description": "John Durban plays Sentry in The Terminator (1984).",
+    "other": []
+  },
+  "dan-aykroyd": {
+    "name": "Dan Aykroyd",
+    "description": "Dan Aykroyd plays Dr. Raymond Stantz in Ghostbusters (1984).",
+    "other": []
+  },
+  "sigourney-weaver": {
+    "name": "Sigourney Weaver",
+    "description": "Sigourney Weaver plays Dana Barrett in Ghostbusters (1984). Sigourney Weaver also plays Ripley in Aliens (1986).",
+    "other": [
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
+  },
+  "harold-ramis": {
+    "name": "Harold Ramis",
+    "description": "Harold Ramis plays Dr. Egon Spengler in Ghostbusters (1984).",
+    "other": []
+  },
+  "rick-moranis": {
+    "name": "Rick Moranis",
+    "description": "Rick Moranis plays Louis Tully in Ghostbusters (1984).",
+    "other": []
+  },
+  "annie-potts": {
+    "name": "Annie Potts",
+    "description": "Annie Potts plays Janine Melnitz in Ghostbusters (1984).",
+    "other": []
+  },
+  "ernie-hudson": {
+    "name": "Ernie Hudson",
+    "description": "Ernie Hudson plays Winston Zeddmore in Ghostbusters (1984).",
+    "other": []
+  },
+  "david-margulies": {
+    "name": "David Margulies",
+    "description": "David Margulies plays Mayor in Ghostbusters (1984).",
+    "other": []
+  },
+  "steven-tash": {
+    "name": "Steven Tash",
+    "description": "Steven Tash plays Male Student in Ghostbusters (1984).",
+    "other": []
+  },
+  "jennifer-runyon": {
+    "name": "Jennifer Runyon",
+    "description": "Jennifer Runyon plays Female Student in Ghostbusters (1984).",
+    "other": []
+  },
+  "slavitza-jovan": {
+    "name": "Slavitza Jovan",
+    "description": "Slavitza Jovan plays Gozer in Ghostbusters (1984).",
+    "other": []
+  },
+  "michael-ensign": {
+    "name": "Michael Ensign",
+    "description": "Michael Ensign plays Hotel Manager in Ghostbusters (1984).",
+    "other": []
+  },
+  "alice-drummond": {
+    "name": "Alice Drummond",
+    "description": "Alice Drummond plays Librarian in Ghostbusters (1984).",
+    "other": []
+  },
+  "jordan-charney": {
+    "name": "Jordan Charney",
+    "description": "Jordan Charney plays Dean Yeager in Ghostbusters (1984).",
+    "other": []
+  },
+  "timothy-carhart": {
+    "name": "Timothy Carhart",
+    "description": "Timothy Carhart plays Violinist in Ghostbusters (1984).",
+    "other": []
+  },
+  "john-rothman": {
+    "name": "John Rothman",
+    "description": "John Rothman plays Library Administrator in Ghostbusters (1984).",
+    "other": []
+  },
+  "tom-mcdermott": {
+    "name": "Tom McDermott",
+    "description": "Tom McDermott plays Archbishop in Ghostbusters (1984).",
+    "other": []
+  },
+  "roger-grimsby": {
+    "name": "Roger Grimsby",
+    "description": "Roger Grimsby plays Roger Grimsby in Ghostbusters (1984).",
+    "other": []
+  },
+  "larry-king": {
+    "name": "Larry King",
+    "description": "Larry King plays Larry King in Ghostbusters (1984).",
+    "other": []
+  },
+  "joe-franklin": {
+    "name": "Joe Franklin",
+    "description": "Joe Franklin plays Joe Franklin in Ghostbusters (1984).",
+    "other": []
+  },
+  "casey-kasem": {
+    "name": "Casey Kasem",
+    "description": "Casey Kasem plays Casey Kasem (voice) in Ghostbusters (1984).",
+    "other": []
+  },
+  "john-ring": {
+    "name": "John Ring",
+    "description": "John Ring plays Fire Commissioner in Ghostbusters (1984).",
+    "other": []
+  },
+  "norman-matlock": {
+    "name": "Norman Matlock",
+    "description": "Norman Matlock plays Police Commissioner in Ghostbusters (1984).",
+    "other": []
+  },
+  "joe-cirillo": {
+    "name": "Joe Cirillo",
+    "description": "Joe Cirillo plays Police Captain in Ghostbusters (1984).",
+    "other": []
+  },
+  "joe-schmieg": {
+    "name": "Joe Schmieg",
+    "description": "Joe Schmieg plays Police Sergeant in Ghostbusters (1984).",
+    "other": []
+  },
+  "reginald-veljohnson": {
+    "name": "Reginald VelJohnson",
+    "description": "Reginald VelJohnson plays Jail Guard in Ghostbusters (1984). Reginald VelJohnson also plays Sgt. Al Powell in Die Hard (1988).",
+    "other": [
+      {
+        "title": "Die Hard",
+        "year": "1988",
+        "kind": "film"
+      }
+    ]
+  },
+  "rhoda-gemignani": {
+    "name": "Rhoda Gemignani",
+    "description": "Rhoda Gemignani plays Real Estate Woman in Ghostbusters (1984).",
+    "other": []
+  },
+  "murray-rubin": {
+    "name": "Murray Rubin",
+    "description": "Murray Rubin plays Man at Elevator in Ghostbusters (1984).",
+    "other": []
+  },
+  "larry-dilg": {
+    "name": "Larry Dilg",
+    "description": "Larry Dilg plays Con Edison Man in Ghostbusters (1984).",
+    "other": []
+  },
+  "danny-stone": {
+    "name": "Danny Stone",
+    "description": "Danny Stone plays Coachman in Ghostbusters (1984).",
+    "other": []
+  },
+  "patty-freedman": {
+    "name": "Patty Freedman",
+    "description": "Patty Freedman plays Woman at Party in Ghostbusters (1984).",
+    "other": []
+  },
+  "jean-kasem": {
+    "name": "Jean Kasem",
+    "description": "Jean Kasem plays Tall Woman at Party in Ghostbusters (1984).",
+    "other": []
+  },
+  "lenny-del-genio": {
+    "name": "Lenny Del Genio",
+    "description": "Lenny Del Genio plays Doorman in Ghostbusters (1984).",
+    "other": []
+  },
+  "frances-e-nealy": {
+    "name": "Frances E. Nealy",
+    "description": "Frances E. Nealy plays Chambermaid in Ghostbusters (1984).",
+    "other": []
+  },
+  "sam-moses": {
+    "name": "Sam Moses",
+    "description": "Sam Moses plays Hot Dog Vendor in Ghostbusters (1984).",
+    "other": []
+  },
+  "christopher-wynkoop": {
+    "name": "Christopher Wynkoop",
+    "description": "Christopher Wynkoop plays TV Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "winston-may": {
+    "name": "Winston May",
+    "description": "Winston May plays Businessman in Cab in Ghostbusters (1984).",
+    "other": []
+  },
+  "tommy-hollis": {
+    "name": "Tommy Hollis",
+    "description": "Tommy Hollis plays Mayor's Aide in Ghostbusters (1984).",
+    "other": []
+  },
+  "eda-reiss-merin": {
+    "name": "Eda Reiss Merin",
+    "description": "Eda Reiss Merin plays Louis's Neighbor in Ghostbusters (1984).",
+    "other": []
+  },
+  "ric-mancini": {
+    "name": "Ric Mancini",
+    "description": "Ric Mancini plays Policeman at Apartment in Ghostbusters (1984).",
+    "other": []
+  },
+  "kathryn-janssen": {
+    "name": "Kathryn Janssen",
+    "description": "Kathryn Janssen plays Mrs. Van Hoffman in Ghostbusters (1984).",
+    "other": []
+  },
+  "stanley-grover": {
+    "name": "Stanley Grover",
+    "description": "Stanley Grover plays Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "carol-ann-henry": {
+    "name": "Carol Ann Henry",
+    "description": "Carol Ann Henry plays Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "james-hardie": {
+    "name": "James Hardie",
+    "description": "James Hardie plays Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "frantz-turner": {
+    "name": "Frantz Turner",
+    "description": "Frantz Turner plays Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "nancy-kelly": {
+    "name": "Nancy Kelly",
+    "description": "Nancy Kelly plays Reporter in Ghostbusters (1984).",
+    "other": []
+  },
+  "paul-trafas": {
+    "name": "Paul Trafas",
+    "description": "Paul Trafas plays Ted Fleming in Ghostbusters (1984).",
+    "other": []
+  },
+  "cheryl-birchenfield": {
+    "name": "Cheryl Birchenfield",
+    "description": "Cheryl Birchenfield plays Annette Fleming in Ghostbusters (1984).",
+    "other": []
+  },
+  "ruth-oliver": {
+    "name": "Ruth Oliver",
+    "description": "Ruth Oliver plays Library Ghost in Ghostbusters (1984).",
+    "other": []
+  },
+  "kymberly-herrin": {
+    "name": "Kymberly Herrin",
+    "description": "Kymberly Herrin plays Dream Ghost in Ghostbusters (1984).",
+    "other": []
+  },
+  "emilio-estevez": {
+    "name": "Emilio Estevez",
+    "description": "Emilio Estevez plays Andrew Clark in The Breakfast Club (1985).",
+    "other": []
+  },
+  "paul-gleason": {
+    "name": "Paul Gleason",
+    "description": "Paul Gleason plays Richard Vernon in The Breakfast Club (1985). Paul Gleason also plays Dwayne T. Robinson in Die Hard (1988).",
+    "other": [
+      {
+        "title": "Die Hard",
+        "year": "1988",
+        "kind": "film"
+      }
+    ]
+  },
+  "john-kapelos": {
+    "name": "John Kapelos",
+    "description": "John Kapelos plays Carl in The Breakfast Club (1985).",
+    "other": []
+  },
+  "judd-nelson": {
+    "name": "Judd Nelson",
+    "description": "Judd Nelson plays John Bender in The Breakfast Club (1985).",
+    "other": []
+  },
+  "molly-ringwald": {
+    "name": "Molly Ringwald",
+    "description": "Molly Ringwald plays Claire Standish in The Breakfast Club (1985).",
+    "other": []
+  },
+  "ally-sheedy": {
+    "name": "Ally Sheedy",
+    "description": "Ally Sheedy plays Allison Reynolds in The Breakfast Club (1985).",
+    "other": []
+  },
+  "perry-crawford": {
+    "name": "Perry Crawford",
+    "description": "Perry Crawford plays Allison's Father in The Breakfast Club (1985).",
+    "other": []
+  },
+  "mary-christian": {
+    "name": "Mary Christian",
+    "description": "Mary Christian plays Brian's Sister in The Breakfast Club (1985).",
+    "other": []
+  },
+  "tim-gamble": {
+    "name": "Tim Gamble",
+    "description": "Tim Gamble plays Claire's Father in The Breakfast Club (1985).",
+    "other": []
+  },
+  "fran-gargano": {
+    "name": "Fran Gargano",
+    "description": "Fran Gargano plays Allison's Mom in The Breakfast Club (1985).",
+    "other": []
+  },
+  "mercedes-hall": {
+    "name": "Mercedes Hall",
+    "description": "Mercedes Hall plays Brian's Mom in The Breakfast Club (1985).",
+    "other": []
+  },
+  "carrie-henn": {
+    "name": "Carrie Henn",
+    "description": "Carrie Henn plays Newt in Aliens (1986).",
+    "other": []
+  },
+  "jenette-goldstein": {
+    "name": "Jenette Goldstein",
+    "description": "Jenette Goldstein plays Private Vasquez in Aliens (1986).",
+    "other": []
+  },
+  "al-matthews": {
+    "name": "Al Matthews",
+    "description": "Al Matthews plays Sergeant Apone in Aliens (1986).",
+    "other": []
+  },
+  "mark-rolston": {
+    "name": "Mark Rolston",
+    "description": "Mark Rolston plays Private Drake in Aliens (1986).",
+    "other": []
+  },
+  "ricco-ross": {
+    "name": "Ricco Ross",
+    "description": "Ricco Ross plays Private Frost in Aliens (1986).",
+    "other": []
+  },
+  "colette-hiller": {
+    "name": "Colette Hiller",
+    "description": "Colette Hiller plays Corporal Ferro in Aliens (1986).",
+    "other": []
+  },
+  "daniel-kash": {
+    "name": "Daniel Kash",
+    "description": "Daniel Kash plays Private Spunkmeyer in Aliens (1986).",
+    "other": []
+  },
+  "cynthia-dale-scott": {
+    "name": "Cynthia Dale Scott",
+    "description": "Cynthia Dale Scott plays Corporal Dietrich in Aliens (1986).",
+    "other": []
+  },
+  "tip-tipping": {
+    "name": "Tip Tipping",
+    "description": "Tip Tipping plays Private Crowe in Aliens (1986).",
+    "other": []
+  },
+  "trevor-steedman": {
+    "name": "Trevor Steedman",
+    "description": "Trevor Steedman plays Private Wierzbowski in Aliens (1986).",
+    "other": []
+  },
+  "paul-maxwell": {
+    "name": "Paul Maxwell",
+    "description": "Paul Maxwell plays Van Leuwen in Aliens (1986).",
+    "other": []
+  },
+  "valerie-colgan": {
+    "name": "Valerie Colgan",
+    "description": "Valerie Colgan plays ECA Rep in Aliens (1986).",
+    "other": []
+  },
+  "alan-polonsky": {
+    "name": "Alan Polonsky",
+    "description": "Alan Polonsky plays Insurance Man in Aliens (1986).",
+    "other": []
+  },
+  "alibe-parsons": {
+    "name": "Alibe Parsons",
+    "description": "Alibe Parsons plays Med Tech in Aliens (1986).",
+    "other": []
+  },
+  "blain-fairman": {
+    "name": "Blain Fairman",
+    "description": "Blain Fairman plays Doctor in Aliens (1986).",
+    "other": []
+  },
+  "barbara-coles": {
+    "name": "Barbara Coles",
+    "description": "Barbara Coles plays Cocooned Woman in Aliens (1986).",
+    "other": []
+  },
+  "carl-toop": {
+    "name": "Carl Toop",
+    "description": "Carl Toop plays Alien Warrior in Aliens (1986).",
+    "other": []
+  },
+  "john-lees": {
+    "name": "John Lees",
+    "description": "John Lees plays Power Loader Operator in Aliens (1986).",
+    "other": []
+  },
+  "tom-cruise": {
+    "name": "Tom Cruise",
+    "description": "Tom Cruise plays Maverick in Top Gun (1986).",
+    "other": []
+  },
+  "kelly-mcgillis": {
+    "name": "Kelly McGillis",
+    "description": "Kelly McGillis plays Charlie in Top Gun (1986).",
+    "other": []
+  },
+  "val-kilmer": {
+    "name": "Val Kilmer",
+    "description": "Val Kilmer plays Ice in Top Gun (1986).",
+    "other": []
+  },
+  "anthony-edwards": {
+    "name": "Anthony Edwards",
+    "description": "Anthony Edwards plays Goose in Top Gun (1986).",
+    "other": []
+  },
+  "tom-skerritt": {
+    "name": "Tom Skerritt",
+    "description": "Tom Skerritt plays Viper in Top Gun (1986).",
+    "other": []
+  },
+  "michael-ironside": {
+    "name": "Michael Ironside",
+    "description": "Michael Ironside plays Jester in Top Gun (1986).",
+    "other": []
+  },
+  "john-stockwell": {
+    "name": "John Stockwell",
+    "description": "John Stockwell plays Cougar in Top Gun (1986).",
+    "other": []
+  },
+  "barry-tubb": {
+    "name": "Barry Tubb",
+    "description": "Barry Tubb plays Wolfman in Top Gun (1986).",
+    "other": []
+  },
+  "tim-robbins": {
+    "name": "Tim Robbins",
+    "description": "Tim Robbins plays Merlin in Top Gun (1986).",
+    "other": []
+  },
+  "clarence-gilyard-jr": {
+    "name": "Clarence Gilyard Jr.",
+    "description": "Clarence Gilyard Jr. plays Sundown in Top Gun (1986). Clarence Gilyard Jr. also plays Theo in Die Hard (1988).",
+    "other": [
+      {
+        "title": "Die Hard",
+        "year": "1988",
+        "kind": "film"
+      }
+    ]
+  },
+  "whip-hubley": {
+    "name": "Whip Hubley",
+    "description": "Whip Hubley plays Hollywood in Top Gun (1986).",
+    "other": []
+  },
+  "meg-ryan": {
+    "name": "Meg Ryan",
+    "description": "Meg Ryan plays Carole in Top Gun (1986).",
+    "other": []
+  },
+  "adrian-pasdar": {
+    "name": "Adrian Pasdar",
+    "description": "Adrian Pasdar plays Chipper in Top Gun (1986).",
+    "other": []
+  },
+  "randall-brady": {
+    "name": "Randall Brady",
+    "description": "Randall Brady plays Lt. Davis in Top Gun (1986).",
+    "other": []
+  },
+  "duke-stroud": {
+    "name": "Duke Stroud",
+    "description": "Duke Stroud plays Air Boss Johnson in Top Gun (1986).",
+    "other": []
+  },
+  "brian-sheehan": {
+    "name": "Brian Sheehan",
+    "description": "Brian Sheehan plays Sprawl in Top Gun (1986).",
+    "other": []
+  },
+  "ron-clark": {
+    "name": "Ron Clark",
+    "description": "Ron Clark plays Inquiry Commander in Top Gun (1986).",
+    "other": []
+  },
+  "frank-pesce": {
+    "name": "Frank Pesce",
+    "description": "Frank Pesce plays Bartender in Top Gun (1986).",
+    "other": []
+  },
+  "pete-pettigrew": {
+    "name": "Pete Pettigrew",
+    "description": "Pete Pettigrew plays Perry Siedenthal in Top Gun (1986).",
+    "other": []
+  },
+  "troy-hunter": {
+    "name": "Troy Hunter",
+    "description": "Troy Hunter plays Radio Operator in Top Gun (1986).",
+    "other": []
+  },
+  "linda-rae-jurgens": {
+    "name": "Linda Rae Jurgens",
+    "description": "Linda Rae Jurgens plays Mrs. Metcalf in Top Gun (1986).",
+    "other": []
+  },
+  "t-j-cassidy": {
+    "name": "T.J. Cassidy",
+    "description": "T.J. Cassidy plays Admiral T.J. Cassidy in Top Gun (1986).",
+    "other": []
+  },
+  "mandy-patinkin": {
+    "name": "Mandy Patinkin",
+    "description": "Mandy Patinkin plays Inigo Montoya in The Princess Bride (1987).",
+    "other": []
+  },
+  "chris-sarandon": {
+    "name": "Chris Sarandon",
+    "description": "Chris Sarandon plays Prince Humperdinck in The Princess Bride (1987).",
+    "other": []
+  },
+  "christopher-guest": {
+    "name": "Christopher Guest",
+    "description": "Christopher Guest plays Count Rugen in The Princess Bride (1987).",
+    "other": []
+  },
+  "wallace-shawn": {
+    "name": "Wallace Shawn",
+    "description": "Wallace Shawn plays Vizzini in The Princess Bride (1987).",
+    "other": []
+  },
+  "andr-ren-roussimoff": {
+    "name": "André René Roussimoff",
+    "description": "André René Roussimoff plays Fezzik in The Princess Bride (1987).",
+    "other": []
+  },
+  "fred-savage": {
+    "name": "Fred Savage",
+    "description": "Fred Savage plays The Grandson in The Princess Bride (1987).",
+    "other": []
+  },
+  "robin-wright": {
+    "name": "Robin Wright",
+    "description": "Robin Wright plays The Princess Bride in The Princess Bride (1987).",
+    "other": []
+  },
+  "peter-falk": {
+    "name": "Peter Falk",
+    "description": "Peter Falk plays The Grandfather in The Princess Bride (1987).",
+    "other": []
+  },
+  "peter-cook": {
+    "name": "Peter Cook",
+    "description": "Peter Cook plays The Impressive Clergyman in The Princess Bride (1987).",
+    "other": []
+  },
+  "mel-smith": {
+    "name": "Mel Smith",
+    "description": "Mel Smith plays The Albino in The Princess Bride (1987).",
+    "other": []
+  },
+  "carol-kane": {
+    "name": "Carol Kane",
+    "description": "Carol Kane plays Valerie in The Princess Bride (1987).",
+    "other": []
+  },
+  "billy-crystal": {
+    "name": "Billy Crystal",
+    "description": "Billy Crystal plays Miracle Max in The Princess Bride (1987).",
+    "other": []
+  },
+  "anne-dyson": {
+    "name": "Anne Dyson",
+    "description": "Anne Dyson plays The Queen in The Princess Bride (1987).",
+    "other": []
+  },
+  "margery-mason": {
+    "name": "Margery Mason",
+    "description": "Margery Mason plays The Ancient Booer in The Princess Bride (1987).",
+    "other": []
+  },
+  "malcolm-storry": {
+    "name": "Malcolm Storry",
+    "description": "Malcolm Storry plays Yellin in The Princess Bride (1987).",
+    "other": []
+  },
+  "willoughby-gray": {
+    "name": "Willoughby Gray",
+    "description": "Willoughby Gray plays The King in The Princess Bride (1987).",
+    "other": []
+  },
+  "betsy-brantley": {
+    "name": "Betsy Brantley",
+    "description": "Betsy Brantley plays The Mother in The Princess Bride (1987).",
+    "other": []
+  },
+  "paul-badger": {
+    "name": "Paul Badger",
+    "description": "Paul Badger plays The Assistant Brute in The Princess Bride (1987).",
+    "other": []
+  },
+  "adam-baldwin": {
+    "name": "Adam Baldwin",
+    "description": "Adam Baldwin plays Animal Mother in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "vincent-d-onofrio": {
+    "name": "Vincent D'Onofrio",
+    "description": "Vincent D'Onofrio plays Pvt. Pyle in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "r-lee-ermey": {
+    "name": "R. Lee Ermey",
+    "description": "R. Lee Ermey plays Gny. Sgt. Hartman in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "dorian-harewood": {
+    "name": "Dorian Harewood",
+    "description": "Dorian Harewood plays Eightball in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kevyn-major-howard": {
+    "name": "Kevyn Major Howard",
+    "description": "Kevyn Major Howard plays Rafterman in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "arliss-howard": {
+    "name": "Arliss Howard",
+    "description": "Arliss Howard plays Pvt. Cowboy in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "ed-o-ross": {
+    "name": "Ed O'Ross",
+    "description": "Ed O'Ross plays Lt. Touchdown in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kieron-jecchinis": {
+    "name": "Kieron Jecchinis",
+    "description": "Kieron Jecchinis plays Crazy Earl in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kirk-taylor": {
+    "name": "Kirk Taylor",
+    "description": "Kirk Taylor plays Payback in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tim-colceri": {
+    "name": "Tim Colceri",
+    "description": "Tim Colceri plays Doorgunner in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "jon-stafford": {
+    "name": "Jon Stafford",
+    "description": "Jon Stafford plays Doc Jay in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "ian-tyler": {
+    "name": "Ian Tyler",
+    "description": "Ian Tyler plays Lt. Cleves in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gary-landon-mills": {
+    "name": "Gary Landon Mills",
+    "description": "Gary Landon Mills plays Donlon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "papillon-soo": {
+    "name": "Papillon Soo",
+    "description": "Papillon Soo plays Da Nang Hooker in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "peter-edmund": {
+    "name": "Peter Edmund",
+    "description": "Peter Edmund plays Snowball in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "ngoc-le": {
+    "name": "Ngoc Le",
+    "description": "Ngoc Le plays VC Sniper in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "leanne-hong": {
+    "name": "Leanne Hong",
+    "description": "Leanne Hong plays Motorbike Hooker in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tan-hung-francione": {
+    "name": "Tan Hung Francione",
+    "description": "Tan Hung Francione plays ARVN Pimp in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "marcus-d-amico": {
+    "name": "Marcus D'Amico",
+    "description": "Marcus D'Amico plays Hand Job in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "costas-dino-chimona": {
+    "name": "Costas Dino Chimona",
+    "description": "Costas Dino Chimona plays Chili in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gil-kopel": {
+    "name": "Gil Kopel",
+    "description": "Gil Kopel plays Stork in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "keith-hodiak": {
+    "name": "Keith Hodiak",
+    "description": "Keith Hodiak plays Daddy D.A. in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "peter-merrill": {
+    "name": "Peter Merrill",
+    "description": "Peter Merrill plays TV Journalist in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "herbert-norville": {
+    "name": "Herbert Norville",
+    "description": "Herbert Norville plays Daytona Dave in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "nguyen-hue-phong": {
+    "name": "Nguyen Hue Phong",
+    "description": "Nguyen Hue Phong plays Camera Thief in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "duc-hu-ta": {
+    "name": "Duc Hu Ta",
+    "description": "Duc Hu Ta plays Dead N.V.A. in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "martin-adams": {
+    "name": "Martin Adams",
+    "description": "Martin Adams plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kevin-albridge": {
+    "name": "Kevin Albridge",
+    "description": "Kevin Albridge plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "del-anderson": {
+    "name": "Del Anderson",
+    "description": "Del Anderson plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "louis-barlotti": {
+    "name": "Louis Barlotti",
+    "description": "Louis Barlotti plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-beddows": {
+    "name": "John Beddows",
+    "description": "John Beddows plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "patrick-benn": {
+    "name": "Patrick Benn",
+    "description": "Patrick Benn plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "steve-boucher": {
+    "name": "Steve Boucher",
+    "description": "Steve Boucher plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "adrian-bush": {
+    "name": "Adrian Bush",
+    "description": "Adrian Bush plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-carey": {
+    "name": "Tony Carey",
+    "description": "Tony Carey plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gary-cheeseman": {
+    "name": "Gary Cheeseman",
+    "description": "Gary Cheeseman plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "wayne-clark": {
+    "name": "Wayne Clark",
+    "description": "Wayne Clark plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "chris-cornibert": {
+    "name": "Chris Cornibert",
+    "description": "Chris Cornibert plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "danny-cornibert": {
+    "name": "Danny Cornibert",
+    "description": "Danny Cornibert plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-curtis": {
+    "name": "John Curtis",
+    "description": "John Curtis plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-davis": {
+    "name": "John Davis",
+    "description": "John Davis plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "harry-davies": {
+    "name": "Harry Davies",
+    "description": "Harry Davies plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kevin-day": {
+    "name": "Kevin Day",
+    "description": "Kevin Day plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gordon-duncan": {
+    "name": "Gordon Duncan",
+    "description": "Gordon Duncan plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "phil-elmer": {
+    "name": "Phil Elmer",
+    "description": "Phil Elmer plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "colin-elvis": {
+    "name": "Colin Elvis",
+    "description": "Colin Elvis plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "hadrian-follett": {
+    "name": "Hadrian Follett",
+    "description": "Hadrian Follett plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "sean-frank": {
+    "name": "Sean Frank",
+    "description": "Sean Frank plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "david-george": {
+    "name": "David George",
+    "description": "David George plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "laurie-gomes": {
+    "name": "Laurie Gomes",
+    "description": "Laurie Gomes plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "brian-goodwin": {
+    "name": "Brian Goodwin",
+    "description": "Brian Goodwin plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "nigel-goulding": {
+    "name": "Nigel Goulding",
+    "description": "Nigel Goulding plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-hague": {
+    "name": "Tony Hague",
+    "description": "Tony Hague plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "steve-hands": {
+    "name": "Steve Hands",
+    "description": "Steve Hands plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "chris-harris": {
+    "name": "Chris Harris",
+    "description": "Chris Harris plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "robert-e-hartenberger": {
+    "name": "Robert E. Hartenberger",
+    "description": "Robert E. Hartenberger plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "derek-hart": {
+    "name": "Derek Hart",
+    "description": "Derek Hart plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "barry-hayes": {
+    "name": "Barry Hayes",
+    "description": "Barry Hayes plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-hayes": {
+    "name": "Tony Hayes",
+    "description": "Tony Hayes plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "robin-hedgeland": {
+    "name": "Robin Hedgeland",
+    "description": "Robin Hedgeland plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "duncan-henry": {
+    "name": "Duncan Henry",
+    "description": "Duncan Henry plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "kenneth-head": {
+    "name": "Kenneth Head",
+    "description": "Kenneth Head plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "liam-hogan": {
+    "name": "Liam Hogan",
+    "description": "Liam Hogan plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "trevor-hogan": {
+    "name": "Trevor Hogan",
+    "description": "Trevor Hogan plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "luke-hogdal": {
+    "name": "Luke Hogdal",
+    "description": "Luke Hogdal plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "steve-hudson": {
+    "name": "Steve Hudson",
+    "description": "Steve Hudson plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-howard": {
+    "name": "Tony Howard",
+    "description": "Tony Howard plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "sean-lamming": {
+    "name": "Sean Lamming",
+    "description": "Sean Lamming plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "dan-landin": {
+    "name": "Dan Landin",
+    "description": "Dan Landin plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-leete": {
+    "name": "Tony Leete",
+    "description": "Tony Leete plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "nigel-lough": {
+    "name": "Nigel Lough",
+    "description": "Nigel Lough plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "terry-lowe": {
+    "name": "Terry Lowe",
+    "description": "Terry Lowe plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "frank-mccardle": {
+    "name": "Frank McCardle",
+    "description": "Frank McCardle plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gary-meyer": {
+    "name": "Gary Meyer",
+    "description": "Gary Meyer plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "brett-middleton": {
+    "name": "Brett Middleton",
+    "description": "Brett Middleton plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "david-milner": {
+    "name": "David Milner",
+    "description": "David Milner plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "sean-minmagh": {
+    "name": "Sean Minmagh",
+    "description": "Sean Minmagh plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-minmagh": {
+    "name": "Tony Minmagh",
+    "description": "Tony Minmagh plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-morrison": {
+    "name": "John Morrison",
+    "description": "John Morrison plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "russell-mott": {
+    "name": "Russell Mott",
+    "description": "Russell Mott plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-ness": {
+    "name": "John Ness",
+    "description": "John Ness plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "robert-booth-nichols": {
+    "name": "Robert Booth Nichols",
+    "description": "Robert Booth Nichols plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "david-parry": {
+    "name": "David Parry",
+    "description": "David Parry plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "peter-rommely": {
+    "name": "Peter Rommely",
+    "description": "Peter Rommely plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "pat-sands": {
+    "name": "Pat Sands",
+    "description": "Pat Sands plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "jim-sarup": {
+    "name": "Jim Sarup",
+    "description": "Jim Sarup plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "chris-maybach": {
+    "name": "Chris Maybach",
+    "description": "Chris Maybach plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "al-simpson": {
+    "name": "Al Simpson",
+    "description": "Al Simpson plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "russell-slater": {
+    "name": "Russell Slater",
+    "description": "Russell Slater plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "gary-smith": {
+    "name": "Gary Smith",
+    "description": "Gary Smith plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "roger-smith": {
+    "name": "Roger Smith",
+    "description": "Roger Smith plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "tony-smith": {
+    "name": "Tony Smith",
+    "description": "Tony Smith plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "anthony-styliano": {
+    "name": "Anthony Styliano",
+    "description": "Anthony Styliano plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "bill-thompson": {
+    "name": "Bill Thompson",
+    "description": "Bill Thompson plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "mike-turjansky": {
+    "name": "Mike Turjansky",
+    "description": "Mike Turjansky plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "dan-weldon": {
+    "name": "Dan Weldon",
+    "description": "Dan Weldon plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "dennis-wells": {
+    "name": "Dennis Wells",
+    "description": "Dennis Wells plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "michael-anthony-williams": {
+    "name": "Michael Anthony Williams",
+    "description": "Michael Anthony Williams plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-wilson": {
+    "name": "John Wilson",
+    "description": "John Wilson plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "john-wonderling": {
+    "name": "John Wonderling",
+    "description": "John Wonderling plays Parris Island Recruit and Vietnam Platoon in Full Metal Jacket (1987).",
+    "other": []
+  },
+  "bruce-willis": {
+    "name": "Bruce Willis",
+    "description": "Bruce Willis plays John McClane in Die Hard (1988).",
+    "other": []
+  },
+  "bonnie-bedelia": {
+    "name": "Bonnie Bedelia",
+    "description": "Bonnie Bedelia plays Holly Gennaro McClane in Die Hard (1988).",
+    "other": []
+  },
+  "de-voreaux-white": {
+    "name": "De'voreaux White",
+    "description": "De'voreaux White plays Argyle in Die Hard (1988).",
+    "other": []
+  },
+  "hart-bochner": {
+    "name": "Hart Bochner",
+    "description": "Hart Bochner plays Ellis in Die Hard (1988).",
+    "other": []
+  },
+  "james-shigeta": {
+    "name": "James Shigeta",
+    "description": "James Shigeta plays Takagi in Die Hard (1988).",
+    "other": []
+  },
+  "alan-rickman": {
+    "name": "Alan Rickman",
+    "description": "Alan Rickman plays Hans Gruber in Die Hard (1988).",
+    "other": []
+  },
+  "alexander-godunov": {
+    "name": "Alexander Godunov",
+    "description": "Alexander Godunov plays Karl in Die Hard (1988).",
+    "other": []
+  },
+  "bruno-doyon": {
+    "name": "Bruno Doyon",
+    "description": "Bruno Doyon plays Franco in Die Hard (1988).",
+    "other": []
+  },
+  "andreas-wisniewski": {
+    "name": "Andreas Wisniewski",
+    "description": "Andreas Wisniewski plays Tony in Die Hard (1988).",
+    "other": []
+  },
+  "joseph-plewa": {
+    "name": "Joseph Plewa",
+    "description": "Joseph Plewa plays Alexander in Die Hard (1988).",
+    "other": []
+  },
+  "lorenzo-caccialanza": {
+    "name": "Lorenzo Caccialanza",
+    "description": "Lorenzo Caccialanza plays Marco in Die Hard (1988).",
+    "other": []
+  },
+  "g-rard-bonn": {
+    "name": "Gérard Bonn",
+    "description": "Gérard Bonn plays Kristoff in Die Hard (1988).",
+    "other": []
+  },
+  "dennis-hayden": {
+    "name": "Dennis Hayden",
+    "description": "Dennis Hayden plays Eddie in Die Hard (1988).",
+    "other": []
+  },
+  "al-leong": {
+    "name": "Al Leong",
+    "description": "Al Leong plays Uli in Die Hard (1988).",
+    "other": []
+  },
+  "gary-roberts": {
+    "name": "Gary Roberts",
+    "description": "Gary Roberts plays Heinrich in Die Hard (1988).",
+    "other": []
+  },
+  "hans-buhringer": {
+    "name": "Hans Buhringer",
+    "description": "Hans Buhringer plays Fritz in Die Hard (1988).",
+    "other": []
+  },
+  "wilhelm-von-homburg": {
+    "name": "Wilhelm von Homburg",
+    "description": "Wilhelm von Homburg plays James in Die Hard (1988).",
+    "other": []
+  },
+  "robert-davi": {
+    "name": "Robert Davi",
+    "description": "Robert Davi plays Big Johnson in Die Hard (1988).",
+    "other": []
+  },
+  "grand-l-bush": {
+    "name": "Grand L. Bush",
+    "description": "Grand L. Bush plays Little Johnson in Die Hard (1988).",
+    "other": []
+  },
+  "bill-marcus": {
+    "name": "Bill Marcus",
+    "description": "Bill Marcus plays City Engineer in Die Hard (1988).",
+    "other": []
+  },
+  "rick-ducommun": {
+    "name": "Rick Ducommun",
+    "description": "Rick Ducommun plays City Worker in Die Hard (1988).",
+    "other": []
+  },
+  "matt-landers": {
+    "name": "Matt Landers",
+    "description": "Matt Landers plays Capt. Mitchell in Die Hard (1988).",
+    "other": []
+  },
+  "carmine-zozzora": {
+    "name": "Carmine Zozzora",
+    "description": "Carmine Zozzora plays Rivers in Die Hard (1988).",
+    "other": []
+  },
+  "dustyn-taylor": {
+    "name": "Dustyn Taylor",
+    "description": "Dustyn Taylor plays Ginny in Die Hard (1988).",
+    "other": []
+  },
+  "george-christy": {
+    "name": "George Christy",
+    "description": "George Christy plays Hasseldorf in Die Hard (1988).",
+    "other": []
+  },
+  "anthony-peck": {
+    "name": "Anthony Peck",
+    "description": "Anthony Peck plays Young Cop in Die Hard (1988).",
+    "other": []
+  },
+  "cheryl-baker": {
+    "name": "Cheryl Baker",
+    "description": "Cheryl Baker plays Woman in Die Hard (1988).",
+    "other": []
+  },
+  "richard-parker": {
+    "name": "Richard Parker",
+    "description": "Richard Parker plays Man in Die Hard (1988).",
+    "other": []
+  },
+  "david-ursin": {
+    "name": "David Ursin",
+    "description": "David Ursin plays Harvey Johnson in Die Hard (1988).",
+    "other": []
+  },
+  "mary-ellen-trainor": {
+    "name": "Mary Ellen Trainor",
+    "description": "Mary Ellen Trainor plays Gail Wallens in Die Hard (1988).",
+    "other": []
+  },
+  "harri-james": {
+    "name": "Harri James",
+    "description": "Harri James plays Police Supervisor in Die Hard (1988).",
+    "other": []
+  },
+  "shelley-pogoda": {
+    "name": "Shelley Pogoda",
+    "description": "Shelley Pogoda plays Dispatcher in Die Hard (1988).",
+    "other": []
+  },
+  "selma-archerd": {
+    "name": "Selma Archerd",
+    "description": "Selma Archerd plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "scot-bennett": {
+    "name": "Scot Bennett",
+    "description": "Scot Bennett plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "rebecca-broussard": {
+    "name": "Rebecca Broussard",
+    "description": "Rebecca Broussard plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "kate-finlayson": {
+    "name": "Kate Finlayson",
+    "description": "Kate Finlayson plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "shanna-higgins": {
+    "name": "Shanna Higgins",
+    "description": "Shanna Higgins plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "kym-malin": {
+    "name": "Kym Malin",
+    "description": "Kym Malin plays Hostage in Die Hard (1988).",
+    "other": []
+  },
+  "taylor-fry": {
+    "name": "Taylor Fry",
+    "description": "Taylor Fry plays Lucy McClane in Die Hard (1988).",
+    "other": []
+  },
+  "noah-land": {
+    "name": "Noah Land",
+    "description": "Noah Land plays John Jr. in Die Hard (1988).",
+    "other": []
+  },
+  "betty-carvalho": {
+    "name": "Betty Carvalho",
+    "description": "Betty Carvalho plays Paulina in Die Hard (1988).",
+    "other": []
+  },
+  "kip-waldo": {
+    "name": "Kip Waldo",
+    "description": "Kip Waldo plays Convenience Store Clerk in Die Hard (1988).",
+    "other": []
+  },
+  "mark-goldstein": {
+    "name": "Mark Goldstein",
+    "description": "Mark Goldstein plays Station Manager in Die Hard (1988).",
+    "other": []
+  },
+  "tracy-reiner": {
+    "name": "Tracy Reiner",
+    "description": "Tracy Reiner plays Thornburg's Assistant in Die Hard (1988).",
+    "other": []
+  },
+  "rick-cicetti": {
+    "name": "Rick Cicetti",
+    "description": "Rick Cicetti plays Guard in Die Hard (1988).",
+    "other": []
+  },
+  "fred-lerner": {
+    "name": "Fred Lerner",
+    "description": "Fred Lerner plays Guard in Die Hard (1988).",
+    "other": []
+  },
+  "bill-margolin": {
+    "name": "Bill Margolin",
+    "description": "Bill Margolin plays Producer in Die Hard (1988).",
+    "other": []
+  },
+  "bob-jennings": {
+    "name": "Bob Jennings",
+    "description": "Bob Jennings plays Cameraman in Die Hard (1988).",
+    "other": []
+  },
+  "bruce-p-schultz": {
+    "name": "Bruce P. Schultz",
+    "description": "Bruce P. Schultz plays Cameraman in Die Hard (1988).",
+    "other": []
+  },
+  "david-katz": {
+    "name": "David Katz",
+    "description": "David Katz plays Soundman in Die Hard (1988).",
+    "other": []
+  },
+  "robert-lesser": {
+    "name": "Robert Lesser",
+    "description": "Robert Lesser plays Businessman in Die Hard (1988).",
+    "other": []
+  },
+  "stella-hall": {
+    "name": "Stella Hall",
+    "description": "Stella Hall plays Stewardess in Die Hard (1988).",
+    "other": []
+  },
+  "terri-lynn-doss": {
+    "name": "Terri Lynn Doss",
+    "description": "Terri Lynn Doss plays Girl at Airport in Die Hard (1988).",
+    "other": []
+  },
+  "jon-e-greene": {
+    "name": "Jon E. Greene",
+    "description": "Jon E. Greene plays Boy at Airport in Die Hard (1988).",
+    "other": []
+  },
+  "p-randall-bowers": {
+    "name": "P. Randall Bowers",
+    "description": "P. Randall Bowers plays Kissing Man in Die Hard (1988).",
+    "other": []
+  },
+  "michele-laybourn": {
+    "name": "Michele Laybourn",
+    "description": "Michele Laybourn plays Girl in Window in Die Hard (1988).",
+    "other": []
+  },
+  "kim-basinger": {
+    "name": "Kim Basinger",
+    "description": "Kim Basinger plays Vicki Vale in Batman (1989).",
+    "other": []
+  },
+  "robert-wuhl": {
+    "name": "Robert Wuhl",
+    "description": "Robert Wuhl plays Alexander Knox in Batman (1989).",
+    "other": []
+  },
+  "pat-hingle": {
+    "name": "Pat Hingle",
+    "description": "Pat Hingle plays Commissioner Gordon in Batman (1989).",
+    "other": []
+  },
+  "michael-gough": {
+    "name": "Michael Gough",
+    "description": "Michael Gough plays Alfred in Batman (1989).",
+    "other": []
+  },
+  "jack-palance": {
+    "name": "Jack Palance",
+    "description": "Jack Palance plays Grissom in Batman (1989).",
+    "other": []
+  },
+  "jerry-hall": {
+    "name": "Jerry Hall",
+    "description": "Jerry Hall plays Alicia in Batman (1989).",
+    "other": []
+  },
+  "tracey-walter": {
+    "name": "Tracey Walter",
+    "description": "Tracey Walter plays Bob the Goon in Batman (1989).",
+    "other": []
+  },
+  "lee-wallace": {
+    "name": "Lee Wallace",
+    "description": "Lee Wallace plays Mayor in Batman (1989).",
+    "other": []
+  },
+  "richard-strange": {
+    "name": "Richard Strange",
+    "description": "Richard Strange plays Goon in Batman (1989).",
+    "other": []
+  },
+  "carl-chase": {
+    "name": "Carl Chase",
+    "description": "Carl Chase plays Goon in Batman (1989).",
+    "other": []
+  },
+  "mac-mcdonald": {
+    "name": "Mac McDonald",
+    "description": "Mac McDonald plays Goon in Batman (1989).",
+    "other": []
+  },
+  "george-lane-cooper": {
+    "name": "George Lane Cooper",
+    "description": "George Lane Cooper plays Goon in Batman (1989).",
+    "other": []
+  },
+  "terence-plummer": {
+    "name": "Terence Plummer",
+    "description": "Terence Plummer plays Goon in Batman (1989).",
+    "other": []
+  },
+  "philip-tan": {
+    "name": "Philip Tan",
+    "description": "Philip Tan plays Goon in Batman (1989).",
+    "other": []
+  },
+  "john-sterland": {
+    "name": "John Sterland",
+    "description": "John Sterland plays Accountant in Batman (1989).",
+    "other": []
+  },
+  "edwin-craig": {
+    "name": "Edwin Craig",
+    "description": "Edwin Craig plays Rotelli in Batman (1989).",
+    "other": []
+  },
+  "vincent-wong": {
+    "name": "Vincent Wong",
+    "description": "Vincent Wong plays Crimelord #1 in Batman (1989).",
+    "other": []
+  },
+  "joel-cutrara": {
+    "name": "Joel Cutrara",
+    "description": "Joel Cutrara plays Crimelord #2 in Batman (1989).",
+    "other": []
+  },
+  "john-dair": {
+    "name": "John Dair",
+    "description": "John Dair plays Ricorso in Batman (1989).",
+    "other": []
+  },
+  "george-roth": {
+    "name": "George Roth",
+    "description": "George Roth plays Eddie in Batman (1989).",
+    "other": []
+  },
+  "kate-harper": {
+    "name": "Kate Harper",
+    "description": "Kate Harper plays Anchorwoman in Batman (1989).",
+    "other": []
+  },
+  "bruce-mcguire": {
+    "name": "Bruce McGuire",
+    "description": "Bruce McGuire plays Anchorman in Batman (1989).",
+    "other": []
+  },
+  "richard-durden": {
+    "name": "Richard Durden",
+    "description": "Richard Durden plays TV Director in Batman (1989).",
+    "other": []
+  },
+  "kit-hollerbach": {
+    "name": "Kit Hollerbach",
+    "description": "Kit Hollerbach plays Becky in Batman (1989).",
+    "other": []
+  },
+  "lachele-carl": {
+    "name": "Lachele Carl",
+    "description": "Lachele Carl plays TV Technician in Batman (1989).",
+    "other": []
+  },
+  "del-baker": {
+    "name": "Del Baker",
+    "description": "Del Baker plays Napier Hood in Batman (1989).",
+    "other": []
+  },
+  "jazzer-jeyes": {
+    "name": "Jazzer Jeyes",
+    "description": "Jazzer Jeyes plays Napier Hood in Batman (1989).",
+    "other": []
+  },
+  "wayne-michaels": {
+    "name": "Wayne Michaels",
+    "description": "Wayne Michaels plays Napier Hood in Batman (1989).",
+    "other": []
+  },
+  "valentino-musetti": {
+    "name": "Valentino Musetti",
+    "description": "Valentino Musetti plays Napier Hood in Batman (1989).",
+    "other": []
+  },
+  "rocky-taylor": {
+    "name": "Rocky Taylor",
+    "description": "Rocky Taylor plays Napier Hood in Batman (1989).",
+    "other": []
+  },
+  "keith-edwards": {
+    "name": "Keith Edwards",
+    "description": "Keith Edwards plays Reporter in Batman (1989).",
+    "other": []
+  },
+  "leon-herbert": {
+    "name": "Leon Herbert",
+    "description": "Leon Herbert plays Reporter in Batman (1989).",
+    "other": []
+  },
+  "steve-plytas": {
+    "name": "Steve Plytas",
+    "description": "Steve Plytas plays Doctor in Batman (1989).",
+    "other": []
+  },
+  "anthony-wellington": {
+    "name": "Anthony Wellington",
+    "description": "Anthony Wellington plays Patrolman at Party in Batman (1989).",
+    "other": []
+  },
+  "amir-m-korangy": {
+    "name": "Amir M. Korangy",
+    "description": "Amir M. Korangy plays Wine Steward in Batman (1989).",
+    "other": []
+  },
+  "hugo-blick": {
+    "name": "Hugo Blick",
+    "description": "Hugo Blick plays Young Jack Napier in Batman (1989).",
+    "other": []
+  },
+  "charles-roskilly": {
+    "name": "Charles Roskilly",
+    "description": "Charles Roskilly plays Young Bruce Wayne in Batman (1989).",
+    "other": []
+  },
+  "philip-o-brien": {
+    "name": "Philip O'Brien",
+    "description": "Philip O'Brien plays Maitre d' in Batman (1989).",
+    "other": []
+  },
+  "michael-balfour": {
+    "name": "Michael Balfour",
+    "description": "Michael Balfour plays Scientist in Batman (1989).",
+    "other": []
+  },
+  "liza-ross": {
+    "name": "Liza Ross",
+    "description": "Liza Ross plays Mom in Batman (1989).",
+    "other": []
+  },
+  "garrick-hagon": {
+    "name": "Garrick Hagon",
+    "description": "Garrick Hagon plays Dad in Batman (1989).",
+    "other": []
+  },
+  "adrian-meyers": {
+    "name": "Adrian Meyers",
+    "description": "Adrian Meyers plays Jimmy in Batman (1989).",
+    "other": []
+  },
+  "sharon-holm": {
+    "name": "Sharon Holm",
+    "description": "Sharon Holm plays Mrs. Wayne in Batman (1989).",
+    "other": []
+  },
+  "clyde-gatell": {
+    "name": "Clyde Gatell",
+    "description": "Clyde Gatell plays Other Mugger in Batman (1989).",
+    "other": []
+  },
+  "jon-seresi": {
+    "name": "Jon Seresi",
+    "description": "Jon Seresi plays Medic in Batman (1989).",
+    "other": []
+  },
+  "sam-douglas": {
+    "name": "Sam Douglas",
+    "description": "Sam Douglas plays Lawyer in Batman (1989).",
+    "other": []
+  },
+  "elliott-stein": {
+    "name": "Elliott Stein",
+    "description": "Elliott Stein plays Man in Crowd in Batman (1989).",
+    "other": []
+  },
+  "denis-lill": {
+    "name": "Denis Lill",
+    "description": "Denis Lill plays Bob the Cartoonist in Batman (1989).",
+    "other": []
+  },
+  "paul-rothery": {
+    "name": "Paul Rothery",
+    "description": "Paul Rothery plays Cop in Batman (1989).",
     "other": []
   }
 }

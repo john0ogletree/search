@@ -18470,5 +18470,2579 @@
         "role": "Pinhead"
       }
     ]
+  },
+  {
+    "id": "the-empire-strikes-back",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": "1980",
+    "kind": "film",
+    "director": "Irvin Kershner",
+    "runtime": "2h 4m",
+    "description": "After the Empire takes the ice planet Hoth, Luke Skywalker goes to train with Yoda while his friends flee to Cloud City. There, Darth Vader waits with a trap.",
+    "cast": [
+      {
+        "id": "mark-hamill",
+        "role": "Luke Skywalker"
+      },
+      {
+        "id": "harrison-ford",
+        "role": "Han Solo"
+      },
+      {
+        "id": "carrie-fisher",
+        "role": "Princess Leia"
+      },
+      {
+        "id": "billy-dee-williams",
+        "role": "Lando Calrissian"
+      },
+      {
+        "id": "anthony-daniels",
+        "role": "C-3PO"
+      },
+      {
+        "id": "david-prowse",
+        "role": "Darth Vader"
+      },
+      {
+        "id": "peter-mayhew",
+        "role": "Chewbacca"
+      },
+      {
+        "id": "kenny-baker",
+        "role": "R2-D2"
+      },
+      {
+        "id": "frank-oz",
+        "role": "Yoda (voice)"
+      },
+      {
+        "id": "alec-guinness",
+        "role": "Ben (Obi-Wan) Kenobi"
+      },
+      {
+        "id": "jeremy-bulloch",
+        "role": "Boba Fett"
+      },
+      {
+        "id": "john-hollis",
+        "role": "Lobot - Lando's Aide"
+      },
+      {
+        "id": "jack-purvis",
+        "role": "Chief Ugnaught"
+      },
+      {
+        "id": "des-webb",
+        "role": "Snow Creature"
+      },
+      {
+        "id": "clive-revill",
+        "role": "Emperor (voice)"
+      },
+      {
+        "id": "kenneth-colley",
+        "role": "Admiral Piett"
+      },
+      {
+        "id": "julian-glover",
+        "role": "General Veers"
+      },
+      {
+        "id": "michael-sheard",
+        "role": "Admiral Ozzel"
+      },
+      {
+        "id": "michael-culver",
+        "role": "Captain Needa"
+      },
+      {
+        "id": "john-dicks",
+        "role": "Imperial Officer"
+      },
+      {
+        "id": "milton-johns",
+        "role": "Imperial Officer"
+      },
+      {
+        "id": "mark-jones",
+        "role": "Imperial Officer"
+      },
+      {
+        "id": "oliver-maguire",
+        "role": "Imperial Officer"
+      },
+      {
+        "id": "robin-scobey",
+        "role": "Imperial Officer"
+      },
+      {
+        "id": "bruce-boa",
+        "role": "Rebel Force General Rieekan"
+      },
+      {
+        "id": "christopher-malcolm",
+        "role": "Rebel Force Zev (Rogue 2)"
+      },
+      {
+        "id": "denis-lawson",
+        "role": "Rebel Force Wedge (Rogue 3)"
+      },
+      {
+        "id": "richard-oldfield",
+        "role": "Rebel Force Hobbie (Rogue 4)"
+      },
+      {
+        "id": "john-morton",
+        "role": "Rebel Force Dak (Luke's Gunner)"
+      },
+      {
+        "id": "ian-liston",
+        "role": "Rebel Force Janson (Wedge's Gunner)"
+      },
+      {
+        "id": "john-ratzenberger",
+        "role": "Rebel Force Major Derlin"
+      },
+      {
+        "id": "jack-mckenzie",
+        "role": "Rebel Force Deck Lieutenant"
+      },
+      {
+        "id": "jerry-harte",
+        "role": "Rebel Force Head Controller"
+      },
+      {
+        "id": "norman-chancer",
+        "role": "Other Rebel Officer"
+      },
+      {
+        "id": "norwich-duff",
+        "role": "Other Rebel Officer"
+      },
+      {
+        "id": "ray-hassett",
+        "role": "Other Rebel Officer"
+      },
+      {
+        "id": "brigitte-kahn",
+        "role": "Other Rebel Officer"
+      },
+      {
+        "id": "burnell-tucker",
+        "role": "Other Rebel Officer"
+      }
+    ]
+  },
+  {
+    "id": "the-shining",
+    "title": "The Shining",
+    "year": "1980",
+    "kind": "film",
+    "director": "Stanley Kubrick",
+    "runtime": "2h 26m",
+    "description": "Writer Jack Torrance takes a winter job as caretaker of an empty mountain hotel with his wife and son. The hotel's dark past and his own anger drive him toward violence.",
+    "cast": [
+      {
+        "id": "jack-nicholson",
+        "role": "Jack Torrance"
+      },
+      {
+        "id": "shelley-duvall",
+        "role": "Wendy Torrance"
+      },
+      {
+        "id": "danny-lloyd",
+        "role": "Danny"
+      },
+      {
+        "id": "scatman-crothers",
+        "role": "Hallorann"
+      },
+      {
+        "id": "barry-nelson",
+        "role": "Ullman"
+      },
+      {
+        "id": "philip-stone",
+        "role": "Grady"
+      },
+      {
+        "id": "joe-turkel",
+        "role": "Lloyd"
+      },
+      {
+        "id": "anne-jackson",
+        "role": "Doctor"
+      },
+      {
+        "id": "tony-burton",
+        "role": "Durkin"
+      },
+      {
+        "id": "lia-beldam",
+        "role": "Young Woman in Bath"
+      },
+      {
+        "id": "billie-gibson",
+        "role": "Old Woman in Bath"
+      },
+      {
+        "id": "barry-dennen",
+        "role": "Watson"
+      },
+      {
+        "id": "david-baxt",
+        "role": "Forest Ranger 1"
+      },
+      {
+        "id": "manning-redwood",
+        "role": "Forest Ranger 2"
+      },
+      {
+        "id": "lisa-burns",
+        "role": "Grady Daughter"
+      },
+      {
+        "id": "louise-burns",
+        "role": "Grady Daughter"
+      },
+      {
+        "id": "robin-pappas",
+        "role": "Nurse"
+      },
+      {
+        "id": "alison-coleridge",
+        "role": "Secretary"
+      },
+      {
+        "id": "burnell-tucker",
+        "role": "Policeman"
+      },
+      {
+        "id": "jana-shelden",
+        "role": "Stewardess"
+      },
+      {
+        "id": "kate-phelps",
+        "role": "Receptionist"
+      },
+      {
+        "id": "norman-gay",
+        "role": "Injured Guest"
+      }
+    ]
+  },
+  {
+    "id": "et-the-extra-terrestrial",
+    "title": "E.T. the Extra-Terrestrial",
+    "year": "1982",
+    "kind": "film",
+    "director": "Steven Spielberg",
+    "runtime": "1h 55m",
+    "description": "A young boy named Elliott finds a lost alien and hides him from the authorities. They form a bond while Elliott and his friends try to help the alien go home.",
+    "cast": [
+      {
+        "id": "dee-wallace",
+        "role": "Mary"
+      },
+      {
+        "id": "henry-thomas",
+        "role": "Elliott"
+      },
+      {
+        "id": "peter-coyote",
+        "role": "Keys"
+      },
+      {
+        "id": "robert-macnaughton",
+        "role": "Michael"
+      },
+      {
+        "id": "drew-barrymore",
+        "role": "Gertie"
+      },
+      {
+        "id": "k-c-martel",
+        "role": "Greg"
+      },
+      {
+        "id": "sean-frye",
+        "role": "Steve"
+      },
+      {
+        "id": "c-thomas-howell",
+        "role": "Tyler"
+      },
+      {
+        "id": "erika-eleniak",
+        "role": "Pretty Girl"
+      },
+      {
+        "id": "david-m-o-dell",
+        "role": "Schoolboy"
+      },
+      {
+        "id": "richard-swingler",
+        "role": "Science Teacher"
+      },
+      {
+        "id": "frank-toth",
+        "role": "Policeman"
+      },
+      {
+        "id": "robert-barton",
+        "role": "Ultra Sound Man"
+      },
+      {
+        "id": "michael-darrell",
+        "role": "Van Man"
+      },
+      {
+        "id": "david-berkson",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "david-carlberg",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "milt-kogan",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "alexander-lampone",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "rhoda-makoff",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "robert-d-murphy",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "richard-pesavento",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "tom-sherry",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "susan-cameron",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "will-fowler-jr",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "barbara-hartnett",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "diane-lampone",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "mary-stein",
+        "role": "Medical Unit"
+      },
+      {
+        "id": "mitch-suskin",
+        "role": "Medical Unit"
+      }
+    ]
+  },
+  {
+    "id": "blade-runner",
+    "title": "Blade Runner",
+    "year": "1982",
+    "kind": "film",
+    "director": "Ridley Scott",
+    "runtime": "1h 57m",
+    "description": "In a dark future Los Angeles, police officer Rick Deckard hunts four escaped replicants, bio-engineered humans who look real. His search makes him question what it means to be human.",
+    "cast": [
+      {
+        "id": "harrison-ford",
+        "role": "Deckard"
+      },
+      {
+        "id": "rutger-hauer",
+        "role": "Batty"
+      },
+      {
+        "id": "sean-young",
+        "role": "Rachael"
+      },
+      {
+        "id": "edward-james-olmos",
+        "role": "Gaff"
+      },
+      {
+        "id": "m-emmet-walsh",
+        "role": "Bryant"
+      },
+      {
+        "id": "daryl-hannah",
+        "role": "Pris"
+      },
+      {
+        "id": "william-sanderson",
+        "role": "Sebastian"
+      },
+      {
+        "id": "brion-james",
+        "role": "Leon"
+      },
+      {
+        "id": "joe-turkel",
+        "role": "Tyrell"
+      },
+      {
+        "id": "joanna-cassidy",
+        "role": "Zhora"
+      },
+      {
+        "id": "james-hong",
+        "role": "Chew"
+      },
+      {
+        "id": "morgan-paull",
+        "role": "Holden"
+      },
+      {
+        "id": "kevin-thompson",
+        "role": "Bear"
+      },
+      {
+        "id": "john-edward-allen",
+        "role": "Kaiser"
+      },
+      {
+        "id": "hy-pyke",
+        "role": "Taffey Lewis"
+      },
+      {
+        "id": "kimiko-hiroshige",
+        "role": "Cambodian Lady"
+      },
+      {
+        "id": "bob-okazaki",
+        "role": "Sushi Master"
+      },
+      {
+        "id": "carolyn-demirjian",
+        "role": "Saleslady"
+      }
+    ]
+  },
+  {
+    "id": "return-of-the-jedi",
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "year": "1983",
+    "kind": "film",
+    "director": "Richard Marquand",
+    "runtime": "2h 11m",
+    "description": "Luke Skywalker and his friends rescue Han Solo from Jabba the Hutt, then join the fight to destroy a new Death Star. Luke faces Darth Vader and Emperor Palpatine at last.",
+    "cast": [
+      {
+        "id": "mark-hamill",
+        "role": "Luke Skywalker"
+      },
+      {
+        "id": "harrison-ford",
+        "role": "Han Solo"
+      },
+      {
+        "id": "carrie-fisher",
+        "role": "Princess Leia"
+      },
+      {
+        "id": "billy-dee-williams",
+        "role": "Lando Calrissian"
+      },
+      {
+        "id": "anthony-daniels",
+        "role": "C-3PO"
+      },
+      {
+        "id": "peter-mayhew",
+        "role": "Chewbacca"
+      },
+      {
+        "id": "sebastian-shaw",
+        "role": "Anakin Skywalker"
+      },
+      {
+        "id": "ian-mcdiarmid",
+        "role": "The Emperor"
+      },
+      {
+        "id": "frank-oz",
+        "role": "Yoda (voice)"
+      },
+      {
+        "id": "james-earl-jones",
+        "role": "Darth Vader (voice)"
+      },
+      {
+        "id": "david-prowse",
+        "role": "Darth Vader"
+      },
+      {
+        "id": "alec-guinness",
+        "role": "Ben 'Obi-Wan' Kenobi"
+      },
+      {
+        "id": "kenny-baker",
+        "role": "R2-D2/Paploo"
+      },
+      {
+        "id": "michael-pennington",
+        "role": "Moff Jerjerrod"
+      },
+      {
+        "id": "kenneth-colley",
+        "role": "Admiral Piett"
+      },
+      {
+        "id": "michael-carter",
+        "role": "Bib Fortuna"
+      },
+      {
+        "id": "denis-lawson",
+        "role": "Wedge"
+      },
+      {
+        "id": "tim-rose",
+        "role": "Admiral Ackbar"
+      },
+      {
+        "id": "dermot-crowley",
+        "role": "General Madine"
+      },
+      {
+        "id": "caroline-blakiston",
+        "role": "Mon Mothma"
+      },
+      {
+        "id": "warwick-davis",
+        "role": "Wicket"
+      },
+      {
+        "id": "jeremy-bulloch",
+        "role": "Boba Fett"
+      },
+      {
+        "id": "femi-taylor",
+        "role": "Oola"
+      },
+      {
+        "id": "annie-arbogast",
+        "role": "Sy Snootles"
+      },
+      {
+        "id": "claire-davenport",
+        "role": "Fat Dancer"
+      },
+      {
+        "id": "jack-purvis",
+        "role": "Teebo"
+      },
+      {
+        "id": "mike-edmonds",
+        "role": "Logray"
+      },
+      {
+        "id": "jane-busby",
+        "role": "Chief Chirpa"
+      },
+      {
+        "id": "malcolm-dixon",
+        "role": "Ewok Warrior"
+      },
+      {
+        "id": "mike-cottrell",
+        "role": "Ewok Warrior"
+      },
+      {
+        "id": "nicolas-read",
+        "role": "Nicki"
+      },
+      {
+        "id": "adam-bareham",
+        "role": "Stardestroyer Controller #1"
+      },
+      {
+        "id": "jonathan-oliver",
+        "role": "Stardestroyer Controller #2"
+      },
+      {
+        "id": "pip-miller",
+        "role": "Stardestroyer Captain #1"
+      },
+      {
+        "id": "tom-mannion",
+        "role": "Stardestroyer Captain #2"
+      },
+      {
+        "id": "margo-apostolos",
+        "role": "Ewok"
+      },
+      {
+        "id": "ray-armstrong",
+        "role": "Ewok"
+      },
+      {
+        "id": "eileen-baker",
+        "role": "Ewok"
+      },
+      {
+        "id": "michael-henbury-ballan",
+        "role": "Ewok"
+      },
+      {
+        "id": "bobby-bell",
+        "role": "Ewok"
+      },
+      {
+        "id": "patty-bell",
+        "role": "Ewok"
+      },
+      {
+        "id": "alan-bennett",
+        "role": "Ewok"
+      },
+      {
+        "id": "sarah-bennett",
+        "role": "Ewok"
+      },
+      {
+        "id": "pamela-betts",
+        "role": "Ewok"
+      },
+      {
+        "id": "danny-blackner",
+        "role": "Ewok"
+      },
+      {
+        "id": "linda-bowley",
+        "role": "Ewok"
+      },
+      {
+        "id": "peter-burroughs",
+        "role": "Ewok"
+      },
+      {
+        "id": "debbie-lee-carrington",
+        "role": "Romba Ewok"
+      },
+      {
+        "id": "maureen-charlton",
+        "role": "Ewok"
+      },
+      {
+        "id": "willie-coppen",
+        "role": "Ewok"
+      },
+      {
+        "id": "sadie-corre",
+        "role": "Ewok"
+      },
+      {
+        "id": "tony-cox",
+        "role": "Ewok"
+      },
+      {
+        "id": "john-cumming",
+        "role": "Ewok"
+      },
+      {
+        "id": "jean-d-agostino",
+        "role": "Ewok"
+      },
+      {
+        "id": "luis-de-jesus",
+        "role": "Ewok"
+      },
+      {
+        "id": "debbie-dixon",
+        "role": "Ewok"
+      },
+      {
+        "id": "margarita-farrell",
+        "role": "Ewok"
+      },
+      {
+        "id": "phil-fondacaro",
+        "role": "Ewok"
+      },
+      {
+        "id": "sal-fondacaro",
+        "role": "Ewok"
+      },
+      {
+        "id": "tony-friel",
+        "role": "Ewok"
+      },
+      {
+        "id": "daniel-frishman",
+        "role": "Ewok"
+      },
+      {
+        "id": "john-ghavan",
+        "role": "Ewok"
+      },
+      {
+        "id": "michael-gilden",
+        "role": "Ewok"
+      },
+      {
+        "id": "paul-grant",
+        "role": "Ewok"
+      },
+      {
+        "id": "lydia-green",
+        "role": "Ewok"
+      },
+      {
+        "id": "lars-green",
+        "role": "Ewok"
+      },
+      {
+        "id": "pam-grizz",
+        "role": "Ewok"
+      },
+      {
+        "id": "andrew-herd",
+        "role": "Ewok/Jawa"
+      },
+      {
+        "id": "j-j-jackson",
+        "role": "Ewok"
+      },
+      {
+        "id": "richard-jones",
+        "role": "Ewok"
+      },
+      {
+        "id": "trevor-jones",
+        "role": "Ewok"
+      },
+      {
+        "id": "glynn-jones",
+        "role": "Ewok"
+      },
+      {
+        "id": "karen-lay",
+        "role": "Ewok"
+      },
+      {
+        "id": "john-lummiss",
+        "role": "Ewok"
+      },
+      {
+        "id": "nancy-maclean",
+        "role": "Ewok"
+      },
+      {
+        "id": "peter-mandell",
+        "role": "Ewok"
+      },
+      {
+        "id": "carole-morris",
+        "role": "Ewok"
+      },
+      {
+        "id": "stacie-nichols",
+        "role": "Ewok"
+      },
+      {
+        "id": "chris-nunn",
+        "role": "Ewok"
+      },
+      {
+        "id": "barbara-o-laughlin",
+        "role": "Ewok"
+      },
+      {
+        "id": "brian-orenstein",
+        "role": "Ewok"
+      },
+      {
+        "id": "harrell-parker-jr",
+        "role": "Ewok"
+      },
+      {
+        "id": "john-pedrick",
+        "role": "Ewok"
+      },
+      {
+        "id": "april-perkins",
+        "role": "Ewok"
+      },
+      {
+        "id": "ronnie-phillips",
+        "role": "Ewok"
+      },
+      {
+        "id": "katie-purvis",
+        "role": "Ewok"
+      },
+      {
+        "id": "carol-read",
+        "role": "Ewok"
+      },
+      {
+        "id": "nicholas-read",
+        "role": "Ewok"
+      },
+      {
+        "id": "diana-reynolds",
+        "role": "Ewok"
+      },
+      {
+        "id": "daniel-rodgers",
+        "role": "Ewok"
+      },
+      {
+        "id": "chris-romano",
+        "role": "Ewok"
+      },
+      {
+        "id": "dean-shackelford",
+        "role": "Ewok"
+      },
+      {
+        "id": "kiran-shah",
+        "role": "Ewok/EG-6"
+      },
+      {
+        "id": "felix-silla",
+        "role": "Ewok"
+      },
+      {
+        "id": "linda-spriggs",
+        "role": "Ewok"
+      },
+      {
+        "id": "gerald-staddon",
+        "role": "Ewok"
+      },
+      {
+        "id": "josephine-staddon",
+        "role": "Ewok"
+      },
+      {
+        "id": "kevin-thompson",
+        "role": "Ewok"
+      },
+      {
+        "id": "kendra-wall",
+        "role": "Ewok"
+      },
+      {
+        "id": "brian-wheeler",
+        "role": "Ewok/Jawa"
+      },
+      {
+        "id": "butch-wilhelm",
+        "role": "Ewok"
+      },
+      {
+        "id": "dalyn-chew",
+        "role": "Jedi Rocks Dancer (special edition)"
+      },
+      {
+        "id": "celia-fushille-burke",
+        "role": "Jedi Rocks Dancer (special edition)"
+      },
+      {
+        "id": "mercedes-ngoh",
+        "role": "Jedi Rocks Dancer (special edition)"
+      },
+      {
+        "id": "jennifer-jaffe",
+        "role": "Jedi Rocks Dancer (special edition)"
+      }
+    ]
+  },
+  {
+    "id": "the-terminator",
+    "title": "The Terminator",
+    "year": "1984",
+    "kind": "film",
+    "director": "James Cameron",
+    "runtime": "1h 47m",
+    "description": "A cyborg killer is sent back in time from 2029 to 1984 to kill Sarah Connor, the woman whose unborn son will lead the fight against machines. A human soldier follows to protect her.",
+    "cast": [
+      {
+        "id": "arnold-schwarzenegger",
+        "role": "Terminator"
+      },
+      {
+        "id": "michael-biehn",
+        "role": "Kyle Reese"
+      },
+      {
+        "id": "linda-hamilton",
+        "role": "Sarah Connor"
+      },
+      {
+        "id": "paul-winfield",
+        "role": "Traxler"
+      },
+      {
+        "id": "lance-henriksen",
+        "role": "Vukovich"
+      },
+      {
+        "id": "rick-rossovich",
+        "role": "Matt"
+      },
+      {
+        "id": "bess-motta",
+        "role": "Ginger"
+      },
+      {
+        "id": "earl-boen",
+        "role": "Silberman"
+      },
+      {
+        "id": "dick-miller",
+        "role": "Pawn Shop Clerk"
+      },
+      {
+        "id": "shawn-schepps",
+        "role": "Nancy"
+      },
+      {
+        "id": "bruce-m-kerner",
+        "role": "Desk Sergeant"
+      },
+      {
+        "id": "franco-columbu",
+        "role": "Future Terminator"
+      },
+      {
+        "id": "bill-paxton",
+        "role": "Punk Leader"
+      },
+      {
+        "id": "brad-rearden",
+        "role": "Punk (scenes deleted)"
+      },
+      {
+        "id": "brian-thompson",
+        "role": "Punk"
+      },
+      {
+        "id": "william-wisher",
+        "role": "Policeman"
+      },
+      {
+        "id": "ken-fritz",
+        "role": "Policeman"
+      },
+      {
+        "id": "tom-oberhaus",
+        "role": "Policeman"
+      },
+      {
+        "id": "ed-dogans",
+        "role": "Cop in Alley"
+      },
+      {
+        "id": "joe-farago",
+        "role": "TV Anchorman"
+      },
+      {
+        "id": "hettie-lynne-hurtes",
+        "role": "TV Anchorwoman"
+      },
+      {
+        "id": "tony-mirelez",
+        "role": "Station Attendant"
+      },
+      {
+        "id": "philip-gordon",
+        "role": "Mexican Boy"
+      },
+      {
+        "id": "anthony-trujillo",
+        "role": "Mexican Boy"
+      },
+      {
+        "id": "stan-yale",
+        "role": "Derelict"
+      },
+      {
+        "id": "al-kahn",
+        "role": "Customer"
+      },
+      {
+        "id": "leslie-morris",
+        "role": "Customer"
+      },
+      {
+        "id": "hugh-farrington",
+        "role": "Customer"
+      },
+      {
+        "id": "harriet-medin",
+        "role": "Customer"
+      },
+      {
+        "id": "loree-frazier",
+        "role": "Customer"
+      },
+      {
+        "id": "james-ralston",
+        "role": "Customer"
+      },
+      {
+        "id": "norman-friedman",
+        "role": "Cleaning Man"
+      },
+      {
+        "id": "barbara-powers",
+        "role": "Ticket Taker"
+      },
+      {
+        "id": "wayne-stone",
+        "role": "Tanker Driver"
+      },
+      {
+        "id": "david-michels",
+        "role": "Tanker Partner"
+      },
+      {
+        "id": "john-e-bristol",
+        "role": "Phone Booth Man"
+      },
+      {
+        "id": "webster-williams",
+        "role": "Reporter"
+      },
+      {
+        "id": "patrick-pinney",
+        "role": "Bar Customer"
+      },
+      {
+        "id": "bill-w-richmond",
+        "role": "Bartender"
+      },
+      {
+        "id": "chino-fats-williams",
+        "role": "Truck Driver"
+      },
+      {
+        "id": "greg-robbins",
+        "role": "Motel Customer"
+      },
+      {
+        "id": "marianne-muellerleile",
+        "role": "Wrong Sarah"
+      },
+      {
+        "id": "john-durban",
+        "role": "Sentry"
+      }
+    ]
+  },
+  {
+    "id": "ghostbusters",
+    "title": "Ghostbusters",
+    "year": "1984",
+    "kind": "film",
+    "director": "Ivan Reitman",
+    "runtime": "1h 45m",
+    "description": "Three scientists lose their university jobs and start a business that catches ghosts in New York City. When a powerful spirit threatens the city, they must stop it.",
+    "cast": [
+      {
+        "id": "bill-murray",
+        "role": "Dr. Peter Venkman"
+      },
+      {
+        "id": "dan-aykroyd",
+        "role": "Dr. Raymond Stantz"
+      },
+      {
+        "id": "sigourney-weaver",
+        "role": "Dana Barrett"
+      },
+      {
+        "id": "harold-ramis",
+        "role": "Dr. Egon Spengler"
+      },
+      {
+        "id": "rick-moranis",
+        "role": "Louis Tully"
+      },
+      {
+        "id": "annie-potts",
+        "role": "Janine Melnitz"
+      },
+      {
+        "id": "william-atherton",
+        "role": "Walter Peck"
+      },
+      {
+        "id": "ernie-hudson",
+        "role": "Winston Zeddmore"
+      },
+      {
+        "id": "david-margulies",
+        "role": "Mayor"
+      },
+      {
+        "id": "steven-tash",
+        "role": "Male Student"
+      },
+      {
+        "id": "jennifer-runyon",
+        "role": "Female Student"
+      },
+      {
+        "id": "slavitza-jovan",
+        "role": "Gozer"
+      },
+      {
+        "id": "michael-ensign",
+        "role": "Hotel Manager"
+      },
+      {
+        "id": "alice-drummond",
+        "role": "Librarian"
+      },
+      {
+        "id": "jordan-charney",
+        "role": "Dean Yeager"
+      },
+      {
+        "id": "timothy-carhart",
+        "role": "Violinist"
+      },
+      {
+        "id": "john-rothman",
+        "role": "Library Administrator"
+      },
+      {
+        "id": "tom-mcdermott",
+        "role": "Archbishop"
+      },
+      {
+        "id": "roger-grimsby",
+        "role": "Roger Grimsby"
+      },
+      {
+        "id": "larry-king",
+        "role": "Larry King"
+      },
+      {
+        "id": "joe-franklin",
+        "role": "Joe Franklin"
+      },
+      {
+        "id": "casey-kasem",
+        "role": "Casey Kasem (voice)"
+      },
+      {
+        "id": "john-ring",
+        "role": "Fire Commissioner"
+      },
+      {
+        "id": "norman-matlock",
+        "role": "Police Commissioner"
+      },
+      {
+        "id": "joe-cirillo",
+        "role": "Police Captain"
+      },
+      {
+        "id": "joe-schmieg",
+        "role": "Police Sergeant"
+      },
+      {
+        "id": "reginald-veljohnson",
+        "role": "Jail Guard"
+      },
+      {
+        "id": "rhoda-gemignani",
+        "role": "Real Estate Woman"
+      },
+      {
+        "id": "murray-rubin",
+        "role": "Man at Elevator"
+      },
+      {
+        "id": "larry-dilg",
+        "role": "Con Edison Man"
+      },
+      {
+        "id": "danny-stone",
+        "role": "Coachman"
+      },
+      {
+        "id": "patty-freedman",
+        "role": "Woman at Party"
+      },
+      {
+        "id": "jean-kasem",
+        "role": "Tall Woman at Party"
+      },
+      {
+        "id": "lenny-del-genio",
+        "role": "Doorman"
+      },
+      {
+        "id": "frances-e-nealy",
+        "role": "Chambermaid"
+      },
+      {
+        "id": "sam-moses",
+        "role": "Hot Dog Vendor"
+      },
+      {
+        "id": "christopher-wynkoop",
+        "role": "TV Reporter"
+      },
+      {
+        "id": "winston-may",
+        "role": "Businessman in Cab"
+      },
+      {
+        "id": "tommy-hollis",
+        "role": "Mayor's Aide"
+      },
+      {
+        "id": "eda-reiss-merin",
+        "role": "Louis's Neighbor"
+      },
+      {
+        "id": "ric-mancini",
+        "role": "Policeman at Apartment"
+      },
+      {
+        "id": "kathryn-janssen",
+        "role": "Mrs. Van Hoffman"
+      },
+      {
+        "id": "stanley-grover",
+        "role": "Reporter"
+      },
+      {
+        "id": "carol-ann-henry",
+        "role": "Reporter"
+      },
+      {
+        "id": "james-hardie",
+        "role": "Reporter"
+      },
+      {
+        "id": "frantz-turner",
+        "role": "Reporter"
+      },
+      {
+        "id": "nancy-kelly",
+        "role": "Reporter"
+      },
+      {
+        "id": "paul-trafas",
+        "role": "Ted Fleming"
+      },
+      {
+        "id": "cheryl-birchenfield",
+        "role": "Annette Fleming"
+      },
+      {
+        "id": "ruth-oliver",
+        "role": "Library Ghost"
+      },
+      {
+        "id": "kymberly-herrin",
+        "role": "Dream Ghost"
+      }
+    ]
+  },
+  {
+    "id": "the-breakfast-club",
+    "title": "The Breakfast Club",
+    "year": "1985",
+    "kind": "film",
+    "director": "John Hughes",
+    "runtime": "1h 37m",
+    "description": "Five high school students from different groups spend a Saturday together in detention. Through their talks and fights, they see each other as more than labels.",
+    "cast": [
+      {
+        "id": "emilio-estevez",
+        "role": "Andrew Clark"
+      },
+      {
+        "id": "paul-gleason",
+        "role": "Richard Vernon"
+      },
+      {
+        "id": "anthony-michael-hall",
+        "role": "Brian Johnson"
+      },
+      {
+        "id": "john-kapelos",
+        "role": "Carl"
+      },
+      {
+        "id": "judd-nelson",
+        "role": "John Bender"
+      },
+      {
+        "id": "molly-ringwald",
+        "role": "Claire Standish"
+      },
+      {
+        "id": "ally-sheedy",
+        "role": "Allison Reynolds"
+      },
+      {
+        "id": "perry-crawford",
+        "role": "Allison's Father"
+      },
+      {
+        "id": "mary-christian",
+        "role": "Brian's Sister"
+      },
+      {
+        "id": "ron-dean",
+        "role": "Andy's Father"
+      },
+      {
+        "id": "tim-gamble",
+        "role": "Claire's Father"
+      },
+      {
+        "id": "fran-gargano",
+        "role": "Allison's Mom"
+      },
+      {
+        "id": "mercedes-hall",
+        "role": "Brian's Mom"
+      }
+    ]
+  },
+  {
+    "id": "aliens",
+    "title": "Aliens",
+    "year": "1986",
+    "kind": "film",
+    "director": "James Cameron",
+    "runtime": "2h 17m",
+    "description": "Fifty-seven years after her first encounter, Ellen Ripley returns to the moon where her crew found the alien. She goes with a group of space soldiers to fight a nest of creatures.",
+    "cast": [
+      {
+        "id": "sigourney-weaver",
+        "role": "Ripley"
+      },
+      {
+        "id": "carrie-henn",
+        "role": "Newt"
+      },
+      {
+        "id": "michael-biehn",
+        "role": "Corporal Hicks"
+      },
+      {
+        "id": "paul-reiser",
+        "role": "Burke"
+      },
+      {
+        "id": "lance-henriksen",
+        "role": "Bishop"
+      },
+      {
+        "id": "bill-paxton",
+        "role": "Private Hudson"
+      },
+      {
+        "id": "william-hope",
+        "role": "Lieutenant Gorman"
+      },
+      {
+        "id": "jenette-goldstein",
+        "role": "Private Vasquez"
+      },
+      {
+        "id": "al-matthews",
+        "role": "Sergeant Apone"
+      },
+      {
+        "id": "mark-rolston",
+        "role": "Private Drake"
+      },
+      {
+        "id": "ricco-ross",
+        "role": "Private Frost"
+      },
+      {
+        "id": "colette-hiller",
+        "role": "Corporal Ferro"
+      },
+      {
+        "id": "daniel-kash",
+        "role": "Private Spunkmeyer"
+      },
+      {
+        "id": "cynthia-dale-scott",
+        "role": "Corporal Dietrich"
+      },
+      {
+        "id": "tip-tipping",
+        "role": "Private Crowe"
+      },
+      {
+        "id": "trevor-steedman",
+        "role": "Private Wierzbowski"
+      },
+      {
+        "id": "paul-maxwell",
+        "role": "Van Leuwen"
+      },
+      {
+        "id": "valerie-colgan",
+        "role": "ECA Rep"
+      },
+      {
+        "id": "alan-polonsky",
+        "role": "Insurance Man"
+      },
+      {
+        "id": "alibe-parsons",
+        "role": "Med Tech"
+      },
+      {
+        "id": "blain-fairman",
+        "role": "Doctor"
+      },
+      {
+        "id": "barbara-coles",
+        "role": "Cocooned Woman"
+      },
+      {
+        "id": "carl-toop",
+        "role": "Alien Warrior"
+      },
+      {
+        "id": "john-lees",
+        "role": "Power Loader Operator"
+      }
+    ]
+  },
+  {
+    "id": "top-gun",
+    "title": "Top Gun",
+    "year": "1986",
+    "kind": "film",
+    "director": "Tony Scott",
+    "runtime": "1h 49m",
+    "description": "A young Navy pilot, Pete 'Maverick' Mitchell, joins an elite flight school for the best fighter pilots. He competes with his rival Iceman and struggles with his own pride.",
+    "cast": [
+      {
+        "id": "tom-cruise",
+        "role": "Maverick"
+      },
+      {
+        "id": "kelly-mcgillis",
+        "role": "Charlie"
+      },
+      {
+        "id": "val-kilmer",
+        "role": "Ice"
+      },
+      {
+        "id": "anthony-edwards",
+        "role": "Goose"
+      },
+      {
+        "id": "tom-skerritt",
+        "role": "Viper"
+      },
+      {
+        "id": "michael-ironside",
+        "role": "Jester"
+      },
+      {
+        "id": "john-stockwell",
+        "role": "Cougar"
+      },
+      {
+        "id": "barry-tubb",
+        "role": "Wolfman"
+      },
+      {
+        "id": "rick-rossovich",
+        "role": "Slider"
+      },
+      {
+        "id": "tim-robbins",
+        "role": "Merlin"
+      },
+      {
+        "id": "clarence-gilyard-jr",
+        "role": "Sundown"
+      },
+      {
+        "id": "whip-hubley",
+        "role": "Hollywood"
+      },
+      {
+        "id": "james-tolkan",
+        "role": "Stinger"
+      },
+      {
+        "id": "meg-ryan",
+        "role": "Carole"
+      },
+      {
+        "id": "adrian-pasdar",
+        "role": "Chipper"
+      },
+      {
+        "id": "randall-brady",
+        "role": "Lt. Davis"
+      },
+      {
+        "id": "duke-stroud",
+        "role": "Air Boss Johnson"
+      },
+      {
+        "id": "brian-sheehan",
+        "role": "Sprawl"
+      },
+      {
+        "id": "ron-clark",
+        "role": "Inquiry Commander"
+      },
+      {
+        "id": "frank-pesce",
+        "role": "Bartender"
+      },
+      {
+        "id": "pete-pettigrew",
+        "role": "Perry Siedenthal"
+      },
+      {
+        "id": "troy-hunter",
+        "role": "Radio Operator"
+      },
+      {
+        "id": "linda-rae-jurgens",
+        "role": "Mrs. Metcalf"
+      },
+      {
+        "id": "t-j-cassidy",
+        "role": "Admiral T.J. Cassidy"
+      }
+    ]
+  },
+  {
+    "id": "the-princess-bride",
+    "title": "The Princess Bride",
+    "year": "1987",
+    "kind": "film",
+    "director": "Rob Reiner",
+    "runtime": "1h 38m",
+    "description": "A farm boy, Westley, must rescue his true love Buttercup from a prince and his allies. He faces pirates, a giant, a swordsman and a plot of revenge along the way.",
+    "cast": [
+      {
+        "id": "cary-elwes",
+        "role": "Westley"
+      },
+      {
+        "id": "mandy-patinkin",
+        "role": "Inigo Montoya"
+      },
+      {
+        "id": "chris-sarandon",
+        "role": "Prince Humperdinck"
+      },
+      {
+        "id": "christopher-guest",
+        "role": "Count Rugen"
+      },
+      {
+        "id": "wallace-shawn",
+        "role": "Vizzini"
+      },
+      {
+        "id": "andr-ren-roussimoff",
+        "role": "Fezzik"
+      },
+      {
+        "id": "fred-savage",
+        "role": "The Grandson"
+      },
+      {
+        "id": "robin-wright",
+        "role": "The Princess Bride"
+      },
+      {
+        "id": "peter-falk",
+        "role": "The Grandfather"
+      },
+      {
+        "id": "peter-cook",
+        "role": "The Impressive Clergyman"
+      },
+      {
+        "id": "mel-smith",
+        "role": "The Albino"
+      },
+      {
+        "id": "carol-kane",
+        "role": "Valerie"
+      },
+      {
+        "id": "billy-crystal",
+        "role": "Miracle Max"
+      },
+      {
+        "id": "anne-dyson",
+        "role": "The Queen"
+      },
+      {
+        "id": "margery-mason",
+        "role": "The Ancient Booer"
+      },
+      {
+        "id": "malcolm-storry",
+        "role": "Yellin"
+      },
+      {
+        "id": "willoughby-gray",
+        "role": "The King"
+      },
+      {
+        "id": "betsy-brantley",
+        "role": "The Mother"
+      },
+      {
+        "id": "paul-badger",
+        "role": "The Assistant Brute"
+      }
+    ]
+  },
+  {
+    "id": "full-metal-jacket",
+    "title": "Full Metal Jacket",
+    "year": "1987",
+    "kind": "film",
+    "director": "Stanley Kubrick",
+    "runtime": "1h 56m",
+    "description": "A group of young men go through harsh Marine training at Parris Island under a brutal drill instructor. Then they go to fight in the Vietnam War, where the line between soldier and killer blurs.",
+    "cast": [
+      {
+        "id": "matthew-modine",
+        "role": "Pvt. Joker"
+      },
+      {
+        "id": "adam-baldwin",
+        "role": "Animal Mother"
+      },
+      {
+        "id": "vincent-d-onofrio",
+        "role": "Pvt. Pyle"
+      },
+      {
+        "id": "r-lee-ermey",
+        "role": "Gny. Sgt. Hartman"
+      },
+      {
+        "id": "dorian-harewood",
+        "role": "Eightball"
+      },
+      {
+        "id": "kevyn-major-howard",
+        "role": "Rafterman"
+      },
+      {
+        "id": "arliss-howard",
+        "role": "Pvt. Cowboy"
+      },
+      {
+        "id": "ed-o-ross",
+        "role": "Lt. Touchdown"
+      },
+      {
+        "id": "john-terry",
+        "role": "Lt. Lockhart"
+      },
+      {
+        "id": "kieron-jecchinis",
+        "role": "Crazy Earl"
+      },
+      {
+        "id": "kirk-taylor",
+        "role": "Payback"
+      },
+      {
+        "id": "tim-colceri",
+        "role": "Doorgunner"
+      },
+      {
+        "id": "jon-stafford",
+        "role": "Doc Jay"
+      },
+      {
+        "id": "bruce-boa",
+        "role": "Poge Colonel"
+      },
+      {
+        "id": "ian-tyler",
+        "role": "Lt. Cleves"
+      },
+      {
+        "id": "sal-lopez",
+        "role": "T.H.E. Rock"
+      },
+      {
+        "id": "gary-landon-mills",
+        "role": "Donlon"
+      },
+      {
+        "id": "papillon-soo",
+        "role": "Da Nang Hooker"
+      },
+      {
+        "id": "peter-edmund",
+        "role": "Snowball"
+      },
+      {
+        "id": "ngoc-le",
+        "role": "VC Sniper"
+      },
+      {
+        "id": "leanne-hong",
+        "role": "Motorbike Hooker"
+      },
+      {
+        "id": "tan-hung-francione",
+        "role": "ARVN Pimp"
+      },
+      {
+        "id": "marcus-d-amico",
+        "role": "Hand Job"
+      },
+      {
+        "id": "costas-dino-chimona",
+        "role": "Chili"
+      },
+      {
+        "id": "gil-kopel",
+        "role": "Stork"
+      },
+      {
+        "id": "keith-hodiak",
+        "role": "Daddy D.A."
+      },
+      {
+        "id": "peter-merrill",
+        "role": "TV Journalist"
+      },
+      {
+        "id": "herbert-norville",
+        "role": "Daytona Dave"
+      },
+      {
+        "id": "nguyen-hue-phong",
+        "role": "Camera Thief"
+      },
+      {
+        "id": "duc-hu-ta",
+        "role": "Dead N.V.A."
+      },
+      {
+        "id": "martin-adams",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "kevin-albridge",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "del-anderson",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "louis-barlotti",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-beddows",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "patrick-benn",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "steve-boucher",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "adrian-bush",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-carey",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "gary-cheeseman",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "wayne-clark",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "chris-cornibert",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "danny-cornibert",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-curtis",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-davis",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "harry-davies",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "kevin-day",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "gordon-duncan",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "phil-elmer",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "colin-elvis",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "hadrian-follett",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "sean-frank",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "david-george",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "laurie-gomes",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "brian-goodwin",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "nigel-goulding",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-hague",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "steve-hands",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "chris-harris",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "robert-e-hartenberger",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "derek-hart",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "barry-hayes",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-hayes",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "robin-hedgeland",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "duncan-henry",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "kenneth-head",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "liam-hogan",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "trevor-hogan",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "luke-hogdal",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "steve-hudson",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-howard",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "sean-lamming",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "dan-landin",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-leete",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "nigel-lough",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "terry-lowe",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "frank-mccardle",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "gary-meyer",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "brett-middleton",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "david-milner",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "sean-minmagh",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-minmagh",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-morrison",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "russell-mott",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-ness",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "robert-booth-nichols",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "david-parry",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "peter-rommely",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "pat-sands",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "jim-sarup",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "chris-maybach",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "al-simpson",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "russell-slater",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "gary-smith",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "roger-smith",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "tony-smith",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "anthony-styliano",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "bill-thompson",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "mike-turjansky",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "dan-weldon",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "dennis-wells",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "michael-anthony-williams",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-wilson",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      },
+      {
+        "id": "john-wonderling",
+        "role": "Parris Island Recruit and Vietnam Platoon"
+      }
+    ]
+  },
+  {
+    "id": "die-hard",
+    "title": "Die Hard",
+    "year": "1988",
+    "kind": "film",
+    "director": "John McTiernan",
+    "runtime": "2h 12m",
+    "description": "New York cop John McClane visits his wife in Los Angeles and gets caught in a takeover of her office tower by armed thieves. He fights them alone, floor by floor.",
+    "cast": [
+      {
+        "id": "bruce-willis",
+        "role": "John McClane"
+      },
+      {
+        "id": "bonnie-bedelia",
+        "role": "Holly Gennaro McClane"
+      },
+      {
+        "id": "reginald-veljohnson",
+        "role": "Sgt. Al Powell"
+      },
+      {
+        "id": "paul-gleason",
+        "role": "Dwayne T. Robinson"
+      },
+      {
+        "id": "de-voreaux-white",
+        "role": "Argyle"
+      },
+      {
+        "id": "william-atherton",
+        "role": "Thornburg"
+      },
+      {
+        "id": "hart-bochner",
+        "role": "Ellis"
+      },
+      {
+        "id": "james-shigeta",
+        "role": "Takagi"
+      },
+      {
+        "id": "alan-rickman",
+        "role": "Hans Gruber"
+      },
+      {
+        "id": "alexander-godunov",
+        "role": "Karl"
+      },
+      {
+        "id": "bruno-doyon",
+        "role": "Franco"
+      },
+      {
+        "id": "andreas-wisniewski",
+        "role": "Tony"
+      },
+      {
+        "id": "clarence-gilyard-jr",
+        "role": "Theo"
+      },
+      {
+        "id": "joseph-plewa",
+        "role": "Alexander"
+      },
+      {
+        "id": "lorenzo-caccialanza",
+        "role": "Marco"
+      },
+      {
+        "id": "g-rard-bonn",
+        "role": "Kristoff"
+      },
+      {
+        "id": "dennis-hayden",
+        "role": "Eddie"
+      },
+      {
+        "id": "al-leong",
+        "role": "Uli"
+      },
+      {
+        "id": "gary-roberts",
+        "role": "Heinrich"
+      },
+      {
+        "id": "hans-buhringer",
+        "role": "Fritz"
+      },
+      {
+        "id": "wilhelm-von-homburg",
+        "role": "James"
+      },
+      {
+        "id": "robert-davi",
+        "role": "Big Johnson"
+      },
+      {
+        "id": "grand-l-bush",
+        "role": "Little Johnson"
+      },
+      {
+        "id": "bill-marcus",
+        "role": "City Engineer"
+      },
+      {
+        "id": "rick-ducommun",
+        "role": "City Worker"
+      },
+      {
+        "id": "matt-landers",
+        "role": "Capt. Mitchell"
+      },
+      {
+        "id": "carmine-zozzora",
+        "role": "Rivers"
+      },
+      {
+        "id": "dustyn-taylor",
+        "role": "Ginny"
+      },
+      {
+        "id": "george-christy",
+        "role": "Hasseldorf"
+      },
+      {
+        "id": "anthony-peck",
+        "role": "Young Cop"
+      },
+      {
+        "id": "cheryl-baker",
+        "role": "Woman"
+      },
+      {
+        "id": "richard-parker",
+        "role": "Man"
+      },
+      {
+        "id": "david-ursin",
+        "role": "Harvey Johnson"
+      },
+      {
+        "id": "mary-ellen-trainor",
+        "role": "Gail Wallens"
+      },
+      {
+        "id": "harri-james",
+        "role": "Police Supervisor"
+      },
+      {
+        "id": "shelley-pogoda",
+        "role": "Dispatcher"
+      },
+      {
+        "id": "selma-archerd",
+        "role": "Hostage"
+      },
+      {
+        "id": "scot-bennett",
+        "role": "Hostage"
+      },
+      {
+        "id": "rebecca-broussard",
+        "role": "Hostage"
+      },
+      {
+        "id": "kate-finlayson",
+        "role": "Hostage"
+      },
+      {
+        "id": "shanna-higgins",
+        "role": "Hostage"
+      },
+      {
+        "id": "kym-malin",
+        "role": "Hostage"
+      },
+      {
+        "id": "taylor-fry",
+        "role": "Lucy McClane"
+      },
+      {
+        "id": "noah-land",
+        "role": "John Jr."
+      },
+      {
+        "id": "betty-carvalho",
+        "role": "Paulina"
+      },
+      {
+        "id": "kip-waldo",
+        "role": "Convenience Store Clerk"
+      },
+      {
+        "id": "mark-goldstein",
+        "role": "Station Manager"
+      },
+      {
+        "id": "tracy-reiner",
+        "role": "Thornburg's Assistant"
+      },
+      {
+        "id": "rick-cicetti",
+        "role": "Guard"
+      },
+      {
+        "id": "fred-lerner",
+        "role": "Guard"
+      },
+      {
+        "id": "bill-margolin",
+        "role": "Producer"
+      },
+      {
+        "id": "bob-jennings",
+        "role": "Cameraman"
+      },
+      {
+        "id": "bruce-p-schultz",
+        "role": "Cameraman"
+      },
+      {
+        "id": "david-katz",
+        "role": "Soundman"
+      },
+      {
+        "id": "robert-lesser",
+        "role": "Businessman"
+      },
+      {
+        "id": "stella-hall",
+        "role": "Stewardess"
+      },
+      {
+        "id": "terri-lynn-doss",
+        "role": "Girl at Airport"
+      },
+      {
+        "id": "jon-e-greene",
+        "role": "Boy at Airport"
+      },
+      {
+        "id": "p-randall-bowers",
+        "role": "Kissing Man"
+      },
+      {
+        "id": "michele-laybourn",
+        "role": "Girl in Window"
+      }
+    ]
+  },
+  {
+    "id": "batman",
+    "title": "Batman",
+    "year": "1989",
+    "kind": "film",
+    "director": "Tim Burton",
+    "runtime": "2h 6m",
+    "description": "In Gotham City, a masked vigilante called Batman fights the Joker, a criminal who hides a scarred face behind a grin. Reporter Vicki Vale follows the story as the city's order breaks down.",
+    "cast": [
+      {
+        "id": "michael-keaton",
+        "role": "Batman/Bruce Wayne"
+      },
+      {
+        "id": "jack-nicholson",
+        "role": "Joker/Jack Napier"
+      },
+      {
+        "id": "kim-basinger",
+        "role": "Vicki Vale"
+      },
+      {
+        "id": "robert-wuhl",
+        "role": "Alexander Knox"
+      },
+      {
+        "id": "pat-hingle",
+        "role": "Commissioner Gordon"
+      },
+      {
+        "id": "billy-dee-williams",
+        "role": "Harvey Dent"
+      },
+      {
+        "id": "michael-gough",
+        "role": "Alfred"
+      },
+      {
+        "id": "jack-palance",
+        "role": "Grissom"
+      },
+      {
+        "id": "jerry-hall",
+        "role": "Alicia"
+      },
+      {
+        "id": "tracey-walter",
+        "role": "Bob the Goon"
+      },
+      {
+        "id": "lee-wallace",
+        "role": "Mayor"
+      },
+      {
+        "id": "william-hootkins",
+        "role": "Eckhardt"
+      },
+      {
+        "id": "richard-strange",
+        "role": "Goon"
+      },
+      {
+        "id": "carl-chase",
+        "role": "Goon"
+      },
+      {
+        "id": "mac-mcdonald",
+        "role": "Goon"
+      },
+      {
+        "id": "george-lane-cooper",
+        "role": "Goon"
+      },
+      {
+        "id": "terence-plummer",
+        "role": "Goon"
+      },
+      {
+        "id": "philip-tan",
+        "role": "Goon"
+      },
+      {
+        "id": "john-sterland",
+        "role": "Accountant"
+      },
+      {
+        "id": "edwin-craig",
+        "role": "Rotelli"
+      },
+      {
+        "id": "vincent-wong",
+        "role": "Crimelord #1"
+      },
+      {
+        "id": "joel-cutrara",
+        "role": "Crimelord #2"
+      },
+      {
+        "id": "john-dair",
+        "role": "Ricorso"
+      },
+      {
+        "id": "christopher-fairbank",
+        "role": "Nic"
+      },
+      {
+        "id": "george-roth",
+        "role": "Eddie"
+      },
+      {
+        "id": "kate-harper",
+        "role": "Anchorwoman"
+      },
+      {
+        "id": "bruce-mcguire",
+        "role": "Anchorman"
+      },
+      {
+        "id": "richard-durden",
+        "role": "TV Director"
+      },
+      {
+        "id": "kit-hollerbach",
+        "role": "Becky"
+      },
+      {
+        "id": "lachele-carl",
+        "role": "TV Technician"
+      },
+      {
+        "id": "del-baker",
+        "role": "Napier Hood"
+      },
+      {
+        "id": "jazzer-jeyes",
+        "role": "Napier Hood"
+      },
+      {
+        "id": "wayne-michaels",
+        "role": "Napier Hood"
+      },
+      {
+        "id": "valentino-musetti",
+        "role": "Napier Hood"
+      },
+      {
+        "id": "rocky-taylor",
+        "role": "Napier Hood"
+      },
+      {
+        "id": "keith-edwards",
+        "role": "Reporter"
+      },
+      {
+        "id": "leon-herbert",
+        "role": "Reporter"
+      },
+      {
+        "id": "steve-plytas",
+        "role": "Doctor"
+      },
+      {
+        "id": "anthony-wellington",
+        "role": "Patrolman at Party"
+      },
+      {
+        "id": "amir-m-korangy",
+        "role": "Wine Steward"
+      },
+      {
+        "id": "hugo-blick",
+        "role": "Young Jack Napier"
+      },
+      {
+        "id": "charles-roskilly",
+        "role": "Young Bruce Wayne"
+      },
+      {
+        "id": "philip-o-brien",
+        "role": "Maitre d'"
+      },
+      {
+        "id": "michael-balfour",
+        "role": "Scientist"
+      },
+      {
+        "id": "liza-ross",
+        "role": "Mom"
+      },
+      {
+        "id": "garrick-hagon",
+        "role": "Dad"
+      },
+      {
+        "id": "adrian-meyers",
+        "role": "Jimmy"
+      },
+      {
+        "id": "david-baxt",
+        "role": "Dr. Wayne"
+      },
+      {
+        "id": "sharon-holm",
+        "role": "Mrs. Wayne"
+      },
+      {
+        "id": "clyde-gatell",
+        "role": "Other Mugger"
+      },
+      {
+        "id": "jon-seresi",
+        "role": "Medic"
+      },
+      {
+        "id": "sam-douglas",
+        "role": "Lawyer"
+      },
+      {
+        "id": "elliott-stein",
+        "role": "Man in Crowd"
+      },
+      {
+        "id": "denis-lill",
+        "role": "Bob the Cartoonist"
+      },
+      {
+        "id": "paul-birchard",
+        "role": "Another Reporter"
+      },
+      {
+        "id": "paul-rothery",
+        "role": "Cop"
+      }
+    ]
   }
 ]
