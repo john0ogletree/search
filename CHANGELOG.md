@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 10:06 ET
+
+- Change the search page text so it no longer says the search is for MCU films only: update the page description, lead, search hint, search box placeholder and footer on all four pages, and the back link text on the film, cast and other work pages. Bump the cache to `search-page-v32` and update the README.
+
+## 2026-12-27
+
 ### 03:55 ET
 
 - Tell visitors that the site is a work in progress: add a notice box to the search page, the film page, the cast member page and the other work page (`.search-wip`), and add the same note to the footer of each page. Bump the cache to `search-page-v31` and update the README.

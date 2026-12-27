@@ -27,7 +27,7 @@
     error.textContent = message;
     var link = document.createElement('a');
     link.href = './';
-    link.textContent = 'Search the MCU film lineup';
+    link.textContent = 'Search films and TV';
     error.appendChild(document.createTextNode(' '));
     error.appendChild(link);
   }

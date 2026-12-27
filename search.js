@@ -267,7 +267,7 @@
       mcuBox.hidden = true;
       status.textContent = '';
       empty.hidden = false;
-      empty.textContent = 'No results for “' + query + '”. Try a film title, an actor, a role, a year, a director, a phase or a saga.';
+      empty.textContent = 'No results for “' + query + '”. Try a film or TV title, an actor, a role, a year, a director, a phase or a saga.';
       return;
     }
     empty.hidden = true;
