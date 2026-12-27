@@ -198,7 +198,7 @@
     }
     empty.hidden = true;
 
-    var shown = hits.slice(0, MAX);
+    var shown = words.length ? hits.slice(0, MAX) : hits;
     var byScore = function (a, b) { return b.score - a.score; };
     var byOrder = function (a, b) {
       if (a.item.order !== null && b.item.order !== null) return a.item.order - b.item.order;
