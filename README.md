@@ -14,11 +14,13 @@ The page loads `data/catalog.json` once and filters it in the browser: no reques
 
 Every page shows a notice that the site is a work in progress: a box under the heading and a line in the footer. The notice uses the `.search-wip` rule in `kernel.css`.
 
+A compact tip badge from `tip.jao.life` sits in the bottom-right corner. It shows as a small dot until you hover, focus or first tap it; a click opens the tip dialog. The page loads `https://tip.jao.life/tip.embed.js` with `data-tip-compact="true"`. The content security policy allows that script host and `'unsafe-inline'` styles, because the widget puts its own styles in shadow roots.
+
 The links open other sites in a new tab. The site has no accounts, no analytics and no tracking. It has no film, cast, work or music detail pages and no cast lists.
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v45`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet, the shared helper script and the tip widget script for offline use in the cache `search-page-v46`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
@@ -31,7 +33,7 @@ The page is one centred column of results at every width, on phones and on deskt
 - `index.html` — the catalog page.
 - `search.js` — the filter, the result cards with links, the `/` key and the offline worker registration. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta` and `links` (`name` and `url`).
-- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files for offline use. The cache is named `search-page-v45`.
+- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files, including the tip widget script, for offline use. The cache is named `search-page-v46`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

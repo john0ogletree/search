@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:43 ET
+
+- Add the compact tip badge from `tip.jao.life` to the catalog page: load `https://tip.jao.life/tip.embed.js` with `data-tip-compact="true"`, allow `https://tip.jao.life` in `script-src` and `'unsafe-inline'` in `style-src` for the widget's shadow-root styles, cache the widget script in the service worker and bump the cache to `search-page-v46`. Update the README.
+
+## 2026-12-27
+
 ### 16:26 ET
 
 - Add 32 more big TV shows from the 1980s, 1990s and 2000s to `data/catalog.json`, for 192 entries in all: 39 MCU films, 56 other films, 40 other TV titles and 57 songs. The 1980s shows are Seinfeld, Cheers, Star Trek: The Next Generation, The Golden Girls, Miami Vice, The A-Team, MacGyver, Full House, Knight Rider and Married... with Children. The 1990s shows are Friends, The X-Files, ER, Buffy the Vampire Slayer, The Sopranos, Star Trek: Deep Space Nine, Stargate SG-1, Sex and the City, The Fresh Prince of Bel-Air and Twin Peaks. The 2000s shows are The Wire, The Office, 24, House, Desperate Housewives, Prison Break, Battlestar Galactica, Firefly, Arrested Development, The Big Bang Theory, Mad Men and Breaking Bad. Each show has IMDb, JustWatch, Wikipedia and trailer links. Bump the cache to `search-page-v45` and update the README.
