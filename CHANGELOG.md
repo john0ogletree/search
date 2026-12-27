@@ -1,0 +1,35 @@
+# Changelog
+
+Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
+
+## 2026-12-27
+
+### 16:05 ET
+
+- Restore the repo and site after the earlier deletion. The files are back as they were at cache `search-page-v19`, with the MCU-only search, the film pages built from `data/mcu.json`, film descriptions and the shared search and film styles.
+
+### 14:00 ET
+
+- Make each film's description searchable, so a word from it finds the film and shows in the result snippet. Update the search hint and README, and bump the cache to `search-page-v19`.
+
+### 13:45 ET
+
+- Add a short `description` field to each film in `data/mcu.json` and show it on the film page, above the year, phase, saga and director facts. Add `.film-facts` to the stylesheet, bump the cache to `search-page-v18`, and update the README.
+
+### 13:20 ET
+
+- Move the film facts line on `film.html` into its own element and update the README.
+
+### 13:00 ET
+
+- Replace the MCU lineup page with a film page `film.html` and `film.js`, so each search result opens the film's page. Bump the cache to `search-page-v17` and update the README.
+
+### 12:00 ET
+
+- Change the search to the MCU film lineup only. The list lives in `data/mcu.json`, the search runs in the browser, and the old index, build script and workflow are removed. Bump the cache and update the README.
+
+## 2026-12-26
+
+### 19:10 ET
+
+- Add the search site and repo `search.jao.life`, with a search box, an index built from the jao.life pages, a service worker and a 404 page.
