@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:52 ET
+
+- Show the catalog result cards in a four-column grid at every screen width, on phones and desktop, with tighter card spacing and 12 px text on small screens. The rules are in `kernel.css` under `.search-page`; update the screen sizes note in the README.
+
+## 2026-12-27
+
 ### 16:43 ET
 
 - Add the compact tip badge from `tip.jao.life` to the catalog page: load `https://tip.jao.life/tip.embed.js` with `data-tip-compact="true"`, allow `https://tip.jao.life` in `script-src` and `'unsafe-inline'` in `style-src` for the widget's shadow-root styles, cache the widget script in the service worker and bump the cache to `search-page-v46`. Update the README.

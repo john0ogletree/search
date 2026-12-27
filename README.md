@@ -26,7 +26,7 @@ The tab icon, app icons and share card are in the `media` repo, served at `media
 
 ## Screen sizes
 
-The page is one centred column of results at every width, on phones and on desktop. Text stays at 12 px or larger, the search box, clear button, result cards and links are at least 44 px tall, and the page has no sideways scroll on phones.
+The page is one centred column at every width, on phones and on desktop, with the result cards in a grid of four cards per row (rows continue down the page). On small screens the card padding, gaps and text sizes shrink, but text stays at 12 px or larger. The search box, clear button, result cards and links are at least 44 px tall, and the page has no sideways scroll on phones.
 
 ## Files
 
