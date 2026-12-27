@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 10:31 ET
+
+- Add the rest of the IMDb cast for Stranger Things (739 people) and Game of Thrones (859 people), with each role. Replace the 30-person casts from the earlier step with the full IMDb series cast lists in IMDb order, add 1,439 new people to `data/cast.json`, add the two titles and roles to the other work and descriptions of cast members already on the site, update `data/work-cast-search.json`, bump the cache to `search-page-v34` and update the README.
+
+## 2026-12-27
+
 ### 10:20 ET
 
 - Add four other work pages from IMDb cast lists: Stranger Things (2016), The Martian (2015), Game of Thrones (2011) and The Dark Knight (2008), with their director, runtime, description and cast with roles. The two films use the full IMDb cast in credits order (48 and 97) and the two TV series use their 30 main cast members in IMDb order. Add 178 new people to `data/cast.json`, add The Martian, Game of Thrones, Stranger Things and The Dark Knight to the other work and descriptions of 15 cast members already on the site, add the four titles to `data/work-cast-search.json`, bump the cache to `search-page-v33` and update the README.
