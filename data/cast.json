@@ -362,13 +362,8 @@
   },
   "chiwetel-ejiofor": {
     "name": "Chiwetel Ejiofor",
-    "description": "Chiwetel Ejiofor plays Karl Mordo, in the Marvel Cinematic Universe. Other films and TV include 12 Years a Slave, Love Actually and Children of Men.",
+    "description": "Chiwetel Ejiofor plays Karl Mordo, in the Marvel Cinematic Universe. Other films and TV include 12 Years a Slave, Love Actually and Children of Men. Chiwetel Ejiofor also plays Vincent Kapoor in The Martian (2015).",
     "other": [
-      {
-        "title": "12 Years a Slave",
-        "year": "2013",
-        "kind": "film"
-      },
       {
         "title": "Love Actually",
         "year": "2003",
@@ -377,6 +372,16 @@
       {
         "title": "Children of Men",
         "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "12 Years a Slave",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "The Martian",
+        "year": "2015",
         "kind": "film"
       }
     ]
@@ -2541,22 +2546,27 @@
   },
   "cillian-murphy": {
     "name": "Cillian Murphy",
-    "description": "Cillian Murphy plays J. Robert Oppenheimer in Oppenheimer (2023). Other films and TV include Peaky Blinders, 28 Days Later and Inception.",
+    "description": "Cillian Murphy plays J. Robert Oppenheimer in Oppenheimer (2023). Other films and TV include Peaky Blinders, 28 Days Later and Inception. Cillian Murphy also plays Scarecrow in The Dark Knight (2008).",
     "other": [
-      {
-        "title": "Peaky Blinders",
-        "year": "2013",
-        "kind": "TV"
-      },
       {
         "title": "28 Days Later",
         "year": "2002",
         "kind": "film"
       },
       {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
         "title": "Inception",
         "year": "2010",
         "kind": "film"
+      },
+      {
+        "title": "Peaky Blinders",
+        "year": "2013",
+        "kind": "TV"
       }
     ]
   },
@@ -3385,8 +3395,13 @@
   },
   "sean-bean": {
     "name": "Sean Bean",
-    "description": "Sean Bean plays Boromir in The Lord of the Rings: The Fellowship of the Ring (2001), The Lord of the Rings: The Two Towers (2002) and The Lord of the Rings: The Return of the King (2003). Other films and TV include GoldenEye, Troy and Game of Thrones.",
+    "description": "Sean Bean plays Boromir in The Lord of the Rings: The Fellowship of the Ring (2001), The Lord of the Rings: The Two Towers (2002) and The Lord of the Rings: The Return of the King (2003). Other films and TV include GoldenEye, Troy and Game of Thrones. Sean Bean also plays Mitch Henderson in The Martian (2015).",
     "other": [
+      {
+        "title": "GoldenEye",
+        "year": "1995",
+        "kind": "film"
+      },
       {
         "title": "The Lord of the Rings: The Two Towers",
         "year": "2002",
@@ -3398,11 +3413,6 @@
         "kind": "film"
       },
       {
-        "title": "GoldenEye",
-        "year": "1995",
-        "kind": "film"
-      },
-      {
         "title": "Troy",
         "year": "2004",
         "kind": "film"
@@ -3411,6 +3421,11 @@
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
       }
     ]
   },
@@ -4113,8 +4128,14 @@
   },
   "joshua-harto": {
     "name": "Joshua Harto",
-    "description": "Joshua Harto plays CAOC Analyst in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Joshua Harto plays CAOC Analyst in the Marvel Cinematic Universe, and Reese in The Dark Knight (2008).",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      }
+    ]
   },
   "micah-hauptman": {
     "name": "Micah Hauptman",
@@ -4808,8 +4829,14 @@
   },
   "kate-mara": {
     "name": "Kate Mara",
-    "description": "Kate Mara plays U.S. Marshal in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Kate Mara plays U.S. Marshal in the Marvel Cinematic Universe, and Beth Johanssen in The Martian (2015).",
+    "other": [
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
   },
   "christiane-amanpour": {
     "name": "Christiane Amanpour",
@@ -5953,8 +5980,14 @@
   },
   "natalie-dormer": {
     "name": "Natalie Dormer",
-    "description": "Natalie Dormer plays Pvt. Lorraine in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Natalie Dormer plays Pvt. Lorraine in the Marvel Cinematic Universe, and Margaery Tyrell in Game of Thrones (2011).",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      }
+    ]
   },
   "oscar-pearce": {
     "name": "Oscar Pearce",
@@ -8838,8 +8871,14 @@
   },
   "gruffudd-glyn": {
     "name": "Gruffudd Glyn",
-    "description": "Gruffudd Glyn plays Police Officer #2 in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Gruffudd Glyn plays Police Officer #2 in the Marvel Cinematic Universe, and Jack in The Martian (2015).",
+    "other": [
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
   },
   "richard-brake": {
     "name": "Richard Brake",
@@ -9288,8 +9327,14 @@
   },
   "chin-han": {
     "name": "Chin Han",
-    "description": "Chin Han plays Councilman Yen in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Chin Han plays Councilman Yen in the Marvel Cinematic Universe, and Lau in The Dark Knight (2008).",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      }
+    ]
   },
   "georges-st-pierre": {
     "name": "Georges St-Pierre",
@@ -10458,8 +10503,14 @@
   },
   "enzo-cilenti": {
     "name": "Enzo Cilenti",
-    "description": "Enzo Cilenti plays Watchtower Guard in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Enzo Cilenti plays Watchtower Guard in the Marvel Cinematic Universe, and Mike Watkins in The Martian (2015).",
+    "other": [
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
   },
   "richard-katz": {
     "name": "Richard Katz",
@@ -10473,8 +10524,14 @@
   },
   "ronan-summers": {
     "name": "Ronan Summers",
-    "description": "Ronan Summers plays 'Drop The Leg' Guard in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Ronan Summers plays 'Drop The Leg' Guard in the Marvel Cinematic Universe, and Prisoner in The Dark Knight (2008).",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      }
+    ]
   },
   "laura-ortiz": {
     "name": "Laura Ortiz",
@@ -11528,8 +11585,14 @@
   },
   "joe-chrest": {
     "name": "Joe Chrest",
-    "description": "Joe Chrest plays Frank in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Joe Chrest plays Frank in the Marvel Cinematic Universe, and Ted Wheeler in Stranger Things (2016).",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "joe-bucaro-iii": {
     "name": "Joe Bucaro III",
@@ -13608,8 +13671,14 @@
   },
   "donald-glover": {
     "name": "Donald Glover",
-    "description": "Donald Glover plays Aaron Davis in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Donald Glover plays Aaron Davis in the Marvel Cinematic Universe, and Rich Purnell in The Martian (2015).",
+    "other": [
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
   },
   "laura-harrier": {
     "name": "Laura Harrier",
@@ -15448,8 +15517,14 @@
   },
   "peter-dinklage": {
     "name": "Peter Dinklage",
-    "description": "Peter Dinklage plays Eitri in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Peter Dinklage plays Eitri in the Marvel Cinematic Universe, and Tyrion Lannister in Game of Thrones (2011).",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      }
+    ]
   },
   "terry-notary": {
     "name": "Terry Notary",
@@ -19593,8 +19668,14 @@
   },
   "tommy-campbell": {
     "name": "Tommy Campbell",
-    "description": "Tommy Campbell plays Department of Damage Control Agent in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Tommy Campbell plays Department of Damage Control Agent in the Marvel Cinematic Universe, and Passenger in The Dark Knight (2008).",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      }
+    ]
   },
   "christopher-m-campos": {
     "name": "Christopher M. Campos",
@@ -22253,8 +22334,14 @@
   },
   "randy-havens": {
     "name": "Randy Havens",
-    "description": "Randy Havens plays Till in the Marvel Cinematic Universe.",
-    "other": []
+    "description": "Randy Havens plays Till in the Marvel Cinematic Universe, and Mr. Clarke in Stranger Things (2016).",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "dane-diliegro": {
     "name": "Dane DiLiegro",
@@ -24996,5 +25083,895 @@
         "kind": "TV"
       }
     ]
+  },
+  "winona-ryder": {
+    "name": "Winona Ryder",
+    "description": "Winona Ryder plays Joyce Byers in Stranger Things (2016).",
+    "other": []
+  },
+  "finn-wolfhard": {
+    "name": "Finn Wolfhard",
+    "description": "Finn Wolfhard plays Mike Wheeler in Stranger Things (2016).",
+    "other": []
+  },
+  "millie-bobby-brown": {
+    "name": "Millie Bobby Brown",
+    "description": "Millie Bobby Brown plays Eleven/Jane Hopper in Stranger Things (2016).",
+    "other": []
+  },
+  "gaten-matarazzo": {
+    "name": "Gaten Matarazzo",
+    "description": "Gaten Matarazzo plays Dustin Henderson in Stranger Things (2016).",
+    "other": []
+  },
+  "caleb-mclaughlin": {
+    "name": "Caleb McLaughlin",
+    "description": "Caleb McLaughlin plays Lucas Sinclair in Stranger Things (2016).",
+    "other": []
+  },
+  "natalia-dyer": {
+    "name": "Natalia Dyer",
+    "description": "Natalia Dyer plays Nancy Wheeler in Stranger Things (2016).",
+    "other": []
+  },
+  "charlie-heaton": {
+    "name": "Charlie Heaton",
+    "description": "Charlie Heaton plays Jonathan Byers in Stranger Things (2016).",
+    "other": []
+  },
+  "joe-keery": {
+    "name": "Joe Keery",
+    "description": "Joe Keery plays Steve Harrington in Stranger Things (2016).",
+    "other": []
+  },
+  "noah-schnapp": {
+    "name": "Noah Schnapp",
+    "description": "Noah Schnapp plays Will Byers in Stranger Things (2016).",
+    "other": []
+  },
+  "cara-buono": {
+    "name": "Cara Buono",
+    "description": "Cara Buono plays Karen Wheeler in Stranger Things (2016).",
+    "other": []
+  },
+  "priah-ferguson": {
+    "name": "Priah Ferguson",
+    "description": "Priah Ferguson plays Erica Sinclair in Stranger Things (2016).",
+    "other": []
+  },
+  "maya-hawke": {
+    "name": "Maya Hawke",
+    "description": "Maya Hawke plays Robin Buckley in Stranger Things (2016).",
+    "other": []
+  },
+  "brett-gelman": {
+    "name": "Brett Gelman",
+    "description": "Brett Gelman plays Murray Bauman/Murray in Stranger Things (2016).",
+    "other": []
+  },
+  "dacre-montgomery": {
+    "name": "Dacre Montgomery",
+    "description": "Dacre Montgomery plays Billy Hargrove in Stranger Things (2016).",
+    "other": []
+  },
+  "paul-reiser": {
+    "name": "Paul Reiser",
+    "description": "Paul Reiser plays Dr. Sam Owens in Stranger Things (2016).",
+    "other": []
+  },
+  "jamie-campbell-bower": {
+    "name": "Jamie Campbell Bower",
+    "description": "Jamie Campbell Bower plays Vecna/Friendly Orderly in Stranger Things (2016).",
+    "other": []
+  },
+  "rob-morgan": {
+    "name": "Rob Morgan",
+    "description": "Rob Morgan plays Officer Powell/Chief Powell in Stranger Things (2016).",
+    "other": []
+  },
+  "john-reynolds": {
+    "name": "John Reynolds",
+    "description": "John Reynolds plays Officer Callahan in Stranger Things (2016).",
+    "other": []
+  },
+  "tinsley-price": {
+    "name": "Tinsley Price",
+    "description": "Tinsley Price plays Holly Wheeler/Holly in Stranger Things (2016).",
+    "other": []
+  },
+  "catherine-curtin": {
+    "name": "Catherine Curtin",
+    "description": "Catherine Curtin plays Claudia Henderson in Stranger Things (2016).",
+    "other": []
+  },
+  "sherman-augustus": {
+    "name": "Sherman Augustus",
+    "description": "Sherman Augustus plays Lt. Col. Jack Sullivan/Lieutenant Colonel Sullivan in Stranger Things (2016).",
+    "other": []
+  },
+  "aimee-mullins": {
+    "name": "Aimee Mullins",
+    "description": "Aimee Mullins plays Terry Ives in Stranger Things (2016).",
+    "other": []
+  },
+  "susan-shalhoub-larkin": {
+    "name": "Susan Shalhoub Larkin",
+    "description": "Susan Shalhoub Larkin plays Florence in Stranger Things (2016).",
+    "other": []
+  },
+  "clayton-royal-johnson": {
+    "name": "Clayton Royal Johnson",
+    "description": "Clayton Royal Johnson plays Andy in Stranger Things (2016).",
+    "other": []
+  },
+  "jessica-chastain": {
+    "name": "Jessica Chastain",
+    "description": "Jessica Chastain plays Melissa Lewis in The Martian (2015).",
+    "other": []
+  },
+  "kristen-wiig": {
+    "name": "Kristen Wiig",
+    "description": "Kristen Wiig plays Annie Montrose in The Martian (2015).",
+    "other": []
+  },
+  "jeff-daniels": {
+    "name": "Jeff Daniels",
+    "description": "Jeff Daniels plays Teddy Sanders in The Martian (2015).",
+    "other": []
+  },
+  "aksel-hennie": {
+    "name": "Aksel Hennie",
+    "description": "Aksel Hennie plays Alex Vogel in The Martian (2015).",
+    "other": []
+  },
+  "mackenzie-davis": {
+    "name": "Mackenzie Davis",
+    "description": "Mackenzie Davis plays Mindy Park in The Martian (2015).",
+    "other": []
+  },
+  "nick-mohammed": {
+    "name": "Nick Mohammed",
+    "description": "Nick Mohammed plays Tim Grimes in The Martian (2015).",
+    "other": []
+  },
+  "shu-chen": {
+    "name": "Shu Chen",
+    "description": "Shu Chen plays Zhu Tao in The Martian (2015).",
+    "other": []
+  },
+  "eddy-ko": {
+    "name": "Eddy Ko",
+    "description": "Eddy Ko plays Guo Ming in The Martian (2015).",
+    "other": []
+  },
+  "jonathan-aris": {
+    "name": "Jonathan Aris",
+    "description": "Jonathan Aris plays Brendan Hatch in The Martian (2015).",
+    "other": []
+  },
+  "geoffrey-thomas": {
+    "name": "Geoffrey Thomas",
+    "description": "Geoffrey Thomas plays U.S. President in The Martian (2015).",
+    "other": []
+  },
+  "yang-haiwen": {
+    "name": "Yang Haiwen",
+    "description": "Yang Haiwen plays Chinese Flight Director in The Martian (2015).",
+    "other": []
+  },
+  "narantsogt-tsogtsaikhan": {
+    "name": "Narantsogt Tsogtsaikhan",
+    "description": "Narantsogt Tsogtsaikhan plays Wen Jiang in The Martian (2015).",
+    "other": []
+  },
+  "brian-caspe": {
+    "name": "Brian Caspe",
+    "description": "Brian Caspe plays Timer Controller in The Martian (2015).",
+    "other": []
+  },
+  "matt-devere": {
+    "name": "Matt Devere",
+    "description": "Matt Devere plays Satcon in The Martian (2015).",
+    "other": []
+  },
+  "mike-kelly": {
+    "name": "Mike Kelly",
+    "description": "Mike Kelly plays Launcher Interface in The Martian (2015).",
+    "other": []
+  },
+  "szonja-oroszlan": {
+    "name": "Szonja Oroszlán",
+    "description": "Szonja Oroszlán plays Launch Control in The Martian (2015).",
+    "other": []
+  },
+  "greg-de-cuir": {
+    "name": "Greg De Cuir",
+    "description": "Greg De Cuir plays Capcom in The Martian (2015).",
+    "other": []
+  },
+  "mark-oneal": {
+    "name": "Mark O'Neal",
+    "description": "Mark O'Neal plays Guidance in The Martian (2015).",
+    "other": []
+  },
+  "peter-linka": {
+    "name": "Peter Linka",
+    "description": "Peter Linka plays Telemetry in The Martian (2015).",
+    "other": []
+  },
+  "declan-hannigan": {
+    "name": "Declan Hannigan",
+    "description": "Declan Hannigan plays Comms in The Martian (2015).",
+    "other": []
+  },
+  "peter-schueller": {
+    "name": "Peter Schueller",
+    "description": "Peter Schueller plays NASA Break Room Worker in The Martian (2015).",
+    "other": []
+  },
+  "waleska-latorre": {
+    "name": "Waleska Latorre",
+    "description": "Waleska Latorre plays Vincent's Secretary in The Martian (2015).",
+    "other": []
+  },
+  "frederik-pleitgen": {
+    "name": "Frederik Pleitgen",
+    "description": "Frederik Pleitgen plays CNN Reporter in The Martian (2015).",
+    "other": []
+  },
+  "nikolett-barabas": {
+    "name": "Nikolett Barabas",
+    "description": "Nikolett Barabas plays Reporter 1 in The Martian (2015).",
+    "other": []
+  },
+  "karen-gagnon": {
+    "name": "Karen Gagnon",
+    "description": "Karen Gagnon plays Reporter 2 in The Martian (2015).",
+    "other": []
+  },
+  "lili-bordan": {
+    "name": "Lili Bordán",
+    "description": "Lili Bordán plays Reporter 3 in The Martian (2015).",
+    "other": []
+  },
+  "charlie-gardner": {
+    "name": "Charlie Gardner",
+    "description": "Charlie Gardner plays Robert Lewis in The Martian (2015).",
+    "other": []
+  },
+  "nora-horich": {
+    "name": "Nóra Hörich",
+    "description": "Nóra Hörich plays Vogel's Wife in The Martian (2015).",
+    "other": []
+  },
+  "kamilla-fatyol": {
+    "name": "Kamilla Fátyol",
+    "description": "Kamilla Fátyol plays Marissa Martinez in The Martian (2015).",
+    "other": []
+  },
+  "yang-liu": {
+    "name": "Yang Liu",
+    "description": "Yang Liu plays Chinese Translator in The Martian (2015).",
+    "other": []
+  },
+  "xue-xuxing": {
+    "name": "Xue Xuxing",
+    "description": "Xue Xuxing plays Ming's Secretary in The Martian (2015).",
+    "other": []
+  },
+  "richard-rifkin": {
+    "name": "Richard Rifkin",
+    "description": "Richard Rifkin plays JPL Store Man in The Martian (2015).",
+    "other": []
+  },
+  "nick-wittman": {
+    "name": "Nick Wittman",
+    "description": "Nick Wittman plays JPL White Room Worker in The Martian (2015).",
+    "other": []
+  },
+  "balazs-medveczky": {
+    "name": "Balázs Medveczky",
+    "description": "Balázs Medveczky plays JPL White Room Worker in The Martian (2015).",
+    "other": []
+  },
+  "ben-obrien": {
+    "name": "Ben O'Brien",
+    "description": "Ben O'Brien plays JPL Pathfinder Team in The Martian (2015).",
+    "other": []
+  },
+  "scott-alexander-young": {
+    "name": "Scott Alexander Young",
+    "description": "Scott Alexander Young plays JPL Pathfinder Team in The Martian (2015).",
+    "other": []
+  },
+  "jason-ryan": {
+    "name": "Jason Ryan",
+    "description": "Jason Ryan plays JPL Pathfinder Team in The Martian (2015).",
+    "other": []
+  },
+  "james-dougherty": {
+    "name": "James Dougherty",
+    "description": "James Dougherty plays JPL Pathfinder Team in The Martian (2015).",
+    "other": []
+  },
+  "lena-headey": {
+    "name": "Lena Headey",
+    "description": "Lena Headey plays Cersei Lannister in Game of Thrones (2011).",
+    "other": []
+  },
+  "emilia-clarke": {
+    "name": "Emilia Clarke",
+    "description": "Emilia Clarke plays Daenerys Targaryen in Game of Thrones (2011).",
+    "other": []
+  },
+  "sophie-turner": {
+    "name": "Sophie Turner",
+    "description": "Sophie Turner plays Sansa Stark in Game of Thrones (2011).",
+    "other": []
+  },
+  "maisie-williams": {
+    "name": "Maisie Williams",
+    "description": "Maisie Williams plays Arya Stark in Game of Thrones (2011).",
+    "other": []
+  },
+  "nikolaj-coster-waldau": {
+    "name": "Nikolaj Coster-Waldau",
+    "description": "Nikolaj Coster-Waldau plays Jaime Lannister in Game of Thrones (2011).",
+    "other": []
+  },
+  "iain-glen": {
+    "name": "Iain Glen",
+    "description": "Iain Glen plays Jorah Mormont in Game of Thrones (2011).",
+    "other": []
+  },
+  "john-bradley": {
+    "name": "John Bradley",
+    "description": "John Bradley plays Samwell Tarly in Game of Thrones (2011).",
+    "other": []
+  },
+  "alfie-allen": {
+    "name": "Alfie Allen",
+    "description": "Alfie Allen plays Theon Greyjoy in Game of Thrones (2011).",
+    "other": []
+  },
+  "conleth-hill": {
+    "name": "Conleth Hill",
+    "description": "Conleth Hill plays Lord Varys in Game of Thrones (2011).",
+    "other": []
+  },
+  "liam-cunningham": {
+    "name": "Liam Cunningham",
+    "description": "Liam Cunningham plays Davos Seaworth in Game of Thrones (2011).",
+    "other": []
+  },
+  "gwendoline-christie": {
+    "name": "Gwendoline Christie",
+    "description": "Gwendoline Christie plays Brienne of Tarth in Game of Thrones (2011).",
+    "other": []
+  },
+  "aidan-gillen": {
+    "name": "Aidan Gillen",
+    "description": "Aidan Gillen plays Petyr 'Littlefinger' Baelish in Game of Thrones (2011).",
+    "other": []
+  },
+  "isaac-hempstead-wright": {
+    "name": "Isaac Hempstead Wright",
+    "description": "Isaac Hempstead Wright plays Bran Stark in Game of Thrones (2011).",
+    "other": []
+  },
+  "rory-mccann": {
+    "name": "Rory McCann",
+    "description": "Rory McCann plays Sandor 'The Hound' Clegane in Game of Thrones (2011).",
+    "other": []
+  },
+  "nathalie-emmanuel": {
+    "name": "Nathalie Emmanuel",
+    "description": "Nathalie Emmanuel plays Missandei in Game of Thrones (2011).",
+    "other": []
+  },
+  "jerome-flynn": {
+    "name": "Jerome Flynn",
+    "description": "Jerome Flynn plays Bronn in Game of Thrones (2011).",
+    "other": []
+  },
+  "daniel-portman": {
+    "name": "Daniel Portman",
+    "description": "Daniel Portman plays Podrick Payne in Game of Thrones (2011).",
+    "other": []
+  },
+  "jacob-anderson": {
+    "name": "Jacob Anderson",
+    "description": "Jacob Anderson plays Grey Worm in Game of Thrones (2011).",
+    "other": []
+  },
+  "ben-crompton": {
+    "name": "Ben Crompton",
+    "description": "Ben Crompton plays Eddison Tollett in Game of Thrones (2011).",
+    "other": []
+  },
+  "kristofer-hivju": {
+    "name": "Kristofer Hivju",
+    "description": "Kristofer Hivju plays Tormund Giantsbane in Game of Thrones (2011).",
+    "other": []
+  },
+  "julian-glover": {
+    "name": "Julian Glover",
+    "description": "Julian Glover plays Grand Maester Pycelle in Game of Thrones (2011).",
+    "other": []
+  },
+  "carice-van-houten": {
+    "name": "Carice van Houten",
+    "description": "Carice van Houten plays Melisandre in Game of Thrones (2011).",
+    "other": []
+  },
+  "charles-dance": {
+    "name": "Charles Dance",
+    "description": "Charles Dance plays Tywin Lannister in Game of Thrones (2011).",
+    "other": []
+  },
+  "jack-gleeson": {
+    "name": "Jack Gleeson",
+    "description": "Jack Gleeson plays Joffrey Baratheon in Game of Thrones (2011).",
+    "other": []
+  },
+  "hannah-murray": {
+    "name": "Hannah Murray",
+    "description": "Hannah Murray plays Gilly in Game of Thrones (2011).",
+    "other": []
+  },
+  "michelle-fairley": {
+    "name": "Michelle Fairley",
+    "description": "Michelle Fairley plays Catelyn Stark in Game of Thrones (2011).",
+    "other": []
+  },
+  "ian-mcelhinney": {
+    "name": "Ian McElhinney",
+    "description": "Ian McElhinney plays Barristan Selmy in Game of Thrones (2011).",
+    "other": []
+  },
+  "heath-ledger": {
+    "name": "Heath Ledger",
+    "description": "Heath Ledger plays Joker in The Dark Knight (2008).",
+    "other": []
+  },
+  "aaron-eckhart": {
+    "name": "Aaron Eckhart",
+    "description": "Aaron Eckhart plays Harvey Dent in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-caine": {
+    "name": "Michael Caine",
+    "description": "Michael Caine plays Alfred in The Dark Knight (2008).",
+    "other": []
+  },
+  "maggie-gyllenhaal": {
+    "name": "Maggie Gyllenhaal",
+    "description": "Maggie Gyllenhaal plays Rachel in The Dark Knight (2008).",
+    "other": []
+  },
+  "morgan-freeman": {
+    "name": "Morgan Freeman",
+    "description": "Morgan Freeman plays Lucius Fox in The Dark Knight (2008).",
+    "other": []
+  },
+  "monique-gabriela-curnen": {
+    "name": "Monique Gabriela Curnen",
+    "description": "Monique Gabriela Curnen plays Ramirez in The Dark Knight (2008).",
+    "other": []
+  },
+  "ron-dean": {
+    "name": "Ron Dean",
+    "description": "Ron Dean plays Wuertz in The Dark Knight (2008).",
+    "other": []
+  },
+  "nestor-carbonell": {
+    "name": "Nestor Carbonell",
+    "description": "Nestor Carbonell plays Mayor in The Dark Knight (2008).",
+    "other": []
+  },
+  "eric-roberts": {
+    "name": "Eric Roberts",
+    "description": "Eric Roberts plays Maroni in The Dark Knight (2008).",
+    "other": []
+  },
+  "ritchie-coster": {
+    "name": "Ritchie Coster",
+    "description": "Ritchie Coster plays Chechen in The Dark Knight (2008).",
+    "other": []
+  },
+  "anthony-michael-hall": {
+    "name": "Anthony Michael Hall",
+    "description": "Anthony Michael Hall plays Engel in The Dark Knight (2008).",
+    "other": []
+  },
+  "keith-szarabajka": {
+    "name": "Keith Szarabajka",
+    "description": "Keith Szarabajka plays Stephens in The Dark Knight (2008).",
+    "other": []
+  },
+  "colin-mcfarlane": {
+    "name": "Colin McFarlane",
+    "description": "Colin McFarlane plays Loeb in The Dark Knight (2008).",
+    "other": []
+  },
+  "melinda-mcgraw": {
+    "name": "Melinda McGraw",
+    "description": "Melinda McGraw plays Barbara Gordon in The Dark Knight (2008).",
+    "other": []
+  },
+  "nathan-gamble": {
+    "name": "Nathan Gamble",
+    "description": "Nathan Gamble plays James Gordon in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-vieau": {
+    "name": "Michael Vieau",
+    "description": "Michael Vieau plays Rossi in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-stoyanov": {
+    "name": "Michael Stoyanov",
+    "description": "Michael Stoyanov plays Dopey in The Dark Knight (2008).",
+    "other": []
+  },
+  "william-smillie": {
+    "name": "William Smillie",
+    "description": "William Smillie plays Happy in The Dark Knight (2008).",
+    "other": []
+  },
+  "danny-goldring": {
+    "name": "Danny Goldring",
+    "description": "Danny Goldring plays Grumpy in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-jai-white": {
+    "name": "Michael Jai White",
+    "description": "Michael Jai White plays Gambol in The Dark Knight (2008).",
+    "other": []
+  },
+  "matthew-oneill": {
+    "name": "Matthew O'Neill",
+    "description": "Matthew O'Neill plays Chuckles in The Dark Knight (2008).",
+    "other": []
+  },
+  "william-fichtner": {
+    "name": "William Fichtner",
+    "description": "William Fichtner plays Bank Manager in The Dark Knight (2008).",
+    "other": []
+  },
+  "olumiji-olawumi": {
+    "name": "Olumiji Olawumi",
+    "description": "Olumiji Olawumi plays Drug Dealer in The Dark Knight (2008).",
+    "other": []
+  },
+  "greg-beam": {
+    "name": "Greg Beam",
+    "description": "Greg Beam plays Drug Buyer in The Dark Knight (2008).",
+    "other": []
+  },
+  "erik-hellman": {
+    "name": "Erik Hellman",
+    "description": "Erik Hellman plays Junkie in The Dark Knight (2008).",
+    "other": []
+  },
+  "beatrice-rosen": {
+    "name": "Beatrice Rosen",
+    "description": "Beatrice Rosen plays Natascha in The Dark Knight (2008).",
+    "other": []
+  },
+  "vincenzo-nicoli": {
+    "name": "Vincenzo Nicoli",
+    "description": "Vincenzo Nicoli plays Crime Boss in The Dark Knight (2008).",
+    "other": []
+  },
+  "edison-chen": {
+    "name": "Edison Chen",
+    "description": "Edison Chen plays LSI VP in The Dark Knight (2008).",
+    "other": []
+  },
+  "nydia-rodriguez-terracina": {
+    "name": "Nydia Rodriguez Terracina",
+    "description": "Nydia Rodriguez Terracina plays Judge Surrillo in The Dark Knight (2008).",
+    "other": []
+  },
+  "andy-luther": {
+    "name": "Andy Luther",
+    "description": "Andy Luther plays Brian in The Dark Knight (2008).",
+    "other": []
+  },
+  "james-farruggio": {
+    "name": "James Farruggio",
+    "description": "James Farruggio plays Man No. 1 in The Dark Knight (2008).",
+    "other": []
+  },
+  "tom-mcelroy": {
+    "name": "Tom McElroy",
+    "description": "Tom McElroy plays Man No. 2 in The Dark Knight (2008).",
+    "other": []
+  },
+  "will-zahrn": {
+    "name": "Will Zahrn",
+    "description": "Will Zahrn plays Assistant DA in The Dark Knight (2008).",
+    "other": []
+  },
+  "james-fierro": {
+    "name": "James Fierro",
+    "description": "James Fierro plays Thug at Party in The Dark Knight (2008).",
+    "other": []
+  },
+  "patrick-leahy": {
+    "name": "Patrick Leahy",
+    "description": "Patrick Leahy plays Gentleman at Party in The Dark Knight (2008).",
+    "other": []
+  },
+  "sam-derence": {
+    "name": "Sam Derence",
+    "description": "Sam Derence plays Male Guest in The Dark Knight (2008).",
+    "other": []
+  },
+  "jennifer-knox": {
+    "name": "Jennifer Knox",
+    "description": "Jennifer Knox plays Female Guest in The Dark Knight (2008).",
+    "other": []
+  },
+  "patrick-clear": {
+    "name": "Patrick Clear",
+    "description": "Patrick Clear plays Judge Freel in The Dark Knight (2008).",
+    "other": []
+  },
+  "sarah-jayne-dunn": {
+    "name": "Sarah Jayne Dunn",
+    "description": "Sarah Jayne Dunn plays Maroni's Mistress in The Dark Knight (2008).",
+    "other": []
+  },
+  "charles-venn": {
+    "name": "Charles Venn",
+    "description": "Charles Venn plays Gambol's Bodyguard in The Dark Knight (2008).",
+    "other": []
+  },
+  "winston-ellis": {
+    "name": "Winston Ellis",
+    "description": "Winston Ellis plays Gambol's Bodyguard in The Dark Knight (2008).",
+    "other": []
+  },
+  "sophia-hinshelwood": {
+    "name": "Sophia Hinshelwood",
+    "description": "Sophia Hinshelwood plays Reporter in The Dark Knight (2008).",
+    "other": []
+  },
+  "keith-kupferer": {
+    "name": "Keith Kupferer",
+    "description": "Keith Kupferer plays Heckler in The Dark Knight (2008).",
+    "other": []
+  },
+  "joe-caballero": {
+    "name": "Joe Caballero",
+    "description": "Joe Caballero plays Cop Heckler in The Dark Knight (2008).",
+    "other": []
+  },
+  "richard-dillane": {
+    "name": "Richard Dillane",
+    "description": "Richard Dillane plays Acting Commissioner in The Dark Knight (2008).",
+    "other": []
+  },
+  "daryl-satcher": {
+    "name": "Daryl Satcher",
+    "description": "Daryl Satcher plays Officer at Intersection in The Dark Knight (2008).",
+    "other": []
+  },
+  "chris-petschler": {
+    "name": "Chris Petschler",
+    "description": "Chris Petschler plays Convoy Leader in The Dark Knight (2008).",
+    "other": []
+  },
+  "aidan-feore": {
+    "name": "Aidan Feore",
+    "description": "Aidan Feore plays Fat Thug in The Dark Knight (2008).",
+    "other": []
+  },
+  "philip-bulcock": {
+    "name": "Philip Bulcock",
+    "description": "Philip Bulcock plays Murphy in The Dark Knight (2008).",
+    "other": []
+  },
+  "paul-birchard": {
+    "name": "Paul Birchard",
+    "description": "Paul Birchard plays Cop with Fat Thug in The Dark Knight (2008).",
+    "other": []
+  },
+  "walter-lewis": {
+    "name": "Walter Lewis",
+    "description": "Walter Lewis plays Medic in The Dark Knight (2008).",
+    "other": []
+  },
+  "vincent-riotta": {
+    "name": "Vincent Riotta",
+    "description": "Vincent Riotta plays Cop at 250 52nd St. in The Dark Knight (2008).",
+    "other": []
+  },
+  "nancy-crane": {
+    "name": "Nancy Crane",
+    "description": "Nancy Crane plays Nurse in The Dark Knight (2008).",
+    "other": []
+  },
+  "k-todd-freeman": {
+    "name": "K. Todd Freeman",
+    "description": "K. Todd Freeman plays Polk in The Dark Knight (2008).",
+    "other": []
+  },
+  "matt-shallenberger": {
+    "name": "Matt Shallenberger",
+    "description": "Matt Shallenberger plays Berg in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-andrew-gorman": {
+    "name": "Michael Andrew Gorman",
+    "description": "Michael Andrew Gorman plays Cop at Hospital in The Dark Knight (2008).",
+    "other": []
+  },
+  "lanny-lutz": {
+    "name": "Lanny Lutz",
+    "description": "Lanny Lutz plays Bartender in The Dark Knight (2008).",
+    "other": []
+  },
+  "peter-defaria": {
+    "name": "Peter DeFaria",
+    "description": "Peter DeFaria plays Civilian in The Dark Knight (2008).",
+    "other": []
+  },
+  "matt-rippy": {
+    "name": "Matt Rippy",
+    "description": "Matt Rippy plays First Mate in The Dark Knight (2008).",
+    "other": []
+  },
+  "andrew-bicknell": {
+    "name": "Andrew Bicknell",
+    "description": "Andrew Bicknell plays Prison Ferry Pilot in The Dark Knight (2008).",
+    "other": []
+  },
+  "ariyon-bakare": {
+    "name": "Ariyon Bakare",
+    "description": "Ariyon Bakare plays Guard Commander in The Dark Knight (2008).",
+    "other": []
+  },
+  "doug-ballard": {
+    "name": "Doug Ballard",
+    "description": "Doug Ballard plays Businessman in The Dark Knight (2008).",
+    "other": []
+  },
+  "helene-maksoud": {
+    "name": "Helene Maksoud",
+    "description": "Helene Maksoud plays Mother in The Dark Knight (2008).",
+    "other": []
+  },
+  "craig-heaney": {
+    "name": "Craig Heaney",
+    "description": "Craig Heaney plays Passenger in The Dark Knight (2008).",
+    "other": []
+  },
+  "sutara-gayle": {
+    "name": "Sutara Gayle",
+    "description": "Sutara Gayle plays Passenger in The Dark Knight (2008).",
+    "other": []
+  },
+  "lisa-mcallister": {
+    "name": "Lisa McAllister",
+    "description": "Lisa McAllister plays Passenger in The Dark Knight (2008).",
+    "other": []
+  },
+  "peter-brooke": {
+    "name": "Peter Brooke",
+    "description": "Peter Brooke plays Passenger in The Dark Knight (2008).",
+    "other": []
+  },
+  "joshua-rollins": {
+    "name": "Joshua Rollins",
+    "description": "Joshua Rollins plays SWAT Sniper in The Dark Knight (2008).",
+    "other": []
+  },
+  "dale-rivera": {
+    "name": "Dale Rivera",
+    "description": "Dale Rivera plays SWAT Leader in The Dark Knight (2008).",
+    "other": []
+  },
+  "matthew-leitch": {
+    "name": "Matthew Leitch",
+    "description": "Matthew Leitch plays Prisoner on Ferry in The Dark Knight (2008).",
+    "other": []
+  },
+  "tom-lister-jr": {
+    "name": "Tom Lister Jr.",
+    "description": "Tom Lister Jr. plays Tattooed Prisoner in The Dark Knight (2008).",
+    "other": []
+  },
+  "thomas-gaitsch": {
+    "name": "Thomas Gaitsch",
+    "description": "Thomas Gaitsch plays Reporter #3 in The Dark Knight (2008).",
+    "other": []
+  },
+  "william-armstrong": {
+    "name": "William Armstrong",
+    "description": "William Armstrong plays Evans in The Dark Knight (2008).",
+    "other": []
+  },
+  "adam-kalesperis": {
+    "name": "Adam Kalesperis",
+    "description": "Adam Kalesperis plays Honor Guard Man in The Dark Knight (2008).",
+    "other": []
+  },
+  "tristan-tait": {
+    "name": "Tristan Tait",
+    "description": "Tristan Tait plays Uniform Cop in The Dark Knight (2008).",
+    "other": []
+  },
+  "bronson-webb": {
+    "name": "Bronson Webb",
+    "description": "Bronson Webb plays Bounty Hunter in The Dark Knight (2008).",
+    "other": []
+  },
+  "david-ajala": {
+    "name": "David Ajala",
+    "description": "David Ajala plays Bounty Hunter in The Dark Knight (2008).",
+    "other": []
+  },
+  "gertrude-mosley": {
+    "name": "Gertrude Mosley",
+    "description": "Gertrude Mosley plays Fox's Secretary in The Dark Knight (2008).",
+    "other": []
+  },
+  "jonathan-ryland": {
+    "name": "Jonathan Ryland",
+    "description": "Jonathan Ryland plays Passenger Ferry Pilot in The Dark Knight (2008).",
+    "other": []
+  },
+  "james-pax": {
+    "name": "James Pax",
+    "description": "James Pax plays Guardsman in The Dark Knight (2008).",
+    "other": []
+  },
+  "nigel-carrington": {
+    "name": "Nigel Carrington",
+    "description": "Nigel Carrington plays Warden in The Dark Knight (2008).",
+    "other": []
+  },
+  "ian-pirie": {
+    "name": "Ian Pirie",
+    "description": "Ian Pirie plays Corrections Officer in The Dark Knight (2008).",
+    "other": []
+  },
+  "lateef-lovejoy": {
+    "name": "Lateef Lovejoy",
+    "description": "Lateef Lovejoy plays Prisoner in The Dark Knight (2008).",
+    "other": []
+  },
+  "grahame-edwards": {
+    "name": "Grahame Edwards",
+    "description": "Grahame Edwards plays Prisoner in The Dark Knight (2008).",
+    "other": []
+  },
+  "roger-monk": {
+    "name": "Roger Monk",
+    "description": "Roger Monk plays Prisoner in The Dark Knight (2008).",
+    "other": []
+  },
+  "wai-wong": {
+    "name": "Wai Wong",
+    "description": "Wai Wong plays Hong Kong Detective in The Dark Knight (2008).",
+    "other": []
+  },
+  "michael-corey-foster": {
+    "name": "Michael Corey Foster",
+    "description": "Michael Corey Foster plays Honor Guard Leader in The Dark Knight (2008).",
+    "other": []
+  },
+  "hannah-gunn": {
+    "name": "Hannah Gunn",
+    "description": "Hannah Gunn plays Gordon's Daughter in The Dark Knight (2008).",
+    "other": []
+  },
+  "brandon-lambdin": {
+    "name": "Brandon Lambdin",
+    "description": "Brandon Lambdin plays Armored Car SWAT in The Dark Knight (2008).",
+    "other": []
   }
 }

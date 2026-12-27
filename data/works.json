@@ -469,5 +469,869 @@
         "role": "Celeborn"
       }
     ]
+  },
+  {
+    "id": "stranger-things",
+    "title": "Stranger Things",
+    "year": "2016",
+    "kind": "TV",
+    "director": "The Duffer Brothers",
+    "runtime": "5 seasons",
+    "description": "In 1983, a boy vanishes in the small town of Hawkins, Indiana. His friends, his mother and the local police chief find a girl with strange powers and a secret lab that opens a door to another world.",
+    "cast": [
+      {
+        "id": "winona-ryder",
+        "role": "Joyce Byers"
+      },
+      {
+        "id": "david-harbour",
+        "role": "Jim Hopper"
+      },
+      {
+        "id": "finn-wolfhard",
+        "role": "Mike Wheeler"
+      },
+      {
+        "id": "millie-bobby-brown",
+        "role": "Eleven/Jane Hopper"
+      },
+      {
+        "id": "gaten-matarazzo",
+        "role": "Dustin Henderson"
+      },
+      {
+        "id": "caleb-mclaughlin",
+        "role": "Lucas Sinclair"
+      },
+      {
+        "id": "natalia-dyer",
+        "role": "Nancy Wheeler"
+      },
+      {
+        "id": "charlie-heaton",
+        "role": "Jonathan Byers"
+      },
+      {
+        "id": "joe-keery",
+        "role": "Steve Harrington"
+      },
+      {
+        "id": "noah-schnapp",
+        "role": "Will Byers"
+      },
+      {
+        "id": "cara-buono",
+        "role": "Karen Wheeler"
+      },
+      {
+        "id": "sadie-sink",
+        "role": "Max Mayfield"
+      },
+      {
+        "id": "priah-ferguson",
+        "role": "Erica Sinclair"
+      },
+      {
+        "id": "maya-hawke",
+        "role": "Robin Buckley"
+      },
+      {
+        "id": "brett-gelman",
+        "role": "Murray Bauman/Murray"
+      },
+      {
+        "id": "joe-chrest",
+        "role": "Ted Wheeler"
+      },
+      {
+        "id": "dacre-montgomery",
+        "role": "Billy Hargrove"
+      },
+      {
+        "id": "matthew-modine",
+        "role": "Dr. Martin Brenner"
+      },
+      {
+        "id": "paul-reiser",
+        "role": "Dr. Sam Owens"
+      },
+      {
+        "id": "jamie-campbell-bower",
+        "role": "Vecna/Friendly Orderly"
+      },
+      {
+        "id": "rob-morgan",
+        "role": "Officer Powell/Chief Powell"
+      },
+      {
+        "id": "john-reynolds",
+        "role": "Officer Callahan"
+      },
+      {
+        "id": "randy-havens",
+        "role": "Mr. Clarke"
+      },
+      {
+        "id": "tinsley-price",
+        "role": "Holly Wheeler/Holly"
+      },
+      {
+        "id": "sean-astin",
+        "role": "Bob Newby"
+      },
+      {
+        "id": "catherine-curtin",
+        "role": "Claudia Henderson"
+      },
+      {
+        "id": "sherman-augustus",
+        "role": "Lt. Col. Jack Sullivan/Lieutenant Colonel Sullivan"
+      },
+      {
+        "id": "aimee-mullins",
+        "role": "Terry Ives"
+      },
+      {
+        "id": "susan-shalhoub-larkin",
+        "role": "Florence"
+      },
+      {
+        "id": "clayton-royal-johnson",
+        "role": "Andy"
+      }
+    ]
+  },
+  {
+    "id": "the-martian",
+    "title": "The Martian",
+    "year": "2015",
+    "kind": "film",
+    "director": "Ridley Scott",
+    "runtime": "2h 24m",
+    "description": "After a storm on Mars, astronaut Mark Watney is left behind and given up for dead. He must grow food and find a way to signal Earth while NASA works on a rescue plan.",
+    "cast": [
+      {
+        "id": "matt-damon",
+        "role": "Mark Watney"
+      },
+      {
+        "id": "jessica-chastain",
+        "role": "Melissa Lewis"
+      },
+      {
+        "id": "kristen-wiig",
+        "role": "Annie Montrose"
+      },
+      {
+        "id": "jeff-daniels",
+        "role": "Teddy Sanders"
+      },
+      {
+        "id": "michael-pena",
+        "role": "Rick Martinez"
+      },
+      {
+        "id": "sean-bean",
+        "role": "Mitch Henderson"
+      },
+      {
+        "id": "kate-mara",
+        "role": "Beth Johanssen"
+      },
+      {
+        "id": "sebastian-stan",
+        "role": "Chris Beck"
+      },
+      {
+        "id": "aksel-hennie",
+        "role": "Alex Vogel"
+      },
+      {
+        "id": "chiwetel-ejiofor",
+        "role": "Vincent Kapoor"
+      },
+      {
+        "id": "benedict-wong",
+        "role": "Bruce Ng"
+      },
+      {
+        "id": "mackenzie-davis",
+        "role": "Mindy Park"
+      },
+      {
+        "id": "donald-glover",
+        "role": "Rich Purnell"
+      },
+      {
+        "id": "nick-mohammed",
+        "role": "Tim Grimes"
+      },
+      {
+        "id": "shu-chen",
+        "role": "Zhu Tao"
+      },
+      {
+        "id": "eddy-ko",
+        "role": "Guo Ming"
+      },
+      {
+        "id": "enzo-cilenti",
+        "role": "Mike Watkins"
+      },
+      {
+        "id": "jonathan-aris",
+        "role": "Brendan Hatch"
+      },
+      {
+        "id": "gruffudd-glyn",
+        "role": "Jack"
+      },
+      {
+        "id": "geoffrey-thomas",
+        "role": "U.S. President"
+      },
+      {
+        "id": "yang-haiwen",
+        "role": "Chinese Flight Director"
+      },
+      {
+        "id": "narantsogt-tsogtsaikhan",
+        "role": "Wen Jiang"
+      },
+      {
+        "id": "brian-caspe",
+        "role": "Timer Controller"
+      },
+      {
+        "id": "matt-devere",
+        "role": "Satcon"
+      },
+      {
+        "id": "mike-kelly",
+        "role": "Launcher Interface"
+      },
+      {
+        "id": "szonja-oroszlan",
+        "role": "Launch Control"
+      },
+      {
+        "id": "greg-de-cuir",
+        "role": "Capcom"
+      },
+      {
+        "id": "mark-oneal",
+        "role": "Guidance"
+      },
+      {
+        "id": "peter-linka",
+        "role": "Telemetry"
+      },
+      {
+        "id": "declan-hannigan",
+        "role": "Comms"
+      },
+      {
+        "id": "peter-schueller",
+        "role": "NASA Break Room Worker"
+      },
+      {
+        "id": "waleska-latorre",
+        "role": "Vincent's Secretary"
+      },
+      {
+        "id": "frederik-pleitgen",
+        "role": "CNN Reporter"
+      },
+      {
+        "id": "nikolett-barabas",
+        "role": "Reporter 1"
+      },
+      {
+        "id": "karen-gagnon",
+        "role": "Reporter 2"
+      },
+      {
+        "id": "lili-bordan",
+        "role": "Reporter 3"
+      },
+      {
+        "id": "charlie-gardner",
+        "role": "Robert Lewis"
+      },
+      {
+        "id": "nora-horich",
+        "role": "Vogel's Wife"
+      },
+      {
+        "id": "kamilla-fatyol",
+        "role": "Marissa Martinez"
+      },
+      {
+        "id": "yang-liu",
+        "role": "Chinese Translator"
+      },
+      {
+        "id": "xue-xuxing",
+        "role": "Ming's Secretary"
+      },
+      {
+        "id": "richard-rifkin",
+        "role": "JPL Store Man"
+      },
+      {
+        "id": "nick-wittman",
+        "role": "JPL White Room Worker"
+      },
+      {
+        "id": "balazs-medveczky",
+        "role": "JPL White Room Worker"
+      },
+      {
+        "id": "ben-obrien",
+        "role": "JPL Pathfinder Team"
+      },
+      {
+        "id": "scott-alexander-young",
+        "role": "JPL Pathfinder Team"
+      },
+      {
+        "id": "jason-ryan",
+        "role": "JPL Pathfinder Team"
+      },
+      {
+        "id": "james-dougherty",
+        "role": "JPL Pathfinder Team"
+      }
+    ]
+  },
+  {
+    "id": "game-of-thrones",
+    "title": "Game of Thrones",
+    "year": "2011",
+    "kind": "TV",
+    "director": "David Benioff and D. B. Weiss",
+    "runtime": "8 seasons",
+    "description": "Nine noble families in the land of Westeros fight for the Iron Throne. The struggle for power lasts for years, while an ancient enemy wakes in the far north.",
+    "cast": [
+      {
+        "id": "peter-dinklage",
+        "role": "Tyrion Lannister"
+      },
+      {
+        "id": "lena-headey",
+        "role": "Cersei Lannister"
+      },
+      {
+        "id": "kit-harington",
+        "role": "Jon Snow"
+      },
+      {
+        "id": "emilia-clarke",
+        "role": "Daenerys Targaryen"
+      },
+      {
+        "id": "sophie-turner",
+        "role": "Sansa Stark"
+      },
+      {
+        "id": "maisie-williams",
+        "role": "Arya Stark"
+      },
+      {
+        "id": "nikolaj-coster-waldau",
+        "role": "Jaime Lannister"
+      },
+      {
+        "id": "iain-glen",
+        "role": "Jorah Mormont"
+      },
+      {
+        "id": "john-bradley",
+        "role": "Samwell Tarly"
+      },
+      {
+        "id": "alfie-allen",
+        "role": "Theon Greyjoy"
+      },
+      {
+        "id": "conleth-hill",
+        "role": "Lord Varys"
+      },
+      {
+        "id": "liam-cunningham",
+        "role": "Davos Seaworth"
+      },
+      {
+        "id": "gwendoline-christie",
+        "role": "Brienne of Tarth"
+      },
+      {
+        "id": "aidan-gillen",
+        "role": "Petyr 'Littlefinger' Baelish"
+      },
+      {
+        "id": "isaac-hempstead-wright",
+        "role": "Bran Stark"
+      },
+      {
+        "id": "rory-mccann",
+        "role": "Sandor 'The Hound' Clegane"
+      },
+      {
+        "id": "nathalie-emmanuel",
+        "role": "Missandei"
+      },
+      {
+        "id": "jerome-flynn",
+        "role": "Bronn"
+      },
+      {
+        "id": "daniel-portman",
+        "role": "Podrick Payne"
+      },
+      {
+        "id": "jacob-anderson",
+        "role": "Grey Worm"
+      },
+      {
+        "id": "ben-crompton",
+        "role": "Eddison Tollett"
+      },
+      {
+        "id": "kristofer-hivju",
+        "role": "Tormund Giantsbane"
+      },
+      {
+        "id": "julian-glover",
+        "role": "Grand Maester Pycelle"
+      },
+      {
+        "id": "carice-van-houten",
+        "role": "Melisandre"
+      },
+      {
+        "id": "charles-dance",
+        "role": "Tywin Lannister"
+      },
+      {
+        "id": "jack-gleeson",
+        "role": "Joffrey Baratheon"
+      },
+      {
+        "id": "hannah-murray",
+        "role": "Gilly"
+      },
+      {
+        "id": "michelle-fairley",
+        "role": "Catelyn Stark"
+      },
+      {
+        "id": "natalie-dormer",
+        "role": "Margaery Tyrell"
+      },
+      {
+        "id": "ian-mcelhinney",
+        "role": "Barristan Selmy"
+      }
+    ]
+  },
+  {
+    "id": "the-dark-knight",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "kind": "film",
+    "director": "Christopher Nolan",
+    "runtime": "2h 32m",
+    "description": "Batman, police lieutenant Jim Gordon and district attorney Harvey Dent work together to break the mob in Gotham City. The Joker, a criminal with no rules, pushes Batman to the edge.",
+    "cast": [
+      {
+        "id": "christian-bale",
+        "role": "Bruce Wayne"
+      },
+      {
+        "id": "heath-ledger",
+        "role": "Joker"
+      },
+      {
+        "id": "aaron-eckhart",
+        "role": "Harvey Dent"
+      },
+      {
+        "id": "michael-caine",
+        "role": "Alfred"
+      },
+      {
+        "id": "maggie-gyllenhaal",
+        "role": "Rachel"
+      },
+      {
+        "id": "gary-oldman",
+        "role": "Gordon"
+      },
+      {
+        "id": "morgan-freeman",
+        "role": "Lucius Fox"
+      },
+      {
+        "id": "monique-gabriela-curnen",
+        "role": "Ramirez"
+      },
+      {
+        "id": "ron-dean",
+        "role": "Wuertz"
+      },
+      {
+        "id": "cillian-murphy",
+        "role": "Scarecrow"
+      },
+      {
+        "id": "chin-han",
+        "role": "Lau"
+      },
+      {
+        "id": "nestor-carbonell",
+        "role": "Mayor"
+      },
+      {
+        "id": "eric-roberts",
+        "role": "Maroni"
+      },
+      {
+        "id": "ritchie-coster",
+        "role": "Chechen"
+      },
+      {
+        "id": "anthony-michael-hall",
+        "role": "Engel"
+      },
+      {
+        "id": "keith-szarabajka",
+        "role": "Stephens"
+      },
+      {
+        "id": "colin-mcfarlane",
+        "role": "Loeb"
+      },
+      {
+        "id": "joshua-harto",
+        "role": "Reese"
+      },
+      {
+        "id": "melinda-mcgraw",
+        "role": "Barbara Gordon"
+      },
+      {
+        "id": "nathan-gamble",
+        "role": "James Gordon"
+      },
+      {
+        "id": "michael-vieau",
+        "role": "Rossi"
+      },
+      {
+        "id": "michael-stoyanov",
+        "role": "Dopey"
+      },
+      {
+        "id": "william-smillie",
+        "role": "Happy"
+      },
+      {
+        "id": "danny-goldring",
+        "role": "Grumpy"
+      },
+      {
+        "id": "michael-jai-white",
+        "role": "Gambol"
+      },
+      {
+        "id": "matthew-oneill",
+        "role": "Chuckles"
+      },
+      {
+        "id": "william-fichtner",
+        "role": "Bank Manager"
+      },
+      {
+        "id": "olumiji-olawumi",
+        "role": "Drug Dealer"
+      },
+      {
+        "id": "greg-beam",
+        "role": "Drug Buyer"
+      },
+      {
+        "id": "erik-hellman",
+        "role": "Junkie"
+      },
+      {
+        "id": "beatrice-rosen",
+        "role": "Natascha"
+      },
+      {
+        "id": "vincenzo-nicoli",
+        "role": "Crime Boss"
+      },
+      {
+        "id": "edison-chen",
+        "role": "LSI VP"
+      },
+      {
+        "id": "nydia-rodriguez-terracina",
+        "role": "Judge Surrillo"
+      },
+      {
+        "id": "andy-luther",
+        "role": "Brian"
+      },
+      {
+        "id": "james-farruggio",
+        "role": "Man No. 1"
+      },
+      {
+        "id": "tom-mcelroy",
+        "role": "Man No. 2"
+      },
+      {
+        "id": "will-zahrn",
+        "role": "Assistant DA"
+      },
+      {
+        "id": "james-fierro",
+        "role": "Thug at Party"
+      },
+      {
+        "id": "patrick-leahy",
+        "role": "Gentleman at Party"
+      },
+      {
+        "id": "sam-derence",
+        "role": "Male Guest"
+      },
+      {
+        "id": "jennifer-knox",
+        "role": "Female Guest"
+      },
+      {
+        "id": "patrick-clear",
+        "role": "Judge Freel"
+      },
+      {
+        "id": "sarah-jayne-dunn",
+        "role": "Maroni's Mistress"
+      },
+      {
+        "id": "charles-venn",
+        "role": "Gambol's Bodyguard"
+      },
+      {
+        "id": "winston-ellis",
+        "role": "Gambol's Bodyguard"
+      },
+      {
+        "id": "david-dastmalchian",
+        "role": "Joker's Thug"
+      },
+      {
+        "id": "sophia-hinshelwood",
+        "role": "Reporter"
+      },
+      {
+        "id": "keith-kupferer",
+        "role": "Heckler"
+      },
+      {
+        "id": "joe-caballero",
+        "role": "Cop Heckler"
+      },
+      {
+        "id": "richard-dillane",
+        "role": "Acting Commissioner"
+      },
+      {
+        "id": "daryl-satcher",
+        "role": "Officer at Intersection"
+      },
+      {
+        "id": "chris-petschler",
+        "role": "Convoy Leader"
+      },
+      {
+        "id": "aidan-feore",
+        "role": "Fat Thug"
+      },
+      {
+        "id": "philip-bulcock",
+        "role": "Murphy"
+      },
+      {
+        "id": "paul-birchard",
+        "role": "Cop with Fat Thug"
+      },
+      {
+        "id": "walter-lewis",
+        "role": "Medic"
+      },
+      {
+        "id": "vincent-riotta",
+        "role": "Cop at 250 52nd St."
+      },
+      {
+        "id": "nancy-crane",
+        "role": "Nurse"
+      },
+      {
+        "id": "k-todd-freeman",
+        "role": "Polk"
+      },
+      {
+        "id": "matt-shallenberger",
+        "role": "Berg"
+      },
+      {
+        "id": "michael-andrew-gorman",
+        "role": "Cop at Hospital"
+      },
+      {
+        "id": "lanny-lutz",
+        "role": "Bartender"
+      },
+      {
+        "id": "peter-defaria",
+        "role": "Civilian"
+      },
+      {
+        "id": "matt-rippy",
+        "role": "First Mate"
+      },
+      {
+        "id": "andrew-bicknell",
+        "role": "Prison Ferry Pilot"
+      },
+      {
+        "id": "ariyon-bakare",
+        "role": "Guard Commander"
+      },
+      {
+        "id": "doug-ballard",
+        "role": "Businessman"
+      },
+      {
+        "id": "helene-maksoud",
+        "role": "Mother"
+      },
+      {
+        "id": "tommy-campbell",
+        "role": "Passenger"
+      },
+      {
+        "id": "craig-heaney",
+        "role": "Passenger"
+      },
+      {
+        "id": "sutara-gayle",
+        "role": "Passenger"
+      },
+      {
+        "id": "lisa-mcallister",
+        "role": "Passenger"
+      },
+      {
+        "id": "peter-brooke",
+        "role": "Passenger"
+      },
+      {
+        "id": "joshua-rollins",
+        "role": "SWAT Sniper"
+      },
+      {
+        "id": "dale-rivera",
+        "role": "SWAT Leader"
+      },
+      {
+        "id": "matthew-leitch",
+        "role": "Prisoner on Ferry"
+      },
+      {
+        "id": "tom-lister-jr",
+        "role": "Tattooed Prisoner"
+      },
+      {
+        "id": "thomas-gaitsch",
+        "role": "Reporter #3"
+      },
+      {
+        "id": "william-armstrong",
+        "role": "Evans"
+      },
+      {
+        "id": "adam-kalesperis",
+        "role": "Honor Guard Man"
+      },
+      {
+        "id": "tristan-tait",
+        "role": "Uniform Cop"
+      },
+      {
+        "id": "bronson-webb",
+        "role": "Bounty Hunter"
+      },
+      {
+        "id": "david-ajala",
+        "role": "Bounty Hunter"
+      },
+      {
+        "id": "gertrude-mosley",
+        "role": "Fox's Secretary"
+      },
+      {
+        "id": "jonathan-ryland",
+        "role": "Passenger Ferry Pilot"
+      },
+      {
+        "id": "james-pax",
+        "role": "Guardsman"
+      },
+      {
+        "id": "nigel-carrington",
+        "role": "Warden"
+      },
+      {
+        "id": "ian-pirie",
+        "role": "Corrections Officer"
+      },
+      {
+        "id": "lateef-lovejoy",
+        "role": "Prisoner"
+      },
+      {
+        "id": "grahame-edwards",
+        "role": "Prisoner"
+      },
+      {
+        "id": "roger-monk",
+        "role": "Prisoner"
+      },
+      {
+        "id": "ronan-summers",
+        "role": "Prisoner"
+      },
+      {
+        "id": "wai-wong",
+        "role": "Hong Kong Detective"
+      },
+      {
+        "id": "michael-corey-foster",
+        "role": "Honor Guard Leader"
+      },
+      {
+        "id": "hannah-gunn",
+        "role": "Gordon's Daughter"
+      },
+      {
+        "id": "brandon-lambdin",
+        "role": "Armored Car SWAT"
+      }
+    ]
   }
 ]
