@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 02:35 ET
+
+- Add a fourth other work page: The Lord of the Rings: The Two Towers (2002), directed by Peter Jackson, in `data/works.json`, with its description and 20 cast members with roles. Add 5 new people to `data/cast.json` for the cast outside the earlier pages (Bernard Hill, Miranda Otto, David Wenham, Brad Dourif and Karl Urban). Add The Two Towers to the other work of the cast members who were not yet on the film, and add the Two Towers role to the descriptions of the cast members who were on the Fellowship of the Ring page (Cate Blanchett, Hugo Weaving and Liv Tyler among them). Bump the cache to `search-page-v25` and update the README.
+
+## 2026-12-27
+
 ### 02:15 ET
 
 - Add a third other work page: The Lord of the Rings: The Fellowship of the Ring (2001), directed by Peter Jackson, in `data/works.json`, with its description and 20 cast members with roles. Add 17 new people to `data/cast.json` for the cast outside the MCU lineup (Elijah Wood, Ian McKellen, Orlando Bloom, Sean Astin, Sean Bean, Billy Boyd, Andy Serkis, Viggo Mortensen, Ian Holm, Christopher Lee, John Rhys-Davies, Dominic Monaghan, Marton Csokas, Sala Baker, Lawrence Makoare, Harry Sinclair and Craig Parker). Add the Galadriel, Elrond and Arwen roles to the descriptions of Cate Blanchett, Hugo Weaving and Liv Tyler. Bump the cache to `search-page-v24` and update the README.

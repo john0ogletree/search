@@ -300,7 +300,7 @@
   },
   "cate-blanchett": {
     "name": "Cate Blanchett",
-    "description": "Cate Blanchett plays Hela in the Marvel Cinematic Universe, and Galadriel in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include Elizabeth, Blue Jasmine and Carol.",
+    "description": "Cate Blanchett plays Hela in the Marvel Cinematic Universe, and Galadriel in The Lord of the Rings: The Fellowship of the Ring and The Lord of the Rings: The Two Towers. Other films and TV include Elizabeth, Blue Jasmine and Carol.",
     "other": [
       {
         "title": "Elizabeth",
@@ -310,6 +310,11 @@
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
         "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
         "kind": "film"
       },
       {
@@ -882,7 +887,7 @@
   },
   "hugo-weaving": {
     "name": "Hugo Weaving",
-    "description": "Hugo Weaving plays Johann Schmidt, also known as the Red Skull, in the Marvel Cinematic Universe, and Elrond in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include The Matrix and V for Vendetta.",
+    "description": "Hugo Weaving plays Johann Schmidt, also known as the Red Skull, in the Marvel Cinematic Universe, and Elrond in The Lord of the Rings: The Fellowship of the Ring and The Lord of the Rings: The Two Towers. Other films and TV include The Matrix and V for Vendetta.",
     "other": [
       {
         "title": "The Matrix",
@@ -892,6 +897,11 @@
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
         "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
         "kind": "film"
       },
       {
@@ -1340,11 +1350,16 @@
   },
   "liv-tyler": {
     "name": "Liv Tyler",
-    "description": "Liv Tyler plays Betty Ross in the Marvel Cinematic Universe, and Arwen in The Lord of the Rings: The Fellowship of the Ring. Other films and TV include Armageddon and The Leftovers.",
+    "description": "Liv Tyler plays Betty Ross in the Marvel Cinematic Universe, and Arwen in The Lord of the Rings: The Fellowship of the Ring and The Lord of the Rings: The Two Towers. Other films and TV include Armageddon and The Leftovers.",
     "other": [
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
         "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
         "kind": "film"
       },
       {
@@ -3241,7 +3256,7 @@
   },
   "elijah-wood": {
     "name": "Elijah Wood",
-    "description": "Elijah Wood plays Frodo in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Sin City and Yellowjackets.",
+    "description": "Elijah Wood plays Frodo in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King, Sin City and Yellowjackets.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3267,8 +3282,13 @@
   },
   "ian-mckellen": {
     "name": "Ian McKellen",
-    "description": "Ian McKellen plays Gandalf in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include X-Men, Gods and Monsters and The Hobbit: An Unexpected Journey.",
+    "description": "Ian McKellen plays Gandalf in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include X-Men, Gods and Monsters and The Hobbit: An Unexpected Journey.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "X-Men",
         "year": "2000",
@@ -3288,7 +3308,7 @@
   },
   "orlando-bloom": {
     "name": "Orlando Bloom",
-    "description": "Orlando Bloom plays Legolas in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Pirates of the Caribbean: The Curse of the Black Pearl and Kingdom of Heaven.",
+    "description": "Orlando Bloom plays Legolas in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King, Pirates of the Caribbean: The Curse of the Black Pearl and Kingdom of Heaven.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3314,8 +3334,13 @@
   },
   "sean-astin": {
     "name": "Sean Astin",
-    "description": "Sean Astin plays Sam in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Goonies, Rudy, The Lord of the Rings: The Return of the King and Stranger Things.",
+    "description": "Sean Astin plays Sam in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Goonies, Rudy, The Lord of the Rings: The Return of the King and Stranger Things.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "The Goonies",
         "year": "1985",
@@ -3340,8 +3365,13 @@
   },
   "sean-bean": {
     "name": "Sean Bean",
-    "description": "Sean Bean plays Boromir in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include GoldenEye, Troy and Game of Thrones.",
+    "description": "Sean Bean plays Boromir in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include GoldenEye, Troy and Game of Thrones.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "GoldenEye",
         "year": "1995",
@@ -3361,7 +3391,7 @@
   },
   "billy-boyd": {
     "name": "Billy Boyd",
-    "description": "Billy Boyd plays Pippin in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King and Seed of Chucky.",
+    "description": "Billy Boyd plays Pippin in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King and Seed of Chucky.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3382,7 +3412,7 @@
   },
   "andy-serkis": {
     "name": "Andy Serkis",
-    "description": "Andy Serkis plays Gollum in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King, Black Panther and Star Wars: The Force Awakens.",
+    "description": "Andy Serkis plays Gollum in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King, Black Panther and Star Wars: The Force Awakens.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3408,8 +3438,13 @@
   },
   "viggo-mortensen": {
     "name": "Viggo Mortensen",
-    "description": "Viggo Mortensen plays Aragorn in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include A History of Violence, Eastern Promises, Captain Fantastic and Green Book.",
+    "description": "Viggo Mortensen plays Aragorn in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include A History of Violence, Eastern Promises, Captain Fantastic and Green Book.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "A History of Violence",
         "year": "2005",
@@ -3460,8 +3495,13 @@
   },
   "christopher-lee": {
     "name": "Christopher Lee",
-    "description": "Christopher Lee plays Saruman in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include Dracula, The Wicker Man, Star Wars: Episode II - Attack of the Clones and The Lord of the Rings: The Return of the King.",
+    "description": "Christopher Lee plays Saruman in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include Dracula, The Wicker Man, Star Wars: Episode II - Attack of the Clones and The Lord of the Rings: The Return of the King.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "Dracula",
         "year": "1958",
@@ -3486,8 +3526,13 @@
   },
   "john-rhys-davies": {
     "name": "John Rhys-Davies",
-    "description": "John Rhys-Davies plays Gimli in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include Raiders of the Lost Ark, Sliders and The Lord of the Rings: The Return of the King.",
+    "description": "John Rhys-Davies plays Gimli in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include Raiders of the Lost Ark, Sliders and The Lord of the Rings: The Return of the King.",
     "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
       {
         "title": "Raiders of the Lost Ark",
         "year": "1981",
@@ -3507,7 +3552,7 @@
   },
   "dominic-monaghan": {
     "name": "Dominic Monaghan",
-    "description": "Dominic Monaghan plays Merry in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers, The Lord of the Rings: The Return of the King and Lost.",
+    "description": "Dominic Monaghan plays Merry in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King and Lost.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3597,7 +3642,7 @@
   },
   "craig-parker": {
     "name": "Craig Parker",
-    "description": "Craig Parker plays Haldir in The Lord of the Rings: The Fellowship of the Ring (2001). Other films and TV include The Lord of the Rings: The Two Towers and Spartacus: Blood and Sand.",
+    "description": "Craig Parker plays Haldir in The Lord of the Rings: The Fellowship of the Ring (2001) and The Lord of the Rings: The Two Towers (2002). Other films and TV include Spartacus: Blood and Sand.",
     "other": [
       {
         "title": "The Lord of the Rings: The Two Towers",
@@ -3607,6 +3652,161 @@
       {
         "title": "Spartacus: Blood and Sand",
         "year": "2010",
+        "kind": "TV"
+      }
+    ]
+  },
+  "bernard-hill": {
+    "name": "Bernard Hill",
+    "description": "Bernard Hill plays Théoden in The Lord of the Rings: The Two Towers (2002). Other films and TV include Boys from the Blackstuff, Titanic, The Lord of the Rings: The Return of the King and Wolf Hall.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Boys from the Blackstuff",
+        "year": "1982",
+        "kind": "TV"
+      },
+      {
+        "title": "Titanic",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Wolf Hall",
+        "year": "2015",
+        "kind": "TV"
+      }
+    ]
+  },
+  "miranda-otto": {
+    "name": "Miranda Otto",
+    "description": "Miranda Otto plays Éowyn in The Lord of the Rings: The Two Towers (2002). Other films and TV include The Thin Red Line, What Lies Beneath, The Lord of the Rings: The Return of the King and Homeland.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Thin Red Line",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "What Lies Beneath",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Homeland",
+        "year": "2014",
+        "kind": "TV"
+      }
+    ]
+  },
+  "david-wenham": {
+    "name": "David Wenham",
+    "description": "David Wenham plays Faramir in The Lord of the Rings: The Two Towers (2002). Other films and TV include The Lord of the Rings: The Return of the King, Van Helsing, 300 and Top of the Lake.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Van Helsing",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "300",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Top of the Lake",
+        "year": "2013",
+        "kind": "TV"
+      }
+    ]
+  },
+  "brad-dourif": {
+    "name": "Brad Dourif",
+    "description": "Brad Dourif plays Gríma Wormtongue in The Lord of the Rings: The Two Towers (2002). Other films and TV include One Flew Over the Cuckoo's Nest, Child's Play, The Lord of the Rings: The Return of the King and Deadwood.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "One Flew Over the Cuckoo's Nest",
+        "year": "1975",
+        "kind": "film"
+      },
+      {
+        "title": "Child's Play",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Deadwood",
+        "year": "2004",
+        "kind": "TV"
+      }
+    ]
+  },
+  "karl-urban": {
+    "name": "Karl Urban",
+    "description": "Karl Urban plays Éomer in The Lord of the Rings: The Two Towers (2002). Other films and TV include Xena: Warrior Princess, The Lord of the Rings: The Return of the King, Star Trek and The Boys.",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Two Towers",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Xena: Warrior Princess",
+        "year": "1996",
+        "kind": "TV"
+      },
+      {
+        "title": "The Lord of the Rings: The Return of the King",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Star Trek",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "The Boys",
+        "year": "2019",
         "kind": "TV"
       }
     ]

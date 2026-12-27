@@ -271,5 +271,96 @@
         "role": "Haldir"
       }
     ]
+  },
+  {
+    "id": "two-towers",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": "2002",
+    "kind": "film",
+    "director": "Peter Jackson",
+    "runtime": "2h 59m",
+    "description": "Frodo and Sam go on toward Mordor with Gollum as their guide. Aragorn, Legolas and Gimli fight to save Rohan from Saruman and his army.",
+    "cast": [
+      {
+        "id": "elijah-wood",
+        "role": "Frodo"
+      },
+      {
+        "id": "ian-mckellen",
+        "role": "Gandalf"
+      },
+      {
+        "id": "liv-tyler",
+        "role": "Arwen"
+      },
+      {
+        "id": "viggo-mortensen",
+        "role": "Aragorn"
+      },
+      {
+        "id": "sean-astin",
+        "role": "Sam"
+      },
+      {
+        "id": "cate-blanchett",
+        "role": "Galadriel"
+      },
+      {
+        "id": "john-rhys-davies",
+        "role": "Gimli"
+      },
+      {
+        "id": "bernard-hill",
+        "role": "Théoden"
+      },
+      {
+        "id": "christopher-lee",
+        "role": "Saruman"
+      },
+      {
+        "id": "billy-boyd",
+        "role": "Pippin"
+      },
+      {
+        "id": "dominic-monaghan",
+        "role": "Merry"
+      },
+      {
+        "id": "orlando-bloom",
+        "role": "Legolas"
+      },
+      {
+        "id": "hugo-weaving",
+        "role": "Elrond"
+      },
+      {
+        "id": "miranda-otto",
+        "role": "Éowyn"
+      },
+      {
+        "id": "david-wenham",
+        "role": "Faramir"
+      },
+      {
+        "id": "brad-dourif",
+        "role": "Gríma Wormtongue"
+      },
+      {
+        "id": "karl-urban",
+        "role": "Éomer"
+      },
+      {
+        "id": "andy-serkis",
+        "role": "Gollum"
+      },
+      {
+        "id": "sean-bean",
+        "role": "Boromir"
+      },
+      {
+        "id": "craig-parker",
+        "role": "Haldir"
+      }
+    ]
   }
 ]
