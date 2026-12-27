@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:10 ET
+
+- Add a description page for each cast member: `person.html` and `person.js` show the person's name and description from `data/cast.json`, the MCU films that list them and their other films and TV. Each name in a film's cast list now links to its cast member page. Add descriptions for all 120 people in `data/cast.json`, add `.person-*` styles to `kernel.css`, keep the new page in the offline cache, bump the cache to `search-page-v21` and update the README.
+
+## 2026-12-27
+
 ### 16:45 ET
 
 - Add `data/cast.json`, a linked file of actors and actresses with their other films and TV. Each film in `data/mcu.json` now has a `cast` array of ids, and `film.html` shows a Cast and other work list from the linked file. Add `.film-cast*` styles to `kernel.css`, keep `data/cast.json` in the offline cache, bump the cache to `search-page-v20` and update the README.

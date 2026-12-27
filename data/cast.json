@@ -1,6 +1,7 @@
 {
   "alfred-molina": {
     "name": "Alfred Molina",
+    "description": "Alfred Molina plays Otto Octavius, also known as Doctor Octopus, in the Marvel Cinematic Universe. Other films and TV include Raiders of the Lost Ark, Frida and Spider-Man 2.",
     "other": [
       {
         "title": "Raiders of the Lost Ark",
@@ -21,6 +22,7 @@
   },
   "angela-bassett": {
     "name": "Angela Bassett",
+    "description": "Angela Bassett plays Ramonda, in the Marvel Cinematic Universe. Other films and TV include Boyz n the Hood, Malcolm X, What's Love Got to Do with It and 9-1-1.",
     "other": [
       {
         "title": "Boyz n the Hood",
@@ -46,6 +48,7 @@
   },
   "angelina-jolie": {
     "name": "Angelina Jolie",
+    "description": "Angelina Jolie plays Thena, in the Marvel Cinematic Universe. Other films and TV include Girl, Interrupted, Tomb Raider and Maleficent.",
     "other": [
       {
         "title": "Girl, Interrupted",
@@ -66,6 +69,7 @@
   },
   "anthony-hopkins": {
     "name": "Anthony Hopkins",
+    "description": "Anthony Hopkins plays Odin, in the Marvel Cinematic Universe. Other films and TV include The Silence of the Lambs, The Remains of the Day, Hannibal and Westworld.",
     "other": [
       {
         "title": "The Silence of the Lambs",
@@ -91,6 +95,7 @@
   },
   "anthony-mackie": {
     "name": "Anthony Mackie",
+    "description": "Anthony Mackie plays Sam Wilson, also known as the Falcon and later Captain America, in the Marvel Cinematic Universe. Other films and TV include The Hurt Locker, 8 Mile and The Falcon and the Winter Soldier.",
     "other": [
       {
         "title": "The Hurt Locker",
@@ -111,6 +116,7 @@
   },
   "awkwafina": {
     "name": "Awkwafina",
+    "description": "Awkwafina plays Katy Chen, in the Marvel Cinematic Universe. Other films and TV include Ocean's 8, Crazy Rich Asians and The Farewell.",
     "other": [
       {
         "title": "Ocean's 8",
@@ -131,6 +137,7 @@
   },
   "barry-keoghan": {
     "name": "Barry Keoghan",
+    "description": "Barry Keoghan plays Druig, in the Marvel Cinematic Universe. Other films and TV include Dunkirk, The Banshees of Inisherin and Saltburn.",
     "other": [
       {
         "title": "Dunkirk",
@@ -151,6 +158,7 @@
   },
   "ben-kingsley": {
     "name": "Ben Kingsley",
+    "description": "Ben Kingsley plays Trevor Slattery, in the Marvel Cinematic Universe. Other films and TV include Gandhi, Schindler's List and Sexy Beast.",
     "other": [
       {
         "title": "Gandhi",
@@ -171,6 +179,7 @@
   },
   "ben-mendelsohn": {
     "name": "Ben Mendelsohn",
+    "description": "Ben Mendelsohn plays Talos, in the Marvel Cinematic Universe. Other films and TV include The Dark Knight Rises, Rogue One and Bloodline.",
     "other": [
       {
         "title": "The Dark Knight Rises",
@@ -191,6 +200,7 @@
   },
   "benedict-cumberbatch": {
     "name": "Benedict Cumberbatch",
+    "description": "Benedict Cumberbatch plays Stephen Strange, also known as Doctor Strange, in the Marvel Cinematic Universe. Other films and TV include Sherlock, The Imitation Game and 12 Years a Slave.",
     "other": [
       {
         "title": "Sherlock",
@@ -211,6 +221,7 @@
   },
   "benedict-wong": {
     "name": "Benedict Wong",
+    "description": "Benedict Wong plays Wong, in the Marvel Cinematic Universe. Other films and TV include Sunshine, The Martian and Marco Polo.",
     "other": [
       {
         "title": "Sunshine",
@@ -231,6 +242,7 @@
   },
   "bradley-cooper": {
     "name": "Bradley Cooper",
+    "description": "Bradley Cooper voices Rocket, in the Marvel Cinematic Universe. Other films and TV include The Hangover, A Star Is Born and American Sniper.",
     "other": [
       {
         "title": "The Hangover",
@@ -251,6 +263,7 @@
   },
   "brian-tyree-henry": {
     "name": "Brian Tyree Henry",
+    "description": "Brian Tyree Henry plays Phastos, in the Marvel Cinematic Universe. Other films and TV include Atlanta and Bullet Train.",
     "other": [
       {
         "title": "Atlanta",
@@ -266,6 +279,7 @@
   },
   "brie-larson": {
     "name": "Brie Larson",
+    "description": "Brie Larson plays Carol Danvers, also known as Captain Marvel, in the Marvel Cinematic Universe. Other films and TV include Short Term 12, Room and Kong: Skull Island.",
     "other": [
       {
         "title": "Short Term 12",
@@ -286,6 +300,7 @@
   },
   "cate-blanchett": {
     "name": "Cate Blanchett",
+    "description": "Cate Blanchett plays Hela, in the Marvel Cinematic Universe. Other films and TV include Elizabeth, The Lord of the Rings: The Fellowship of the Ring, Blue Jasmine and Carol.",
     "other": [
       {
         "title": "Elizabeth",
@@ -311,6 +326,7 @@
   },
   "chadwick-boseman": {
     "name": "Chadwick Boseman",
+    "description": "Chadwick Boseman plays T'Challa, also known as Black Panther, in the Marvel Cinematic Universe. Other films and TV include 42, Get on Up, Marshall and Ma Rainey's Black Bottom.",
     "other": [
       {
         "title": "42",
@@ -336,6 +352,7 @@
   },
   "chiwetel-ejiofor": {
     "name": "Chiwetel Ejiofor",
+    "description": "Chiwetel Ejiofor plays Karl Mordo, in the Marvel Cinematic Universe. Other films and TV include 12 Years a Slave, Love Actually and Children of Men.",
     "other": [
       {
         "title": "12 Years a Slave",
@@ -356,6 +373,7 @@
   },
   "chris-evans": {
     "name": "Chris Evans",
+    "description": "Chris Evans plays Steve Rogers, also known as Captain America, in the Marvel Cinematic Universe. Other films and TV include Knives Out, Snowpiercer, Sunshine and The Gray Man.",
     "other": [
       {
         "title": "Knives Out",
@@ -381,6 +399,7 @@
   },
   "chris-hemsworth": {
     "name": "Chris Hemsworth",
+    "description": "Chris Hemsworth plays Thor, in the Marvel Cinematic Universe. Other films and TV include Rush, Extraction and Snow White and the Huntsman.",
     "other": [
       {
         "title": "Rush",
@@ -401,6 +420,7 @@
   },
   "chris-pratt": {
     "name": "Chris Pratt",
+    "description": "Chris Pratt plays Peter Quill, also known as Star-Lord, in the Marvel Cinematic Universe. Other films and TV include The LEGO Movie, Jurassic World and Parks and Recreation.",
     "other": [
       {
         "title": "The LEGO Movie",
@@ -421,6 +441,7 @@
   },
   "christian-bale": {
     "name": "Christian Bale",
+    "description": "Christian Bale plays Gorr, in the Marvel Cinematic Universe. Other films and TV include American Psycho, The Dark Knight and The Fighter.",
     "other": [
       {
         "title": "American Psycho",
@@ -441,6 +462,7 @@
   },
   "christopher-eccleston": {
     "name": "Christopher Eccleston",
+    "description": "Christopher Eccleston plays Malekith, in the Marvel Cinematic Universe. Other films and TV include Doctor Who, 28 Days Later and Shallow Grave.",
     "other": [
       {
         "title": "Doctor Who",
@@ -461,6 +483,7 @@
   },
   "corey-stoll": {
     "name": "Corey Stoll",
+    "description": "Corey Stoll plays Darren Cross, also known as Yellowjacket, in the Marvel Cinematic Universe. Other films and TV include House of Cards, Midnight in Paris and The Bourne Legacy.",
     "other": [
       {
         "title": "House of Cards",
@@ -481,6 +504,7 @@
   },
   "danai-gurira": {
     "name": "Danai Gurira",
+    "description": "Danai Gurira plays Okoye, in the Marvel Cinematic Universe. Other films and TV include The Walking Dead and All Eyez on Me.",
     "other": [
       {
         "title": "The Walking Dead",
@@ -496,6 +520,7 @@
   },
   "danny-ramirez": {
     "name": "Danny Ramirez",
+    "description": "Danny Ramirez plays Joaquin Torres, in the Marvel Cinematic Universe. Other films and TV include The Falcon and the Winter Soldier and Top Gun: Maverick.",
     "other": [
       {
         "title": "The Falcon and the Winter Soldier",
@@ -511,6 +536,7 @@
   },
   "dave-bautista": {
     "name": "Dave Bautista",
+    "description": "Dave Bautista plays Drax, in the Marvel Cinematic Universe. Other films and TV include Blade Runner 2049, Dune and Spectre.",
     "other": [
       {
         "title": "Blade Runner 2049",
@@ -531,6 +557,7 @@
   },
   "david-harbour": {
     "name": "David Harbour",
+    "description": "David Harbour plays Alexei Shostakov, also known as the Red Guardian, in the Marvel Cinematic Universe. Other films and TV include Gran Torino, Stranger Things and Hellboy.",
     "other": [
       {
         "title": "Gran Torino",
@@ -551,6 +578,7 @@
   },
   "don-cheadle": {
     "name": "Don Cheadle",
+    "description": "Don Cheadle plays James Rhodes, also known as War Machine, in the Marvel Cinematic Universe. Other films and TV include Hotel Rwanda, Crash, Ocean's Eleven and House of Lies.",
     "other": [
       {
         "title": "Hotel Rwanda",
@@ -576,6 +604,7 @@
   },
   "ebon-moss-bachrach": {
     "name": "Ebon Moss-Bachrach",
+    "description": "Ebon Moss-Bachrach plays Ben Grimm, also known as the Thing, in the Marvel Cinematic Universe. Other films and TV include Girls and The Bear.",
     "other": [
       {
         "title": "Girls",
@@ -591,6 +620,7 @@
   },
   "edward-norton": {
     "name": "Edward Norton",
+    "description": "Edward Norton plays Bruce Banner, also known as the Hulk, in The Incredible Hulk, in the Marvel Cinematic Universe. Other films and TV include Fight Club, American History X, The Grand Budapest Hotel and Primal Fear.",
     "other": [
       {
         "title": "Fight Club",
@@ -616,6 +646,7 @@
   },
   "elizabeth-olsen": {
     "name": "Elizabeth Olsen",
+    "description": "Elizabeth Olsen plays Wanda Maximoff, also known as the Scarlet Witch, in the Marvel Cinematic Universe. Other films and TV include Martha Marcy May Marlene, Godzilla and WandaVision.",
     "other": [
       {
         "title": "Martha Marcy May Marlene",
@@ -636,6 +667,7 @@
   },
   "emma-corrin": {
     "name": "Emma Corrin",
+    "description": "Emma Corrin plays Cassandra Nova, in the Marvel Cinematic Universe. Other films and TV include The Crown and Lady Chatterley's Lover.",
     "other": [
       {
         "title": "The Crown",
@@ -651,6 +683,7 @@
   },
   "evangeline-lilly": {
     "name": "Evangeline Lilly",
+    "description": "Evangeline Lilly plays Hope van Dyne, also known as the Wasp, in the Marvel Cinematic Universe. Other films and TV include Lost and The Hobbit: The Desolation of Smaug.",
     "other": [
       {
         "title": "Lost",
@@ -666,6 +699,7 @@
   },
   "florence-pugh": {
     "name": "Florence Pugh",
+    "description": "Florence Pugh plays Yelena Belova, in the Marvel Cinematic Universe. Other films and TV include Little Women, Midsommar and Don't Worry Darling.",
     "other": [
       {
         "title": "Little Women",
@@ -686,6 +720,7 @@
   },
   "gemma-chan": {
     "name": "Gemma Chan",
+    "description": "Gemma Chan plays Sersi, in the Marvel Cinematic Universe. Other films and TV include Humans and Crazy Rich Asians.",
     "other": [
       {
         "title": "Humans",
@@ -701,6 +736,7 @@
   },
   "giancarlo-esposito": {
     "name": "Giancarlo Esposito",
+    "description": "Giancarlo Esposito plays Seth Voelker, also known as Sidewinder, in the Marvel Cinematic Universe. Other films and TV include Breaking Bad, Better Call Saul and The Mandalorian.",
     "other": [
       {
         "title": "Breaking Bad",
@@ -721,6 +757,7 @@
   },
   "guy-pearce": {
     "name": "Guy Pearce",
+    "description": "Guy Pearce plays Aldrich Killian, in the Marvel Cinematic Universe. Other films and TV include Memento, L.A. Confidential and The King's Speech.",
     "other": [
       {
         "title": "Memento",
@@ -741,6 +778,7 @@
   },
   "gwyneth-paltrow": {
     "name": "Gwyneth Paltrow",
+    "description": "Gwyneth Paltrow plays Pepper Potts, in the Marvel Cinematic Universe. Other films and TV include Shakespeare in Love, Se7en and The Royal Tenenbaums.",
     "other": [
       {
         "title": "Shakespeare in Love",
@@ -761,6 +799,7 @@
   },
   "harrison-ford": {
     "name": "Harrison Ford",
+    "description": "Harrison Ford plays Thaddeus Ross, also known as the Red Hulk, in the Marvel Cinematic Universe. Other films and TV include Star Wars: Episode IV – A New Hope, Raiders of the Lost Ark, Blade Runner and The Fugitive.",
     "other": [
       {
         "title": "Star Wars: Episode IV – A New Hope",
@@ -786,6 +825,7 @@
   },
   "hayley-atwell": {
     "name": "Hayley Atwell",
+    "description": "Hayley Atwell plays Peggy Carter, in the Marvel Cinematic Universe. Other films and TV include The Duchess, Testament of Youth, Agent Carter and Mission: Impossible – Dead Reckoning.",
     "other": [
       {
         "title": "The Duchess",
@@ -811,6 +851,7 @@
   },
   "hugh-jackman": {
     "name": "Hugh Jackman",
+    "description": "Hugh Jackman plays Logan, also known as Wolverine, in the Marvel Cinematic Universe. Other films and TV include X-Men, The Prestige, Les Misérables and Logan.",
     "other": [
       {
         "title": "X-Men",
@@ -836,6 +877,7 @@
   },
   "hugo-weaving": {
     "name": "Hugo Weaving",
+    "description": "Hugo Weaving plays Johann Schmidt, also known as the Red Skull, in the Marvel Cinematic Universe. Other films and TV include The Matrix, The Lord of the Rings: The Fellowship of the Ring and V for Vendetta.",
     "other": [
       {
         "title": "The Matrix",
@@ -856,6 +898,7 @@
   },
   "iman-vellani": {
     "name": "Iman Vellani",
+    "description": "Iman Vellani plays Kamala Khan, also known as Ms. Marvel, in the Marvel Cinematic Universe. Other films and TV include Ms. Marvel.",
     "other": [
       {
         "title": "Ms. Marvel",
@@ -866,6 +909,7 @@
   },
   "jacob-batalon": {
     "name": "Jacob Batalon",
+    "description": "Jacob Batalon plays Ned Leeds, in the Marvel Cinematic Universe. Other films and TV include Reginald the Vampire.",
     "other": [
       {
         "title": "Reginald the Vampire",
@@ -876,6 +920,7 @@
   },
   "jake-gyllenhaal": {
     "name": "Jake Gyllenhaal",
+    "description": "Jake Gyllenhaal plays Quentin Beck, also known as Mysterio, in the Marvel Cinematic Universe. Other films and TV include Donnie Darko, Brokeback Mountain, Nightcrawler and Prisoners.",
     "other": [
       {
         "title": "Donnie Darko",
@@ -901,6 +946,7 @@
   },
   "james-spader": {
     "name": "James Spader",
+    "description": "James Spader voices Ultron, in the Marvel Cinematic Universe. Other films and TV include The Blacklist, sex, lies, and videotape and Boston Legal.",
     "other": [
       {
         "title": "The Blacklist",
@@ -921,6 +967,7 @@
   },
   "jamie-foxx": {
     "name": "Jamie Foxx",
+    "description": "Jamie Foxx plays Max Dillon, also known as Electro, in the Marvel Cinematic Universe. Other films and TV include Collateral, Ray and Django Unchained.",
     "other": [
       {
         "title": "Collateral",
@@ -941,6 +988,7 @@
   },
   "jeff-bridges": {
     "name": "Jeff Bridges",
+    "description": "Jeff Bridges plays Obadiah Stane, in the Marvel Cinematic Universe. Other films and TV include The Big Lebowski, Crazy Heart, True Grit and Tron.",
     "other": [
       {
         "title": "The Big Lebowski",
@@ -966,6 +1014,7 @@
   },
   "jeff-goldblum": {
     "name": "Jeff Goldblum",
+    "description": "Jeff Goldblum plays the Grandmaster, in the Marvel Cinematic Universe. Other films and TV include The Fly, Jurassic Park and Independence Day.",
     "other": [
       {
         "title": "The Fly",
@@ -986,6 +1035,7 @@
   },
   "jeremy-renner": {
     "name": "Jeremy Renner",
+    "description": "Jeremy Renner plays Clint Barton, also known as Hawkeye, in the Marvel Cinematic Universe. Other films and TV include The Hurt Locker, The Town, Arrival and Mayor of Kingstown.",
     "other": [
       {
         "title": "The Hurt Locker",
@@ -1011,6 +1061,7 @@
   },
   "jon-bernthal": {
     "name": "Jon Bernthal",
+    "description": "Jon Bernthal plays Frank Castle, also known as the Punisher, in the Marvel Cinematic Universe. Other films and TV include The Walking Dead, The Wolf of Wall Street, The Punisher and Ford v Ferrari.",
     "other": [
       {
         "title": "The Walking Dead",
@@ -1036,6 +1087,7 @@
   },
   "jon-favreau": {
     "name": "Jon Favreau",
+    "description": "Jon Favreau plays Happy Hogan, in the Marvel Cinematic Universe. Other films and TV include Elf, Chef and The Jungle Book.",
     "other": [
       {
         "title": "Elf",
@@ -1056,6 +1108,7 @@
   },
   "jonathan-majors": {
     "name": "Jonathan Majors",
+    "description": "Jonathan Majors plays Kang the Conqueror, in the Marvel Cinematic Universe. Other films and TV include The Last Black Man in San Francisco, Lovecraft Country and Creed III.",
     "other": [
       {
         "title": "The Last Black Man in San Francisco",
@@ -1076,6 +1129,7 @@
   },
   "joseph-quinn": {
     "name": "Joseph Quinn",
+    "description": "Joseph Quinn plays Johnny Storm, also known as the Human Torch, in the Marvel Cinematic Universe. Other films and TV include Stranger Things and A Quiet Place: Day One.",
     "other": [
       {
         "title": "Stranger Things",
@@ -1091,6 +1145,7 @@
   },
   "jude-law": {
     "name": "Jude Law",
+    "description": "Jude Law plays Yon-Rogg, in the Marvel Cinematic Universe. Other films and TV include The Talented Mr. Ripley, Road to Perdition and Sherlock Holmes.",
     "other": [
       {
         "title": "The Talented Mr. Ripley",
@@ -1111,6 +1166,7 @@
   },
   "julia-garner": {
     "name": "Julia Garner",
+    "description": "Julia Garner plays Shalla-Bal, also known as the Silver Surfer, in the Marvel Cinematic Universe. Other films and TV include Ozark, Inventing Anna and The Assistant.",
     "other": [
       {
         "title": "Ozark",
@@ -1131,6 +1187,7 @@
   },
   "julia-louis-dreyfus": {
     "name": "Julia Louis-Dreyfus",
+    "description": "Julia Louis-Dreyfus plays Valentina Allegra de Fontaine, in the Marvel Cinematic Universe. Other films and TV include Seinfeld, Veep and Enough Said.",
     "other": [
       {
         "title": "Seinfeld",
@@ -1151,6 +1208,7 @@
   },
   "karen-gillan": {
     "name": "Karen Gillan",
+    "description": "Karen Gillan plays Nebula, in the Marvel Cinematic Universe. Other films and TV include Doctor Who, Jumanji: Welcome to the Jungle and Oculus.",
     "other": [
       {
         "title": "Doctor Who",
@@ -1171,6 +1229,7 @@
   },
   "kathryn-newton": {
     "name": "Kathryn Newton",
+    "description": "Kathryn Newton plays Cassie Lang, in the Marvel Cinematic Universe. Other films and TV include Big Little Lies, Blockers and Freaky.",
     "other": [
       {
         "title": "Big Little Lies",
@@ -1191,6 +1250,7 @@
   },
   "kit-harington": {
     "name": "Kit Harington",
+    "description": "Kit Harington plays Dane Whitman, in the Marvel Cinematic Universe. Other films and TV include Game of Thrones and Pompeii.",
     "other": [
       {
         "title": "Game of Thrones",
@@ -1206,6 +1266,7 @@
   },
   "kumail-nanjiani": {
     "name": "Kumail Nanjiani",
+    "description": "Kumail Nanjiani plays Kingo, in the Marvel Cinematic Universe. Other films and TV include Silicon Valley and The Big Sick.",
     "other": [
       {
         "title": "Silicon Valley",
@@ -1221,6 +1282,7 @@
   },
   "lashana-lynch": {
     "name": "Lashana Lynch",
+    "description": "Lashana Lynch plays Maria Rambeau, in the Marvel Cinematic Universe. Other films and TV include No Time to Die and The Woman King.",
     "other": [
       {
         "title": "No Time to Die",
@@ -1236,6 +1298,7 @@
   },
   "letitia-wright": {
     "name": "Letitia Wright",
+    "description": "Letitia Wright plays Shuri, in the Marvel Cinematic Universe. Other films and TV include Black Mirror and Death on the Nile.",
     "other": [
       {
         "title": "Black Mirror",
@@ -1251,6 +1314,7 @@
   },
   "lewis-pullman": {
     "name": "Lewis Pullman",
+    "description": "Lewis Pullman plays Robert Reynolds, also known as the Sentry, in the Marvel Cinematic Universe. Other films and TV include Bad Times at the El Royale, Top Gun: Maverick and Lessons in Chemistry.",
     "other": [
       {
         "title": "Bad Times at the El Royale",
@@ -1271,6 +1335,7 @@
   },
   "liv-tyler": {
     "name": "Liv Tyler",
+    "description": "Liv Tyler plays Betty Ross, in the Marvel Cinematic Universe. Other films and TV include The Lord of the Rings: The Fellowship of the Ring, Armageddon and The Leftovers.",
     "other": [
       {
         "title": "The Lord of the Rings: The Fellowship of the Ring",
@@ -1291,6 +1356,7 @@
   },
   "lupita-nyongo": {
     "name": "Lupita Nyong'o",
+    "description": "Lupita Nyong'o plays Nakia, in the Marvel Cinematic Universe. Other films and TV include 12 Years a Slave, Star Wars: The Force Awakens and Us.",
     "other": [
       {
         "title": "12 Years a Slave",
@@ -1311,6 +1377,7 @@
   },
   "marisa-tomei": {
     "name": "Marisa Tomei",
+    "description": "Marisa Tomei plays May Parker, in the Marvel Cinematic Universe. Other films and TV include My Cousin Vinny, The Wrestler and Crazy, Stupid, Love..",
     "other": [
       {
         "title": "My Cousin Vinny",
@@ -1331,6 +1398,7 @@
   },
   "mark-ruffalo": {
     "name": "Mark Ruffalo",
+    "description": "Mark Ruffalo plays Bruce Banner, also known as the Hulk, in the Marvel Cinematic Universe. Other films and TV include Spotlight, Shutter Island, The Kids Are All Right and Poor Things.",
     "other": [
       {
         "title": "Spotlight",
@@ -1356,6 +1424,7 @@
   },
   "martin-freeman": {
     "name": "Martin Freeman",
+    "description": "Martin Freeman plays Everett K. Ross, in the Marvel Cinematic Universe. Other films and TV include Love Actually, Sherlock and The Hobbit: An Unexpected Journey.",
     "other": [
       {
         "title": "Love Actually",
@@ -1376,6 +1445,7 @@
   },
   "matthew-macfadyen": {
     "name": "Matthew Macfadyen",
+    "description": "Matthew Macfadyen plays Mr. Paradox, in the Marvel Cinematic Universe. Other films and TV include Pride & Prejudice and Succession.",
     "other": [
       {
         "title": "Pride & Prejudice",
@@ -1391,6 +1461,7 @@
   },
   "michael-b-jordan": {
     "name": "Michael B. Jordan",
+    "description": "Michael B. Jordan plays Erik Killmonger, in the Marvel Cinematic Universe. Other films and TV include Fruitvale Station, Creed and Just Mercy.",
     "other": [
       {
         "title": "Fruitvale Station",
@@ -1411,6 +1482,7 @@
   },
   "michael-douglas": {
     "name": "Michael Douglas",
+    "description": "Michael Douglas plays Hank Pym, in the Marvel Cinematic Universe. Other films and TV include Wall Street, Fatal Attraction and The Game.",
     "other": [
       {
         "title": "Wall Street",
@@ -1431,6 +1503,7 @@
   },
   "michael-keaton": {
     "name": "Michael Keaton",
+    "description": "Michael Keaton plays Adrian Toomes, also known as the Vulture, in the Marvel Cinematic Universe. Other films and TV include Batman, Beetlejuice, Birdman and Spotlight.",
     "other": [
       {
         "title": "Batman",
@@ -1456,6 +1529,7 @@
   },
   "michael-pena": {
     "name": "Michael Peña",
+    "description": "Michael Peña plays Luis, in the Marvel Cinematic Universe. Other films and TV include Crash, End of Watch and The Martian.",
     "other": [
       {
         "title": "Crash",
@@ -1476,6 +1550,7 @@
   },
   "michelle-pfeiffer": {
     "name": "Michelle Pfeiffer",
+    "description": "Michelle Pfeiffer plays Janet van Dyne, in the Marvel Cinematic Universe. Other films and TV include Dangerous Liaisons, The Fabulous Baker Boys and Batman Returns.",
     "other": [
       {
         "title": "Dangerous Liaisons",
@@ -1496,6 +1571,7 @@
   },
   "michelle-yeoh": {
     "name": "Michelle Yeoh",
+    "description": "Michelle Yeoh plays Ying Nan, in the Marvel Cinematic Universe. Other films and TV include Tomorrow Never Dies, Crouching Tiger, Hidden Dragon and Everything Everywhere All at Once.",
     "other": [
       {
         "title": "Tomorrow Never Dies",
@@ -1516,6 +1592,7 @@
   },
   "mickey-rourke": {
     "name": "Mickey Rourke",
+    "description": "Mickey Rourke plays Ivan Vanko, in the Marvel Cinematic Universe. Other films and TV include The Wrestler, Sin City and Nine 1/2 Weeks.",
     "other": [
       {
         "title": "The Wrestler",
@@ -1536,6 +1613,7 @@
   },
   "morena-baccarin": {
     "name": "Morena Baccarin",
+    "description": "Morena Baccarin plays Vanessa Carlysle, in the Marvel Cinematic Universe. Other films and TV include Firefly and Homeland.",
     "other": [
       {
         "title": "Firefly",
@@ -1551,6 +1629,7 @@
   },
   "natalie-portman": {
     "name": "Natalie Portman",
+    "description": "Natalie Portman plays Jane Foster, in the Marvel Cinematic Universe. Other films and TV include Léon: The Professional, Black Swan, Star Wars: Episode I – The Phantom Menace and Jackie.",
     "other": [
       {
         "title": "Léon: The Professional",
@@ -1576,6 +1655,7 @@
   },
   "olga-kurylenko": {
     "name": "Olga Kurylenko",
+    "description": "Olga Kurylenko plays Antonia Dreykov, also known as Taskmaster, in the Marvel Cinematic Universe. Other films and TV include Hitman, Quantum of Solace and Oblivion.",
     "other": [
       {
         "title": "Hitman",
@@ -1596,6 +1676,7 @@
   },
   "paul-rudd": {
     "name": "Paul Rudd",
+    "description": "Paul Rudd plays Scott Lang, also known as Ant-Man, in the Marvel Cinematic Universe. Other films and TV include Clueless, Anchorman, The 40-Year-Old Virgin and Friends.",
     "other": [
       {
         "title": "Clueless",
@@ -1621,6 +1702,7 @@
   },
   "pedro-pascal": {
     "name": "Pedro Pascal",
+    "description": "Pedro Pascal plays Reed Richards, also known as Mister Fantastic, in the Marvel Cinematic Universe. Other films and TV include Game of Thrones, Narcos, The Mandalorian and The Last of Us.",
     "other": [
       {
         "title": "Game of Thrones",
@@ -1646,6 +1728,7 @@
   },
   "pom-klementieff": {
     "name": "Pom Klementieff",
+    "description": "Pom Klementieff plays Mantis, in the Marvel Cinematic Universe. Other films and TV include Mission: Impossible – Dead Reckoning and The Guardians of the Galaxy Holiday Special.",
     "other": [
       {
         "title": "Mission: Impossible – Dead Reckoning",
@@ -1661,6 +1744,7 @@
   },
   "rachel-mcadams": {
     "name": "Rachel McAdams",
+    "description": "Rachel McAdams plays Christine Palmer, in the Marvel Cinematic Universe. Other films and TV include Mean Girls, The Notebook and Spotlight.",
     "other": [
       {
         "title": "Mean Girls",
@@ -1681,6 +1765,7 @@
   },
   "rachel-weisz": {
     "name": "Rachel Weisz",
+    "description": "Rachel Weisz plays Melina Vostokoff, in the Marvel Cinematic Universe. Other films and TV include The Mummy, The Constant Gardener and The Favourite.",
     "other": [
       {
         "title": "The Mummy",
@@ -1701,6 +1786,7 @@
   },
   "ralph-ineson": {
     "name": "Ralph Ineson",
+    "description": "Ralph Ineson voices Galactus, in the Marvel Cinematic Universe. Other films and TV include Game of Thrones, The Witch and The Green Knight.",
     "other": [
       {
         "title": "Game of Thrones",
@@ -1721,6 +1807,7 @@
   },
   "richard-madden": {
     "name": "Richard Madden",
+    "description": "Richard Madden plays Ikaris, in the Marvel Cinematic Universe. Other films and TV include Game of Thrones, Cinderella and Bodyguard.",
     "other": [
       {
         "title": "Game of Thrones",
@@ -1741,6 +1828,7 @@
   },
   "robert-downey-jr": {
     "name": "Robert Downey Jr.",
+    "description": "Robert Downey Jr. plays Tony Stark, also known as Iron Man, in the Marvel Cinematic Universe. Other films and TV include Sherlock Holmes, Oppenheimer, Zodiac and Chaplin.",
     "other": [
       {
         "title": "Sherlock Holmes",
@@ -1766,6 +1854,7 @@
   },
   "robert-redford": {
     "name": "Robert Redford",
+    "description": "Robert Redford plays Alexander Pierce, in the Marvel Cinematic Universe. Other films and TV include Butch Cassidy and the Sundance Kid, The Sting and All the President's Men.",
     "other": [
       {
         "title": "Butch Cassidy and the Sundance Kid",
@@ -1786,6 +1875,7 @@
   },
   "russell-crowe": {
     "name": "Russell Crowe",
+    "description": "Russell Crowe plays Zeus, in the Marvel Cinematic Universe. Other films and TV include Gladiator, A Beautiful Mind and Les Misérables.",
     "other": [
       {
         "title": "Gladiator",
@@ -1806,6 +1896,7 @@
   },
   "ryan-reynolds": {
     "name": "Ryan Reynolds",
+    "description": "Ryan Reynolds plays Wade Wilson, also known as Deadpool, in the Marvel Cinematic Universe. Other films and TV include The Proposal, Deadpool and Free Guy.",
     "other": [
       {
         "title": "The Proposal",
@@ -1826,6 +1917,7 @@
   },
   "sadie-sink": {
     "name": "Sadie Sink",
+    "description": "Sadie Sink appears in Spider-Man: Brand New Day, in the Marvel Cinematic Universe. Other films and TV include Stranger Things, Fear Street Part Two: 1978 and The Whale.",
     "other": [
       {
         "title": "Stranger Things",
@@ -1846,6 +1938,7 @@
   },
   "salma-hayek": {
     "name": "Salma Hayek",
+    "description": "Salma Hayek plays Ajak, in the Marvel Cinematic Universe. Other films and TV include Desperado, Dogma and Frida.",
     "other": [
       {
         "title": "Desperado",
@@ -1866,6 +1959,7 @@
   },
   "samuel-l-jackson": {
     "name": "Samuel L. Jackson",
+    "description": "Samuel L. Jackson plays Nick Fury, in the Marvel Cinematic Universe. Other films and TV include Pulp Fiction, Jurassic Park, Django Unchained and Snakes on a Plane.",
     "other": [
       {
         "title": "Pulp Fiction",
@@ -1891,6 +1985,7 @@
   },
   "scarlett-johansson": {
     "name": "Scarlett Johansson",
+    "description": "Scarlett Johansson plays Natasha Romanoff, also known as Black Widow, in the Marvel Cinematic Universe. Other films and TV include Lost in Translation, Marriage Story, Jojo Rabbit and Her.",
     "other": [
       {
         "title": "Lost in Translation",
@@ -1916,6 +2011,7 @@
   },
   "sebastian-stan": {
     "name": "Sebastian Stan",
+    "description": "Sebastian Stan plays Bucky Barnes, also known as the Winter Soldier, in the Marvel Cinematic Universe. Other films and TV include The Martian, I, Tonya and Pam & Tommy.",
     "other": [
       {
         "title": "The Martian",
@@ -1936,6 +2032,7 @@
   },
   "shira-haas": {
     "name": "Shira Haas",
+    "description": "Shira Haas plays Ruth Bat-Seraph, in the Marvel Cinematic Universe. Other films and TV include Shtisel and Unorthodox.",
     "other": [
       {
         "title": "Shtisel",
@@ -1951,6 +2048,7 @@
   },
   "simu-liu": {
     "name": "Simu Liu",
+    "description": "Simu Liu plays Shang-Chi, in the Marvel Cinematic Universe. Other films and TV include Kim's Convenience and Barbie.",
     "other": [
       {
         "title": "Kim's Convenience",
@@ -1966,6 +2064,7 @@
   },
   "taika-waititi": {
     "name": "Taika Waititi",
+    "description": "Taika Waititi voices Korg, in the Marvel Cinematic Universe. Other films and TV include What We Do in the Shadows, Hunt for the Wilderpeople and Jojo Rabbit.",
     "other": [
       {
         "title": "What We Do in the Shadows",
@@ -1986,6 +2085,7 @@
   },
   "tenoch-huerta": {
     "name": "Tenoch Huerta",
+    "description": "Tenoch Huerta plays Namor, in the Marvel Cinematic Universe. Other films and TV include Sin nombre and Narcos: Mexico.",
     "other": [
       {
         "title": "Sin nombre",
@@ -2001,6 +2101,7 @@
   },
   "terrence-howard": {
     "name": "Terrence Howard",
+    "description": "Terrence Howard plays James Rhodes in Iron Man, in the Marvel Cinematic Universe. Other films and TV include Hustle & Flow, Crash and Empire.",
     "other": [
       {
         "title": "Hustle & Flow",
@@ -2021,6 +2122,7 @@
   },
   "tessa-thompson": {
     "name": "Tessa Thompson",
+    "description": "Tessa Thompson plays Valkyrie, in the Marvel Cinematic Universe. Other films and TV include Creed, Westworld and Sorry to Bother You.",
     "other": [
       {
         "title": "Creed",
@@ -2041,6 +2143,7 @@
   },
   "teyonah-parris": {
     "name": "Teyonah Parris",
+    "description": "Teyonah Parris plays Monica Rambeau, in the Marvel Cinematic Universe. Other films and TV include Dear White People, WandaVision and Candyman.",
     "other": [
       {
         "title": "Dear White People",
@@ -2061,6 +2164,7 @@
   },
   "tim-blake-nelson": {
     "name": "Tim Blake Nelson",
+    "description": "Tim Blake Nelson plays Samuel Sterns, also known as the Leader, in the Marvel Cinematic Universe. Other films and TV include O Brother, Where Art Thou? and Watchmen.",
     "other": [
       {
         "title": "O Brother, Where Art Thou?",
@@ -2076,6 +2180,7 @@
   },
   "tim-roth": {
     "name": "Tim Roth",
+    "description": "Tim Roth plays Emil Blonsky, also known as the Abomination, in the Marvel Cinematic Universe. Other films and TV include Pulp Fiction, Reservoir Dogs and Lie to Me.",
     "other": [
       {
         "title": "Pulp Fiction",
@@ -2096,6 +2201,7 @@
   },
   "tom-hiddleston": {
     "name": "Tom Hiddleston",
+    "description": "Tom Hiddleston plays Loki, in the Marvel Cinematic Universe. Other films and TV include War Horse, Crimson Peak, Kong: Skull Island and The Night Manager.",
     "other": [
       {
         "title": "War Horse",
@@ -2121,6 +2227,7 @@
   },
   "tom-holland": {
     "name": "Tom Holland",
+    "description": "Tom Holland plays Peter Parker, also known as Spider-Man, in the Marvel Cinematic Universe. Other films and TV include The Impossible, Cherry and Uncharted.",
     "other": [
       {
         "title": "The Impossible",
@@ -2141,6 +2248,7 @@
   },
   "tommy-lee-jones": {
     "name": "Tommy Lee Jones",
+    "description": "Tommy Lee Jones plays Chester Phillips, in the Marvel Cinematic Universe. Other films and TV include Men in Black, The Fugitive and No Country for Old Men.",
     "other": [
       {
         "title": "Men in Black",
@@ -2161,6 +2269,7 @@
   },
   "tony-leung": {
     "name": "Tony Leung",
+    "description": "Tony Leung plays Wenwu, in the Marvel Cinematic Universe. Other films and TV include In the Mood for Love, Infernal Affairs and Hero.",
     "other": [
       {
         "title": "In the Mood for Love",
@@ -2181,6 +2290,7 @@
   },
   "vanessa-kirby": {
     "name": "Vanessa Kirby",
+    "description": "Vanessa Kirby plays Sue Storm, also known as the Invisible Woman, in the Marvel Cinematic Universe. Other films and TV include The Crown, Mission: Impossible – Fallout and Pieces of a Woman.",
     "other": [
       {
         "title": "The Crown",
@@ -2201,6 +2311,7 @@
   },
   "vin-diesel": {
     "name": "Vin Diesel",
+    "description": "Vin Diesel voices Groot, in the Marvel Cinematic Universe. Other films and TV include The Fast and the Furious, xXx and The Iron Giant.",
     "other": [
       {
         "title": "The Fast and the Furious",
@@ -2221,6 +2332,7 @@
   },
   "will-poulter": {
     "name": "Will Poulter",
+    "description": "Will Poulter plays Adam Warlock, in the Marvel Cinematic Universe. Other films and TV include We're the Millers, The Maze Runner and Dopesick.",
     "other": [
       {
         "title": "We're the Millers",
@@ -2241,6 +2353,7 @@
   },
   "willem-dafoe": {
     "name": "Willem Dafoe",
+    "description": "Willem Dafoe plays Norman Osborn, also known as the Green Goblin, in the Marvel Cinematic Universe. Other films and TV include Platoon, Shadow of the Vampire and The Lighthouse.",
     "other": [
       {
         "title": "Platoon",
@@ -2261,6 +2374,7 @@
   },
   "william-hurt": {
     "name": "William Hurt",
+    "description": "William Hurt plays Thaddeus Ross, in the Marvel Cinematic Universe. Other films and TV include Kiss of the Spider Woman, Broadcast News and The Big Chill.",
     "other": [
       {
         "title": "Kiss of the Spider Woman",
@@ -2281,6 +2395,7 @@
   },
   "winston-duke": {
     "name": "Winston Duke",
+    "description": "Winston Duke plays M'Baku, in the Marvel Cinematic Universe. Other films and TV include Us and Nine Days.",
     "other": [
       {
         "title": "Us",
@@ -2296,6 +2411,7 @@
   },
   "wyatt-russell": {
     "name": "Wyatt Russell",
+    "description": "Wyatt Russell plays John Walker, also known as the U.S. Agent, in the Marvel Cinematic Universe. Other films and TV include Everybody Wants Some!!, Overlord and Lodge 49.",
     "other": [
       {
         "title": "Everybody Wants Some!!",
@@ -2316,6 +2432,7 @@
   },
   "xochitl-gomez": {
     "name": "Xochitl Gomez",
+    "description": "Xochitl Gomez plays America Chavez, in the Marvel Cinematic Universe. Other films and TV include The Baby-Sitters Club.",
     "other": [
       {
         "title": "The Baby-Sitters Club",
@@ -2326,6 +2443,7 @@
   },
   "zawe-ashton": {
     "name": "Zawe Ashton",
+    "description": "Zawe Ashton plays Dar-Benn, in the Marvel Cinematic Universe. Other films and TV include Fresh Meat and Velvet Buzzsaw.",
     "other": [
       {
         "title": "Fresh Meat",
@@ -2341,6 +2459,7 @@
   },
   "zendaya": {
     "name": "Zendaya",
+    "description": "Zendaya plays MJ, in the Marvel Cinematic Universe. Other films and TV include The Greatest Showman, Euphoria and Dune.",
     "other": [
       {
         "title": "The Greatest Showman",
@@ -2361,6 +2480,7 @@
   },
   "zoe-saldana": {
     "name": "Zoe Saldana",
+    "description": "Zoe Saldana plays Gamora, in the Marvel Cinematic Universe. Other films and TV include Avatar, Star Trek and Pirates of the Caribbean: The Curse of the Black Pearl.",
     "other": [
       {
         "title": "Avatar",

@@ -76,8 +76,9 @@
           var item = document.createElement('li');
           item.className = 'film-cast-item';
 
-          var name = document.createElement('span');
+          var name = document.createElement('a');
           name.className = 'film-cast-name';
+          name.href = './person.html#' + encodeURIComponent(id);
           name.textContent = String(person.name || '');
           item.appendChild(name);
 
