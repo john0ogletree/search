@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:42 ET
+
+- Cache all 192 poster images during service worker install, so an offline reload works right after the first visit without an online reload first. Add `cachePosters` in `sw.js` with up to six downloads at a time; a failed image does not stop the install. Bump the cache to `search-page-v51` and update the README.
+
+## 2026-12-27
+
 ### 17:34 ET
 
 - Convert all 192 poster images in `posters/` to WebP at quality 80, keeping their 250 px width and their aspect ratio. The folder drops from 9.2 MB to about 2.7 MB (71% smaller). Rename the `image` paths in `data/catalog.json` to `.webp`, bump the offline cache to `search-page-v50` and update the README.

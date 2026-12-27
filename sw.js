@@ -1,11 +1,41 @@
-// Keeps the catalog page, its script, the catalog data and the shared files in
-// the browser, so the site opens with no network. The network answers first
-// when there is one, and a changed file shows on the next visit.
+// Keeps the catalog page, its script, the catalog data, the poster images and
+// the shared files in the browser, so the site opens with no network. The
+// network answers first when there is one, and a changed file shows on the
+// next visit.
 
-const CACHE = 'search-page-v50';
+const CACHE = 'search-page-v51';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './search.js', './data/catalog.json'];
+
+// Download every poster in the catalog into the cache, so an offline reload
+// works right after the first visit. A failed image does not stop the install.
+async function cachePosters(cache) {
+  let entries;
+  try {
+    const response = await fetch('./data/catalog.json', { cache: 'no-cache' });
+    if (!response.ok) return;
+    entries = await response.json();
+  } catch (error) {
+    return;
+  }
+  const queue = (Array.isArray(entries) ? entries : [])
+    .map((entry) => (entry && typeof entry.image === 'string' && entry.image
+      ? new URL(entry.image, self.location.href)
+      : null))
+    .filter((url) => url && url.origin === self.location.origin)
+    .map((url) => url.href);
+  const worker = async () => {
+    while (queue.length) {
+      const url = queue.shift();
+      try {
+        const response = await fetch(url, { cache: 'no-cache' });
+        if (response && response.ok) await cache.put(url, response);
+      } catch (error) {}
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+}
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
@@ -20,6 +50,7 @@ self.addEventListener('install', (event) => {
         if (shared.ok || shared.type === 'opaque') await cache.put(url, shared);
       } catch (error) {}
     }
+    await cachePosters(cache);
     await self.skipWaiting();
   })());
 });
