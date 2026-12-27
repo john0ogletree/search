@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 13:29 ET
+
+- Add "Other films and TV" lists and descriptions to 1,127 more cast members from Game of Thrones and Stranger Things: 662 from Game of Thrones and 465 from Stranger Things. Each list has up to 3 titles from the person's IMDb credits, sorted by year, plus the show itself, with no Marvel Cinematic Universe films, and each description ends with "Other films and TV include ...". The titles come from the IMDb datasets and from IMDb name pages where they were available. 247 cast members with no other film or TV credits keep an empty list. Bump the cache to `search-page-v37` and update the README.
+
+## 2026-12-27
+
 ### 11:04 ET
 
 - Add "Other films and TV" lists and descriptions to 77 cast members from Game of Thrones and Stranger Things: 45 from Game of Thrones, 31 from Stranger Things and Tom Wlaschiha from both. Each list has up to 3 titles from the IMDb "Known for" list, sorted by year, with no Marvel Cinematic Universe films, and each description ends with "Other films and TV include ...". Bump the cache to `search-page-v36` and update the README.
