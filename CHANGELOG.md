@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:26 ET
+
+- Add 32 more big TV shows from the 1980s, 1990s and 2000s to `data/catalog.json`, for 192 entries in all: 39 MCU films, 56 other films, 40 other TV titles and 57 songs. The 1980s shows are Seinfeld, Cheers, Star Trek: The Next Generation, The Golden Girls, Miami Vice, The A-Team, MacGyver, Full House, Knight Rider and Married... with Children. The 1990s shows are Friends, The X-Files, ER, Buffy the Vampire Slayer, The Sopranos, Star Trek: Deep Space Nine, Stargate SG-1, Sex and the City, The Fresh Prince of Bel-Air and Twin Peaks. The 2000s shows are The Wire, The Office, 24, House, Desperate Housewives, Prison Break, Battlestar Galactica, Firefly, Arrested Development, The Big Bang Theory, Mad Men and Breaking Bad. Each show has IMDb, JustWatch, Wikipedia and trailer links. Bump the cache to `search-page-v45` and update the README.
+
+## 2026-12-27
+
 ### 16:20 ET
 
 - Add 26 more big films and 30 more songs to `data/catalog.json`, for 160 entries in all: 39 MCU films, 56 other films, 8 other TV titles and 57 songs. The new films are The Blues Brothers (1980), Raging Bull (1980), Airplane! (1980), The Thing (1982), Scarface (1983), Beverly Hills Cop (1984), The Karate Kid (1984), The Goonies (1985), Ferris Bueller's Day Off (1986), Platoon (1986), Predator (1987), Indiana Jones and the Last Crusade (1989), GoodFellas (1990), Home Alone (1990), Terminator 2: Judgment Day (1991), The Silence of the Lambs (1991), Reservoir Dogs (1992), Jurassic Park (1993), Schindler's List (1993), Forrest Gump (1994), The Shawshank Redemption (1994), Pulp Fiction (1994), Toy Story (1995), Titanic (1997), Saving Private Ryan (1998) and The Matrix (1999). Add 12 1980s songs and 18 1990s songs, from Tainted Love to Smooth. Each film has IMDb, JustWatch, Wikipedia and trailer links; each song has YouTube, Spotify, Apple Music and Wikipedia links. Bump the cache to `search-page-v44` and update the README.

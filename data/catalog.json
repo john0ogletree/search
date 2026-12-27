@@ -1674,6 +1674,870 @@
     ]
   },
   {
+    "id": "seinfeld",
+    "title": "Seinfeld",
+    "year": "1989",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Larry David and Jerry Seinfeld · 9 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0098904/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Seinfeld"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Seinfeld+1989+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Seinfeld+1989+trailer"
+      }
+    ]
+  },
+  {
+    "id": "cheers",
+    "title": "Cheers",
+    "year": "1982",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By James Burrows, Glen Charles and Les Charles · 11 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0083399/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Cheers"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Cheers+1982+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Cheers+1982+trailer"
+      }
+    ]
+  },
+  {
+    "id": "star-trek-the-next-generation",
+    "title": "Star Trek: The Next Generation",
+    "year": "1987",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Gene Roddenberry · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0092455/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Star+Trek%3A+The+Next+Generation"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Star+Trek%3A+The+Next+Generation+1987+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Star+Trek%3A+The+Next+Generation+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-golden-girls",
+    "title": "The Golden Girls",
+    "year": "1985",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Susan Harris · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0088526/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Golden+Girls"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Golden+Girls+1985+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Golden+Girls+1985+trailer"
+      }
+    ]
+  },
+  {
+    "id": "miami-vice",
+    "title": "Miami Vice",
+    "year": "1984",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Anthony Yerkovich · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0086759/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Miami+Vice"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Miami+Vice+1984+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Miami+Vice+1984+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-a-team",
+    "title": "The A-Team",
+    "year": "1983",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Frank Lupo and Stephen J. Cannell · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0084967/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+A-Team"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+A-Team+1983+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+A-Team+1983+trailer"
+      }
+    ]
+  },
+  {
+    "id": "macgyver",
+    "title": "MacGyver",
+    "year": "1985",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Lee David Zlotoff · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0088559/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=MacGyver"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=MacGyver+1985+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=MacGyver+1985+trailer"
+      }
+    ]
+  },
+  {
+    "id": "full-house",
+    "title": "Full House",
+    "year": "1987",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Jeff Franklin · 8 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0092359/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Full+House"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Full+House+1987+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Full+House+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "knight-rider",
+    "title": "Knight Rider",
+    "year": "1982",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Glen A. Larson · 4 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0083437/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Knight+Rider"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Knight+Rider+1982+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Knight+Rider+1982+trailer"
+      }
+    ]
+  },
+  {
+    "id": "married-with-children",
+    "title": "Married... with Children",
+    "year": "1987",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Ron Leavitt and Michael G. Moye · 11 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0092400/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Married...+with+Children"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Married...+with+Children+1987+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Married...+with+Children+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "friends",
+    "title": "Friends",
+    "year": "1994",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Crane and Marta Kauffman · 10 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0108778/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Friends"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Friends+1994+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Friends+1994+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-x-files",
+    "title": "The X-Files",
+    "year": "1993",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Chris Carter · 11 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0106179/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+X-Files"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+X-Files+1993+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+X-Files+1993+trailer"
+      }
+    ]
+  },
+  {
+    "id": "er",
+    "title": "ER",
+    "year": "1994",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Michael Crichton · 15 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0108757/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=ER"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=ER+1994+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=ER+1994+trailer"
+      }
+    ]
+  },
+  {
+    "id": "buffy-the-vampire-slayer",
+    "title": "Buffy the Vampire Slayer",
+    "year": "1997",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Joss Whedon · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0118276/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Buffy+the+Vampire+Slayer"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Buffy+the+Vampire+Slayer+1997+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Buffy+the+Vampire+Slayer+1997+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-sopranos",
+    "title": "The Sopranos",
+    "year": "1999",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Chase · 6 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0141842/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Sopranos"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Sopranos+1999+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Sopranos+1999+trailer"
+      }
+    ]
+  },
+  {
+    "id": "star-trek-deep-space-nine",
+    "title": "Star Trek: Deep Space Nine",
+    "year": "1993",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Rick Berman and Michael Piller · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0106145/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Star+Trek%3A+Deep+Space+Nine"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Star+Trek%3A+Deep+Space+Nine+1993+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Star+Trek%3A+Deep+Space+Nine+1993+trailer"
+      }
+    ]
+  },
+  {
+    "id": "stargate-sg-1",
+    "title": "Stargate SG-1",
+    "year": "1997",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Brad Wright and Jonathan Glassner · 10 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0118480/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Stargate+SG-1"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Stargate+SG-1+1997+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Stargate+SG-1+1997+trailer"
+      }
+    ]
+  },
+  {
+    "id": "sex-and-the-city",
+    "title": "Sex and the City",
+    "year": "1998",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Darren Star · 6 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0159206/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Sex+and+the+City"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sex+and+the+City+1998+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Sex+and+the+City+1998+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-fresh-prince-of-bel-air",
+    "title": "The Fresh Prince of Bel-Air",
+    "year": "1990",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Andy Borowitz and Susan Borowitz · 6 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0098800/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Fresh+Prince+of+Bel-Air"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Fresh+Prince+of+Bel-Air+1990+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Fresh+Prince+of+Bel-Air+1990+trailer"
+      }
+    ]
+  },
+  {
+    "id": "twin-peaks",
+    "title": "Twin Peaks",
+    "year": "1990",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Lynch and Mark Frost · 3 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0098936/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Twin+Peaks"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Twin+Peaks+1990+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Twin+Peaks+1990+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-wire",
+    "title": "The Wire",
+    "year": "2002",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Simon · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0306414/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Wire"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Wire+2002+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Wire+2002+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-office",
+    "title": "The Office",
+    "year": "2005",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Greg Daniels · 9 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0386676/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Office"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Office+2005+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Office+2005+trailer"
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "title": "24",
+    "year": "2001",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Joel Surnow and Robert Cochran · 9 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0285331/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=24"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=24+2001+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=24+2001+trailer"
+      }
+    ]
+  },
+  {
+    "id": "house",
+    "title": "House",
+    "year": "2004",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Shore · 8 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0412142/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=House"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=House+2004+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=House+2004+trailer"
+      }
+    ]
+  },
+  {
+    "id": "desperate-housewives",
+    "title": "Desperate Housewives",
+    "year": "2004",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Marc Cherry · 8 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0410975/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Desperate+Housewives"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Desperate+Housewives+2004+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Desperate+Housewives+2004+trailer"
+      }
+    ]
+  },
+  {
+    "id": "prison-break",
+    "title": "Prison Break",
+    "year": "2005",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Paul Scheuring · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0455275/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Prison+Break"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Prison+Break+2005+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Prison+Break+2005+trailer"
+      }
+    ]
+  },
+  {
+    "id": "battlestar-galactica",
+    "title": "Battlestar Galactica",
+    "year": "2004",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Ronald D. Moore · 4 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0407362/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Battlestar+Galactica"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Battlestar+Galactica+2004+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Battlestar+Galactica+2004+trailer"
+      }
+    ]
+  },
+  {
+    "id": "firefly",
+    "title": "Firefly",
+    "year": "2002",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Joss Whedon · 1 season",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0303461/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Firefly"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Firefly+2002+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Firefly+2002+trailer"
+      }
+    ]
+  },
+  {
+    "id": "arrested-development",
+    "title": "Arrested Development",
+    "year": "2003",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Mitchell Hurwitz · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0367279/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Arrested+Development"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Arrested+Development+2003+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Arrested+Development+2003+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-big-bang-theory",
+    "title": "The Big Bang Theory",
+    "year": "2007",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Chuck Lorre and Bill Prady · 12 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0898266/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Big+Bang+Theory"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Big+Bang+Theory+2007+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Big+Bang+Theory+2007+trailer"
+      }
+    ]
+  },
+  {
+    "id": "mad-men",
+    "title": "Mad Men",
+    "year": "2007",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Matthew Weiner · 7 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0804503/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Mad+Men"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Mad+Men+2007+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Mad+Men+2007+trailer"
+      }
+    ]
+  },
+  {
+    "id": "breaking-bad",
+    "title": "Breaking Bad",
+    "year": "2008",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Vince Gilligan · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0903747/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Breaking+Bad"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Breaking+Bad+2008+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Breaking+Bad+2008+trailer"
+      }
+    ]
+  },
+  {
     "id": "back-to-the-future",
     "title": "Back to the Future",
     "year": "1985",
