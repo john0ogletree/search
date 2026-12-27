@@ -65317,8 +65317,14 @@
   },
   "christopher-lloyd": {
     "name": "Christopher Lloyd",
-    "description": "Christopher Lloyd plays Commissioner Helgait in The Mandalorian (2019).",
-    "other": []
+    "description": "Christopher Lloyd plays Commissioner Helgait in The Mandalorian (2019). Christopher Lloyd also plays Dr. Emmett Brown in Back to the Future (1985).",
+    "other": [
+      {
+        "title": "Back to the Future",
+        "year": "1985",
+        "kind": "film"
+      }
+    ]
   },
   "ismael-cruz-cordova": {
     "name": "Ismael Cruz Cordova",
@@ -69923,6 +69929,221 @@
   "keri-behling": {
     "name": "Keri Behling",
     "description": "Keri Behling plays Prison Guard 5 (uncredited) in The Falcon and the Winter Soldier (2021).",
+    "other": []
+  },
+  "michael-j-fox": {
+    "name": "Michael J. Fox",
+    "description": "Michael J. Fox plays Marty McFly in Back to the Future (1985).",
+    "other": []
+  },
+  "lea-thompson": {
+    "name": "Lea Thompson",
+    "description": "Lea Thompson plays Lorraine Baines in Back to the Future (1985).",
+    "other": []
+  },
+  "crispin-glover": {
+    "name": "Crispin Glover",
+    "description": "Crispin Glover plays George McFly in Back to the Future (1985).",
+    "other": []
+  },
+  "tom-wilson": {
+    "name": "Tom Wilson",
+    "description": "Tom Wilson plays Biff Tannen in Back to the Future (1985).",
+    "other": []
+  },
+  "claudia-wells": {
+    "name": "Claudia Wells",
+    "description": "Claudia Wells plays Jennifer Parker in Back to the Future (1985).",
+    "other": []
+  },
+  "marc-mcclure": {
+    "name": "Marc McClure",
+    "description": "Marc McClure plays Dave McFly in Back to the Future (1985).",
+    "other": []
+  },
+  "wendie-jo-sperber": {
+    "name": "Wendie Jo Sperber",
+    "description": "Wendie Jo Sperber plays Linda McFly in Back to the Future (1985).",
+    "other": []
+  },
+  "george-dicenzo": {
+    "name": "George DiCenzo",
+    "description": "George DiCenzo plays Sam Baines in Back to the Future (1985).",
+    "other": []
+  },
+  "frances-lee-mccain": {
+    "name": "Frances Lee McCain",
+    "description": "Frances Lee McCain plays Stella Baines in Back to the Future (1985).",
+    "other": []
+  },
+  "james-tolkan": {
+    "name": "James Tolkan",
+    "description": "James Tolkan plays Mr. Strickland in Back to the Future (1985).",
+    "other": []
+  },
+  "j-j-cohen": {
+    "name": "J.J. Cohen",
+    "description": "J.J. Cohen plays Skinhead in Back to the Future (1985).",
+    "other": []
+  },
+  "casey-siemaszko": {
+    "name": "Casey Siemaszko",
+    "description": "Casey Siemaszko plays 3-D in Back to the Future (1985).",
+    "other": []
+  },
+  "billy-zane": {
+    "name": "Billy Zane",
+    "description": "Billy Zane plays Match in Back to the Future (1985).",
+    "other": []
+  },
+  "harry-waters-jr": {
+    "name": "Harry Waters Jr.",
+    "description": "Harry Waters Jr. plays Marvin Berry in Back to the Future (1985).",
+    "other": []
+  },
+  "donald-fullilove": {
+    "name": "Donald Fullilove",
+    "description": "Donald Fullilove plays Goldie Wilson in Back to the Future (1985).",
+    "other": []
+  },
+  "lisa-freeman": {
+    "name": "Lisa Freeman",
+    "description": "Lisa Freeman plays Babs in Back to the Future (1985).",
+    "other": []
+  },
+  "cristen-kauffman": {
+    "name": "Cristen Kauffman",
+    "description": "Cristen Kauffman plays Betty in Back to the Future (1985).",
+    "other": []
+  },
+  "elsa-raven": {
+    "name": "Elsa Raven",
+    "description": "Elsa Raven plays Clocktower Lady in Back to the Future (1985).",
+    "other": []
+  },
+  "will-hare": {
+    "name": "Will Hare",
+    "description": "Will Hare plays Pa Peabody in Back to the Future (1985).",
+    "other": []
+  },
+  "ivy-bethune": {
+    "name": "Ivy Bethune",
+    "description": "Ivy Bethune plays Ma Peabody in Back to the Future (1985).",
+    "other": []
+  },
+  "jason-marin": {
+    "name": "Jason Marin",
+    "description": "Jason Marin plays Sherman Peabody in Back to the Future (1985).",
+    "other": []
+  },
+  "katherine-britton": {
+    "name": "Katherine Britton",
+    "description": "Katherine Britton plays Peabody Daughter in Back to the Future (1985).",
+    "other": []
+  },
+  "jason-hervey": {
+    "name": "Jason Hervey",
+    "description": "Jason Hervey plays Milton Baines in Back to the Future (1985).",
+    "other": []
+  },
+  "maia-brewton": {
+    "name": "Maia Brewton",
+    "description": "Maia Brewton plays Sally Baines in Back to the Future (1985).",
+    "other": []
+  },
+  "courtney-gains": {
+    "name": "Courtney Gains",
+    "description": "Courtney Gains plays Dixon in Back to the Future (1985).",
+    "other": []
+  },
+  "richard-l-duran": {
+    "name": "Richard L. Duran",
+    "description": "Richard L. Duran plays Terrorist in Back to the Future (1985).",
+    "other": []
+  },
+  "jeff-o-haco": {
+    "name": "Jeff O'Haco",
+    "description": "Jeff O'Haco plays Terrorist Van Driver in Back to the Future (1985).",
+    "other": []
+  },
+  "johnny-green": {
+    "name": "Johnny Green",
+    "description": "Johnny Green plays Scooter Kid #1 in Back to the Future (1985).",
+    "other": []
+  },
+  "jamie-abbott": {
+    "name": "Jamie Abbott",
+    "description": "Jamie Abbott plays Scooter Kid #2 in Back to the Future (1985).",
+    "other": []
+  },
+  "norman-alden": {
+    "name": "Norman Alden",
+    "description": "Norman Alden plays Lou in Back to the Future (1985).",
+    "other": []
+  },
+  "read-morgan": {
+    "name": "Read Morgan",
+    "description": "Read Morgan plays Cop in Back to the Future (1985).",
+    "other": []
+  },
+  "sachi-parker": {
+    "name": "Sachi Parker",
+    "description": "Sachi Parker plays Bystander #1 in Back to the Future (1985).",
+    "other": []
+  },
+  "robert-krantz": {
+    "name": "Robert Krantz",
+    "description": "Robert Krantz plays Bystander #2 in Back to the Future (1985).",
+    "other": []
+  },
+  "gary-riley": {
+    "name": "Gary Riley",
+    "description": "Gary Riley plays Guy #1 in Back to the Future (1985).",
+    "other": []
+  },
+  "karen-petrasek": {
+    "name": "Karen Petrasek",
+    "description": "Karen Petrasek plays Girl #1 in Back to the Future (1985).",
+    "other": []
+  },
+  "george-buck-flower": {
+    "name": "George 'Buck' Flower",
+    "description": "George 'Buck' Flower plays Bum in Back to the Future (1985).",
+    "other": []
+  },
+  "tommy-thomas": {
+    "name": "Tommy Thomas",
+    "description": "Tommy Thomas plays Starlighter in Back to the Future (1985).",
+    "other": []
+  },
+  "granville-danny-young": {
+    "name": "Granville 'Danny' Young",
+    "description": "Granville 'Danny' Young plays Starlighter in Back to the Future (1985).",
+    "other": []
+  },
+  "david-harold-brown": {
+    "name": "David Harold Brown",
+    "description": "David Harold Brown plays Starlighter in Back to the Future (1985).",
+    "other": []
+  },
+  "lloyd-l-tolbert": {
+    "name": "Lloyd L. Tolbert",
+    "description": "Lloyd L. Tolbert plays Starlighter in Back to the Future (1985).",
+    "other": []
+  },
+  "paul-hanson": {
+    "name": "Paul Hanson",
+    "description": "Paul Hanson plays Pinhead in Back to the Future (1985).",
+    "other": []
+  },
+  "lee-brownfield": {
+    "name": "Lee Brownfield",
+    "description": "Lee Brownfield plays Pinhead in Back to the Future (1985).",
+    "other": []
+  },
+  "robert-delapp": {
+    "name": "Robert DeLapp",
+    "description": "Robert DeLapp plays Pinhead in Back to the Future (1985).",
     "other": []
   }
 }

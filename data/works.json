@@ -18283,5 +18283,192 @@
         "role": "Prison Guard 5 (uncredited)"
       }
     ]
+  },
+  {
+    "id": "back-to-the-future",
+    "title": "Back to the Future",
+    "year": "1985",
+    "kind": "film",
+    "director": "Robert Zemeckis",
+    "runtime": "1h 56m",
+    "description": "A teenager, Marty McFly, is sent back in time from 1985 to 1955 in a time machine built from a DeLorean car. He must make sure his parents fall in love and find a way back to his own time.",
+    "cast": [
+      {
+        "id": "michael-j-fox",
+        "role": "Marty McFly"
+      },
+      {
+        "id": "christopher-lloyd",
+        "role": "Dr. Emmett Brown"
+      },
+      {
+        "id": "lea-thompson",
+        "role": "Lorraine Baines"
+      },
+      {
+        "id": "crispin-glover",
+        "role": "George McFly"
+      },
+      {
+        "id": "tom-wilson",
+        "role": "Biff Tannen"
+      },
+      {
+        "id": "claudia-wells",
+        "role": "Jennifer Parker"
+      },
+      {
+        "id": "marc-mcclure",
+        "role": "Dave McFly"
+      },
+      {
+        "id": "wendie-jo-sperber",
+        "role": "Linda McFly"
+      },
+      {
+        "id": "george-dicenzo",
+        "role": "Sam Baines"
+      },
+      {
+        "id": "frances-lee-mccain",
+        "role": "Stella Baines"
+      },
+      {
+        "id": "james-tolkan",
+        "role": "Mr. Strickland"
+      },
+      {
+        "id": "j-j-cohen",
+        "role": "Skinhead"
+      },
+      {
+        "id": "casey-siemaszko",
+        "role": "3-D"
+      },
+      {
+        "id": "billy-zane",
+        "role": "Match"
+      },
+      {
+        "id": "harry-waters-jr",
+        "role": "Marvin Berry"
+      },
+      {
+        "id": "donald-fullilove",
+        "role": "Goldie Wilson"
+      },
+      {
+        "id": "lisa-freeman",
+        "role": "Babs"
+      },
+      {
+        "id": "cristen-kauffman",
+        "role": "Betty"
+      },
+      {
+        "id": "elsa-raven",
+        "role": "Clocktower Lady"
+      },
+      {
+        "id": "will-hare",
+        "role": "Pa Peabody"
+      },
+      {
+        "id": "ivy-bethune",
+        "role": "Ma Peabody"
+      },
+      {
+        "id": "jason-marin",
+        "role": "Sherman Peabody"
+      },
+      {
+        "id": "katherine-britton",
+        "role": "Peabody Daughter"
+      },
+      {
+        "id": "jason-hervey",
+        "role": "Milton Baines"
+      },
+      {
+        "id": "maia-brewton",
+        "role": "Sally Baines"
+      },
+      {
+        "id": "courtney-gains",
+        "role": "Dixon"
+      },
+      {
+        "id": "richard-l-duran",
+        "role": "Terrorist"
+      },
+      {
+        "id": "jeff-o-haco",
+        "role": "Terrorist Van Driver"
+      },
+      {
+        "id": "johnny-green",
+        "role": "Scooter Kid #1"
+      },
+      {
+        "id": "jamie-abbott",
+        "role": "Scooter Kid #2"
+      },
+      {
+        "id": "norman-alden",
+        "role": "Lou"
+      },
+      {
+        "id": "read-morgan",
+        "role": "Cop"
+      },
+      {
+        "id": "sachi-parker",
+        "role": "Bystander #1"
+      },
+      {
+        "id": "robert-krantz",
+        "role": "Bystander #2"
+      },
+      {
+        "id": "gary-riley",
+        "role": "Guy #1"
+      },
+      {
+        "id": "karen-petrasek",
+        "role": "Girl #1"
+      },
+      {
+        "id": "george-buck-flower",
+        "role": "Bum"
+      },
+      {
+        "id": "tommy-thomas",
+        "role": "Starlighter"
+      },
+      {
+        "id": "granville-danny-young",
+        "role": "Starlighter"
+      },
+      {
+        "id": "david-harold-brown",
+        "role": "Starlighter"
+      },
+      {
+        "id": "lloyd-l-tolbert",
+        "role": "Starlighter"
+      },
+      {
+        "id": "paul-hanson",
+        "role": "Pinhead"
+      },
+      {
+        "id": "lee-brownfield",
+        "role": "Pinhead"
+      },
+      {
+        "id": "robert-delapp",
+        "role": "Pinhead"
+      }
+    ]
   }
 ]

@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 15:26 ET
+
+- Add the Back to the Future (1985) other work page from the IMDb cast list: director Robert Zemeckis, runtime 1h 56m, its description and its 44 cast members in credits order with roles. Add 43 new people to `data/cast.json`, add Back to the Future to the other films and TV and description of Christopher Lloyd, add the title to `data/work-cast-search.json`, bump the cache to `search-page-v38` and update the README.
+
+## 2026-12-27
+
 ### 13:29 ET
 
 - Add "Other films and TV" lists and descriptions to 1,127 more cast members from Game of Thrones and Stranger Things: 662 from Game of Thrones and 465 from Stranger Things. Each list has up to 3 titles from the person's IMDb credits, sorted by year, plus the show itself, with no Marvel Cinematic Universe films, and each description ends with "Other films and TV include ...". The titles come from the IMDb datasets and from IMDb name pages where they were available. 247 cast members with no other film or TV credits keep an empty list. Bump the cache to `search-page-v37` and update the README.
