@@ -1,11 +1,11 @@
-// Keeps the search page, the film page, the cast page, the film list, the cast list and the shared files in
+// Keeps the search page, the film page, the cast page, the other work page, the film list, the cast list, the other work list and the shared files in
 // the browser, so the site opens with no network. The network answers first
 // when there is one, and a changed file shows on the next visit.
 
-const CACHE = 'search-page-v21';
+const CACHE = 'search-page-v22';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
-const FILES = ['./', './index.html', './search.js', './film.html', './film.js', './person.html', './person.js', './data/mcu.json', './data/cast.json'];
+const FILES = ['./', './index.html', './search.js', './film.html', './film.js', './person.html', './person.js', './work.html', './work.js', './data/mcu.json', './data/cast.json', './data/works.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {

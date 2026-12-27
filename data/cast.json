@@ -699,7 +699,7 @@
   },
   "florence-pugh": {
     "name": "Florence Pugh",
-    "description": "Florence Pugh plays Yelena Belova, in the Marvel Cinematic Universe. Other films and TV include Little Women, Midsommar and Don't Worry Darling.",
+    "description": "Florence Pugh plays Yelena Belova in the Marvel Cinematic Universe, and Jean Tatlock in Oppenheimer. Other films and TV include Little Women, Midsommar and Don't Worry Darling.",
     "other": [
       {
         "title": "Little Women",
@@ -714,6 +714,11 @@
       {
         "title": "Don't Worry Darling",
         "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Oppenheimer",
+        "year": "2023",
         "kind": "film"
       }
     ]
@@ -1828,7 +1833,7 @@
   },
   "robert-downey-jr": {
     "name": "Robert Downey Jr.",
-    "description": "Robert Downey Jr. plays Tony Stark, also known as Iron Man, in the Marvel Cinematic Universe. Other films and TV include Sherlock Holmes, Oppenheimer, Zodiac and Chaplin.",
+    "description": "Robert Downey Jr. plays Tony Stark, also known as Iron Man, in the Marvel Cinematic Universe, and Lewis Strauss in Oppenheimer. Other films and TV include Sherlock Holmes, Zodiac and Chaplin.",
     "other": [
       {
         "title": "Sherlock Holmes",
@@ -2496,6 +2501,526 @@
         "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
         "year": "2003",
         "kind": "film"
+      }
+    ]
+  },
+  "cillian-murphy": {
+    "name": "Cillian Murphy",
+    "description": "Cillian Murphy plays J. Robert Oppenheimer in Oppenheimer (2023). Other films and TV include Peaky Blinders, 28 Days Later and Inception.",
+    "other": [
+      {
+        "title": "Peaky Blinders",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "28 Days Later",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Inception",
+        "year": "2010",
+        "kind": "film"
+      }
+    ]
+  },
+  "emily-blunt": {
+    "name": "Emily Blunt",
+    "description": "Emily Blunt plays Kitty Oppenheimer in Oppenheimer (2023). Other films and TV include The Devil Wears Prada, Sicario and A Quiet Place.",
+    "other": [
+      {
+        "title": "The Devil Wears Prada",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Sicario",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "A Quiet Place",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
+  },
+  "matt-damon": {
+    "name": "Matt Damon",
+    "description": "Matt Damon plays Leslie Groves in Oppenheimer (2023). Other films and TV include Good Will Hunting, The Bourne Identity and The Martian.",
+    "other": [
+      {
+        "title": "Good Will Hunting",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "The Bourne Identity",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "josh-hartnett": {
+    "name": "Josh Hartnett",
+    "description": "Josh Hartnett plays Ernest Lawrence in Oppenheimer (2023). Other films and TV include The Virgin Suicides, Pearl Harbor and Black Hawk Down.",
+    "other": [
+      {
+        "title": "The Virgin Suicides",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Pearl Harbor",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Black Hawk Down",
+        "year": "2001",
+        "kind": "film"
+      }
+    ]
+  },
+  "benny-safdie": {
+    "name": "Benny Safdie",
+    "description": "Benny Safdie plays Edward Teller in Oppenheimer (2023). Other films and TV include Good Time, Uncut Gems and The Curse.",
+    "other": [
+      {
+        "title": "Good Time",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Uncut Gems",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "The Curse",
+        "year": "2023",
+        "kind": "TV"
+      }
+    ]
+  },
+  "jason-clarke": {
+    "name": "Jason Clarke",
+    "description": "Jason Clarke plays Roger Robb in Oppenheimer (2023). Other films and TV include Zero Dark Thirty, The Great Gatsby and Dawn of the Planet of the Apes.",
+    "other": [
+      {
+        "title": "Zero Dark Thirty",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "The Great Gatsby",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Dawn of the Planet of the Apes",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "kenneth-branagh": {
+    "name": "Kenneth Branagh",
+    "description": "Kenneth Branagh plays Niels Bohr in Oppenheimer (2023). Other films and TV include Hamlet, Murder on the Orient Express and Belfast.",
+    "other": [
+      {
+        "title": "Hamlet",
+        "year": "1996",
+        "kind": "film"
+      },
+      {
+        "title": "Murder on the Orient Express",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Belfast",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "rami-malek": {
+    "name": "Rami Malek",
+    "description": "Rami Malek plays David Hill in Oppenheimer (2023). Other films and TV include Mr. Robot, Bohemian Rhapsody and No Time to Die.",
+    "other": [
+      {
+        "title": "Mr. Robot",
+        "year": "2015",
+        "kind": "TV"
+      },
+      {
+        "title": "Bohemian Rhapsody",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "No Time to Die",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "gary-oldman": {
+    "name": "Gary Oldman",
+    "description": "Gary Oldman plays Harry S. Truman in Oppenheimer (2023). Other films and TV include The Dark Knight, Darkest Hour and Slow Horses.",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Darkest Hour",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Slow Horses",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "tom-conti": {
+    "name": "Tom Conti",
+    "description": "Tom Conti plays Albert Einstein in Oppenheimer (2023). Other films and TV include Reuben, Reuben, Shirley Valentine and The Dark Knight Rises.",
+    "other": [
+      {
+        "title": "Reuben, Reuben",
+        "year": "1983",
+        "kind": "film"
+      },
+      {
+        "title": "Shirley Valentine",
+        "year": "1989",
+        "kind": "film"
+      },
+      {
+        "title": "The Dark Knight Rises",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "jack-quaid": {
+    "name": "Jack Quaid",
+    "description": "Jack Quaid plays Richard Feynman in Oppenheimer (2023). Other films and TV include The Hunger Games, The Boys and Star Trek: Lower Decks.",
+    "other": [
+      {
+        "title": "The Hunger Games",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "The Boys",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "Star Trek: Lower Decks",
+        "year": "2020",
+        "kind": "TV"
+      }
+    ]
+  },
+  "matthew-modine": {
+    "name": "Matthew Modine",
+    "description": "Matthew Modine plays Vannevar Bush in Oppenheimer (2023). Other films and TV include Full Metal Jacket, Married to the Mob and Stranger Things.",
+    "other": [
+      {
+        "title": "Full Metal Jacket",
+        "year": "1987",
+        "kind": "film"
+      },
+      {
+        "title": "Married to the Mob",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
+  },
+  "david-krumholtz": {
+    "name": "David Krumholtz",
+    "description": "David Krumholtz plays Isidor Isaac Rabi in Oppenheimer (2023). Other films and TV include The Santa Clause, Harold & Kumar Go to White Castle and Numb3rs.",
+    "other": [
+      {
+        "title": "The Santa Clause",
+        "year": "1994",
+        "kind": "film"
+      },
+      {
+        "title": "Harold & Kumar Go to White Castle",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Numb3rs",
+        "year": "2005",
+        "kind": "TV"
+      }
+    ]
+  },
+  "dylan-arnold": {
+    "name": "Dylan Arnold",
+    "description": "Dylan Arnold plays Frank Oppenheimer in Oppenheimer (2023). Other films and TV include Nashville, Mudbound and You.",
+    "other": [
+      {
+        "title": "Nashville",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "Mudbound",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "You",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "olivia-thirlby": {
+    "name": "Olivia Thirlby",
+    "description": "Olivia Thirlby plays Lilli Hornig in Oppenheimer (2023). Other films and TV include Juno, The Wackness and Dredd.",
+    "other": [
+      {
+        "title": "Juno",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "The Wackness",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Dredd",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "david-dastmalchian": {
+    "name": "David Dastmalchian",
+    "description": "David Dastmalchian plays William Borden in Oppenheimer (2023). Other films and TV include The Dark Knight, Ant-Man and Dune.",
+    "other": [
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Ant-Man",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Dune",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "james-remar": {
+    "name": "James Remar",
+    "description": "James Remar plays Henry Stimson in Oppenheimer (2023). Other films and TV include The Warriors, Sex and the City and Django Unchained.",
+    "other": [
+      {
+        "title": "The Warriors",
+        "year": "1979",
+        "kind": "film"
+      },
+      {
+        "title": "Sex and the City",
+        "year": "1998",
+        "kind": "TV"
+      },
+      {
+        "title": "Django Unchained",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "gustaf-skarsgard": {
+    "name": "Gustaf Skarsgård",
+    "description": "Gustaf Skarsgård plays Hans Bethe in Oppenheimer (2023). Other films and TV include Vikings and Westworld.",
+    "other": [
+      {
+        "title": "Vikings",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "Westworld",
+        "year": "2020",
+        "kind": "TV"
+      }
+    ]
+  },
+  "alex-wolff": {
+    "name": "Alex Wolff",
+    "description": "Alex Wolff plays Luis Alvarez in Oppenheimer (2023). Other films and TV include Patriots Day, Hereditary and Pig.",
+    "other": [
+      {
+        "title": "Patriots Day",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Hereditary",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Pig",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "matthias-schweighofer": {
+    "name": "Matthias Schweighöfer",
+    "description": "Matthias Schweighöfer plays Werner Heisenberg in Oppenheimer (2023). Other films and TV include The Red Baron, Army of the Dead and Army of Thieves.",
+    "other": [
+      {
+        "title": "The Red Baron",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Army of the Dead",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Army of Thieves",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "alden-ehrenreich": {
+    "name": "Alden Ehrenreich",
+    "description": "Alden Ehrenreich plays Senate Aide in Oppenheimer (2023). Other films and TV include Hail, Caesar!, Solo: A Star Wars Story and Cocaine Bear.",
+    "other": [
+      {
+        "title": "Hail, Caesar!",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Solo: A Star Wars Story",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Cocaine Bear",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "michael-angarano": {
+    "name": "Michael Angarano",
+    "description": "Michael Angarano plays Robert Serber in Oppenheimer (2023). Other films and TV include Almost Famous, Sky High and This Is Us.",
+    "other": [
+      {
+        "title": "Almost Famous",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "Sky High",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "This Is Us",
+        "year": "2017",
+        "kind": "TV"
+      }
+    ]
+  },
+  "devon-bostick": {
+    "name": "Devon Bostick",
+    "description": "Devon Bostick plays Seth Neddermeyer in Oppenheimer (2023). Other films and TV include Diary of a Wimpy Kid, The 100 and Words on Bathroom Walls.",
+    "other": [
+      {
+        "title": "Diary of a Wimpy Kid",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "The 100",
+        "year": "2014",
+        "kind": "TV"
+      },
+      {
+        "title": "Words on Bathroom Walls",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
+  },
+  "james-darcy": {
+    "name": "James D'Arcy",
+    "description": "James D'Arcy plays Patrick Blackett in Oppenheimer (2023). Other films and TV include Master and Commander, Agent Carter and Dunkirk.",
+    "other": [
+      {
+        "title": "Master and Commander",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Agent Carter",
+        "year": "2015",
+        "kind": "TV"
+      },
+      {
+        "title": "Dunkirk",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
+  },
+  "tony-goldwyn": {
+    "name": "Tony Goldwyn",
+    "description": "Tony Goldwyn plays Gordon Gray in Oppenheimer (2023). Other films and TV include Ghost, The Last Samurai and Scandal.",
+    "other": [
+      {
+        "title": "Ghost",
+        "year": "1990",
+        "kind": "film"
+      },
+      {
+        "title": "The Last Samurai",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Scandal",
+        "year": "2012",
+        "kind": "TV"
       }
     ]
   }

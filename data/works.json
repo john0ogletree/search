@@ -1,0 +1,121 @@
+[
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "year": "2023",
+    "kind": "film",
+    "director": "Christopher Nolan",
+    "runtime": "3h",
+    "description": "In World War II, the physicist J. Robert Oppenheimer leads the secret Manhattan Project to build the first atomic bomb. After the war, a Senate hearing looks into his past ties to communism.",
+    "cast": [
+      {
+        "id": "cillian-murphy",
+        "role": "J. Robert Oppenheimer"
+      },
+      {
+        "id": "emily-blunt",
+        "role": "Kitty Oppenheimer"
+      },
+      {
+        "id": "matt-damon",
+        "role": "Leslie Groves"
+      },
+      {
+        "id": "robert-downey-jr",
+        "role": "Lewis Strauss"
+      },
+      {
+        "id": "florence-pugh",
+        "role": "Jean Tatlock"
+      },
+      {
+        "id": "josh-hartnett",
+        "role": "Ernest Lawrence"
+      },
+      {
+        "id": "benny-safdie",
+        "role": "Edward Teller"
+      },
+      {
+        "id": "jason-clarke",
+        "role": "Roger Robb"
+      },
+      {
+        "id": "kenneth-branagh",
+        "role": "Niels Bohr"
+      },
+      {
+        "id": "rami-malek",
+        "role": "David Hill"
+      },
+      {
+        "id": "gary-oldman",
+        "role": "Harry S. Truman"
+      },
+      {
+        "id": "tom-conti",
+        "role": "Albert Einstein"
+      },
+      {
+        "id": "jack-quaid",
+        "role": "Richard Feynman"
+      },
+      {
+        "id": "matthew-modine",
+        "role": "Vannevar Bush"
+      },
+      {
+        "id": "david-krumholtz",
+        "role": "Isidor Isaac Rabi"
+      },
+      {
+        "id": "dylan-arnold",
+        "role": "Frank Oppenheimer"
+      },
+      {
+        "id": "olivia-thirlby",
+        "role": "Lilli Hornig"
+      },
+      {
+        "id": "david-dastmalchian",
+        "role": "William Borden"
+      },
+      {
+        "id": "james-remar",
+        "role": "Henry Stimson"
+      },
+      {
+        "id": "gustaf-skarsgard",
+        "role": "Hans Bethe"
+      },
+      {
+        "id": "alex-wolff",
+        "role": "Luis Alvarez"
+      },
+      {
+        "id": "matthias-schweighofer",
+        "role": "Werner Heisenberg"
+      },
+      {
+        "id": "alden-ehrenreich",
+        "role": "Senate Aide"
+      },
+      {
+        "id": "michael-angarano",
+        "role": "Robert Serber"
+      },
+      {
+        "id": "devon-bostick",
+        "role": "Seth Neddermeyer"
+      },
+      {
+        "id": "james-darcy",
+        "role": "Patrick Blackett"
+      },
+      {
+        "id": "tony-goldwyn",
+        "role": "Gordon Gray"
+      }
+    ]
+  }
+]

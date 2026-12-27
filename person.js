@@ -12,6 +12,8 @@
   var descEl = document.getElementById('personDesc');
   var mcuSection = document.getElementById('personMcuSection');
   var mcuList = document.getElementById('personMcu');
+  var worksSection = document.getElementById('personWorksSection');
+  var worksList = document.getElementById('personWorks');
   var otherSection = document.getElementById('personOtherSection');
   var otherList = document.getElementById('personOther');
 
@@ -40,7 +42,7 @@
     return label;
   }
 
-  function showPerson(cast, films, key) {
+  function showPerson(cast, films, works, key) {
     var person = cast && cast[key];
     if (!person) {
       showError('This person is not in the cast list.');
@@ -51,6 +53,36 @@
     nameEl.textContent = name;
     descEl.textContent = String(person.description || '');
     descEl.hidden = !person.description;
+
+    // Pages in data/works.json, by id and by title, so a listed other film
+    // or TV title links to its page when the site has one.
+    var workById = {};
+    var workByTitle = {};
+    works.forEach(function (work) {
+      workById[String(work.id || '')] = work;
+      workByTitle[slug(String(work.title || ''))] = work;
+    });
+
+    worksList.textContent = '';
+    var withPage = works.filter(function (work) {
+      return Array.isArray(work.cast) && work.cast.some(function (credit) {
+        return credit && credit.id === key;
+      });
+    });
+    withPage.forEach(function (work) {
+      var item = document.createElement('li');
+      item.className = 'person-item';
+      var link = document.createElement('a');
+      link.href = './work.html#' + encodeURIComponent(String(work.id || ''));
+      link.textContent = String(work.title || '');
+      item.appendChild(link);
+      var year = document.createElement('span');
+      year.className = 'person-item-year';
+      year.textContent = ' (' + String(work.year || '') + ' · ' + String(work.kind || 'film') + ')';
+      item.appendChild(year);
+      worksList.appendChild(item);
+    });
+    worksSection.hidden = withPage.length === 0;
 
     mcuList.textContent = '';
     var mcu = films.filter(function (film) {
@@ -73,17 +105,22 @@
     mcuSection.hidden = mcu.length === 0;
 
     otherList.textContent = '';
-    var works = Array.isArray(person.other) ? person.other : [];
-    works.forEach(function (work) {
+    var list = Array.isArray(person.other) ? person.other : [];
+    list.forEach(function (work) {
       var item = document.createElement('li');
       item.className = 'person-item';
-      var title = document.createElement('span');
-      title.className = 'person-work';
+      var page = workByTitle[slug(String(work.title || ''))];
+      var title = document.createElement(page ? 'a' : 'span');
+      if (page) {
+        title.href = './work.html#' + encodeURIComponent(String(page.id || ''));
+      } else {
+        title.className = 'person-work';
+      }
       title.textContent = workLabel(work);
       item.appendChild(title);
       otherList.appendChild(item);
     });
-    otherSection.hidden = works.length === 0;
+    otherSection.hidden = list.length === 0;
 
     error.hidden = true;
     body.hidden = false;
@@ -102,7 +139,10 @@
     var filmsPromise = fetch('./data/mcu.json', { cache: 'no-cache' })
       .then(function (response) { return response.ok ? response.json() : []; })
       .catch(function () { return []; });
-    Promise.all([castPromise, filmsPromise])
+    var worksPromise = fetch('./data/works.json', { cache: 'no-cache' })
+      .then(function (response) { return response.ok ? response.json() : []; })
+      .catch(function () { return []; });
+    Promise.all([castPromise, filmsPromise, worksPromise])
       .then(function (results) {
         var now = '';
         try {
@@ -110,7 +150,8 @@
         } catch (err) {}
         if (now !== key) return;
         var films = Array.isArray(results[1]) ? results[1].slice() : [];
-        showPerson(results[0], films, key);
+        var works = Array.isArray(results[2]) ? results[2] : [];
+        showPerson(results[0], films, works, key);
       })
       .catch(function () {
         body.hidden = true;

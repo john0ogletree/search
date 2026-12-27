@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:45 ET
+
+- Add an other work page: `work.html` and `work.js` show a film or TV title outside the MCU lineup from `data/works.json`, with its year, director, runtime, description and cast with roles. The first title is Oppenheimer (2023), which links from the film list entries that name it on cast member pages (Robert Downey Jr. and Florence Pugh). Add 25 new people to `data/cast.json` for the Oppenheimer cast, add Oppenheimer to Florence Pugh's other work, add a "Other pages on this site" list to `person.html`, add the `.film-cast-role` rule to `kernel.css`, keep the new page and list in the offline cache, bump the cache to `search-page-v22` and update the README.
+
+## 2026-12-27
+
 ### 17:10 ET
 
 - Add a description page for each cast member: `person.html` and `person.js` show the person's name and description from `data/cast.json`, the MCU films that list them and their other films and TV. Each name in a film's cast list now links to its cast member page. Add descriptions for all 120 people in `data/cast.json`, add `.person-*` styles to `kernel.css`, keep the new page in the offline cache, bump the cache to `search-page-v21` and update the README.
