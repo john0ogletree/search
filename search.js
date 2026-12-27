@@ -49,6 +49,8 @@
       year: year,
       category: category,
       meta: meta,
+      kind: String(entry.kind || '').toLowerCase(),
+      image: String(entry.image || ''),
       order: typeof entry.order === 'number' ? entry.order : null,
       links: Array.isArray(entry.links) ? entry.links : [],
       lowerTitle: title.toLowerCase(),
@@ -104,6 +106,17 @@
     var item = hit.item;
     var card = document.createElement('li');
     card.className = 'search-result-card';
+    if (item.kind) card.setAttribute('data-kind', item.kind);
+
+    if (item.image) {
+      var poster = document.createElement('img');
+      poster.className = 'search-result-poster';
+      poster.src = './' + item.image;
+      poster.alt = '';
+      poster.loading = 'lazy';
+      poster.decoding = 'async';
+      card.appendChild(poster);
+    }
 
     var site = document.createElement('span');
     site.className = 'search-result-site';

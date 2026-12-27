@@ -7,6 +7,7 @@
     "category": "MCU film",
     "order": 1,
     "meta": "Phase One · The Infinity Saga · Directed by Jon Favreau",
+    "image": "posters/iron-man.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -34,6 +35,7 @@
     "category": "MCU film",
     "order": 2,
     "meta": "Phase One · The Infinity Saga · Directed by Louis Leterrier",
+    "image": "posters/the-incredible-hulk.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -61,6 +63,7 @@
     "category": "MCU film",
     "order": 3,
     "meta": "Phase One · The Infinity Saga · Directed by Jon Favreau",
+    "image": "posters/iron-man-2.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -88,6 +91,7 @@
     "category": "MCU film",
     "order": 4,
     "meta": "Phase One · The Infinity Saga · Directed by Kenneth Branagh",
+    "image": "posters/thor.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -115,6 +119,7 @@
     "category": "MCU film",
     "order": 5,
     "meta": "Phase One · The Infinity Saga · Directed by Joe Johnston",
+    "image": "posters/captain-america-the-first-avenger.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -142,6 +147,7 @@
     "category": "MCU film",
     "order": 6,
     "meta": "Phase One · The Infinity Saga · Directed by Joss Whedon",
+    "image": "posters/the-avengers.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -169,6 +175,7 @@
     "category": "MCU film",
     "order": 7,
     "meta": "Phase Two · The Infinity Saga · Directed by Shane Black",
+    "image": "posters/iron-man-3.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -196,6 +203,7 @@
     "category": "MCU film",
     "order": 8,
     "meta": "Phase Two · The Infinity Saga · Directed by Alan Taylor",
+    "image": "posters/thor-the-dark-world.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -223,6 +231,7 @@
     "category": "MCU film",
     "order": 9,
     "meta": "Phase Two · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "image": "posters/captain-america-the-winter-soldier.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -250,6 +259,7 @@
     "category": "MCU film",
     "order": 10,
     "meta": "Phase Two · The Infinity Saga · Directed by James Gunn",
+    "image": "posters/guardians-of-the-galaxy.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -277,6 +287,7 @@
     "category": "MCU film",
     "order": 11,
     "meta": "Phase Two · The Infinity Saga · Directed by Joss Whedon",
+    "image": "posters/avengers-age-of-ultron.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -304,6 +315,7 @@
     "category": "MCU film",
     "order": 12,
     "meta": "Phase Two · The Infinity Saga · Directed by Peyton Reed",
+    "image": "posters/ant-man.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -331,6 +343,7 @@
     "category": "MCU film",
     "order": 13,
     "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "image": "posters/captain-america-civil-war.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -358,6 +371,7 @@
     "category": "MCU film",
     "order": 14,
     "meta": "Phase Three · The Infinity Saga · Directed by Scott Derrickson",
+    "image": "posters/doctor-strange.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -385,6 +399,7 @@
     "category": "MCU film",
     "order": 15,
     "meta": "Phase Three · The Infinity Saga · Directed by James Gunn",
+    "image": "posters/guardians-of-the-galaxy-vol-2.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -412,6 +427,7 @@
     "category": "MCU film",
     "order": 16,
     "meta": "Phase Three · The Infinity Saga · Directed by Jon Watts",
+    "image": "posters/spider-man-homecoming.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -439,6 +455,7 @@
     "category": "MCU film",
     "order": 17,
     "meta": "Phase Three · The Infinity Saga · Directed by Taika Waititi",
+    "image": "posters/thor-ragnarok.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -466,6 +483,7 @@
     "category": "MCU film",
     "order": 18,
     "meta": "Phase Three · The Infinity Saga · Directed by Ryan Coogler",
+    "image": "posters/black-panther.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -493,6 +511,7 @@
     "category": "MCU film",
     "order": 19,
     "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "image": "posters/avengers-infinity-war.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -520,6 +539,7 @@
     "category": "MCU film",
     "order": 20,
     "meta": "Phase Three · The Infinity Saga · Directed by Peyton Reed",
+    "image": "posters/ant-man-and-the-wasp.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -547,6 +567,7 @@
     "category": "MCU film",
     "order": 21,
     "meta": "Phase Three · The Infinity Saga · Directed by Anna Boden and Ryan Fleck",
+    "image": "posters/captain-marvel.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -574,6 +595,7 @@
     "category": "MCU film",
     "order": 22,
     "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "image": "posters/avengers-endgame.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -601,6 +623,7 @@
     "category": "MCU film",
     "order": 23,
     "meta": "Phase Three · The Infinity Saga · Directed by Jon Watts",
+    "image": "posters/spider-man-far-from-home.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -628,6 +651,7 @@
     "category": "MCU film",
     "order": 24,
     "meta": "Phase Four · The Multiverse Saga · Directed by Cate Shortland",
+    "image": "posters/black-widow.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -655,6 +679,7 @@
     "category": "MCU film",
     "order": 25,
     "meta": "Phase Four · The Multiverse Saga · Directed by Destin Daniel Cretton",
+    "image": "posters/shang-chi-and-the-legend-of-the-ten-rings.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -682,6 +707,7 @@
     "category": "MCU film",
     "order": 26,
     "meta": "Phase Four · The Multiverse Saga · Directed by Chloé Zhao",
+    "image": "posters/eternals.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -709,6 +735,7 @@
     "category": "MCU film",
     "order": 27,
     "meta": "Phase Four · The Multiverse Saga · Directed by Jon Watts",
+    "image": "posters/spider-man-no-way-home.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -736,6 +763,7 @@
     "category": "MCU film",
     "order": 28,
     "meta": "Phase Four · The Multiverse Saga · Directed by Sam Raimi",
+    "image": "posters/doctor-strange-in-the-multiverse-of-madness.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -763,6 +791,7 @@
     "category": "MCU film",
     "order": 29,
     "meta": "Phase Four · The Multiverse Saga · Directed by Taika Waititi",
+    "image": "posters/thor-love-and-thunder.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -790,6 +819,7 @@
     "category": "MCU film",
     "order": 30,
     "meta": "Phase Four · The Multiverse Saga · Directed by Ryan Coogler",
+    "image": "posters/black-panther-wakanda-forever.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -817,6 +847,7 @@
     "category": "MCU film",
     "order": 31,
     "meta": "Phase Five · The Multiverse Saga · Directed by Peyton Reed",
+    "image": "posters/ant-man-and-the-wasp-quantumania.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -844,6 +875,7 @@
     "category": "MCU film",
     "order": 32,
     "meta": "Phase Five · The Multiverse Saga · Directed by James Gunn",
+    "image": "posters/guardians-of-the-galaxy-vol-3.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -871,6 +903,7 @@
     "category": "MCU film",
     "order": 33,
     "meta": "Phase Five · The Multiverse Saga · Directed by Nia DaCosta",
+    "image": "posters/the-marvels.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -898,6 +931,7 @@
     "category": "MCU film",
     "order": 34,
     "meta": "Phase Five · The Multiverse Saga · Directed by Shawn Levy",
+    "image": "posters/deadpool-wolverine.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -925,6 +959,7 @@
     "category": "MCU film",
     "order": 35,
     "meta": "Phase Five · The Multiverse Saga · Directed by Julius Onah",
+    "image": "posters/captain-america-brave-new-world.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -952,6 +987,7 @@
     "category": "MCU film",
     "order": 36,
     "meta": "Phase Five · The Multiverse Saga · Directed by Jake Schreier",
+    "image": "posters/thunderbolts.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -979,6 +1015,7 @@
     "category": "MCU film",
     "order": 37,
     "meta": "Phase Six · The Multiverse Saga · Directed by Matt Shakman",
+    "image": "posters/the-fantastic-four-first-steps.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1006,6 +1043,7 @@
     "category": "MCU film",
     "order": 38,
     "meta": "Phase Six · The Multiverse Saga · Directed by Destin Daniel Cretton",
+    "image": "posters/spider-man-brand-new-day.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1033,6 +1071,7 @@
     "category": "MCU film",
     "order": 39,
     "meta": "Phase Six · The Multiverse Saga · Directed by Anthony and Joe Russo",
+    "image": "posters/avengers-doomsday.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1060,6 +1099,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Christopher Nolan · 3h",
+    "image": "posters/oppenheimer.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1087,6 +1127,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Guy Ritchie · 2h 8m",
+    "image": "posters/sherlock-holmes.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1114,6 +1155,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Peter Jackson · 2h 58m",
+    "image": "posters/fellowship-of-the-ring.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1141,6 +1183,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Peter Jackson · 2h 59m",
+    "image": "posters/two-towers.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1168,6 +1211,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Peter Jackson · 3h 21m",
+    "image": "posters/return-of-the-king.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1195,6 +1239,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By The Duffer Brothers · 5 seasons",
+    "image": "posters/stranger-things.png",
     "links": [
       {
         "name": "IMDb",
@@ -1222,6 +1267,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Ridley Scott · 2h 24m",
+    "image": "posters/the-martian.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1249,6 +1295,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Benioff and D. B. Weiss · 8 seasons",
+    "image": "posters/game-of-thrones.png",
     "links": [
       {
         "name": "IMDb",
@@ -1276,6 +1323,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Christopher Nolan · 2h 32m",
+    "image": "posters/the-dark-knight.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1303,6 +1351,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 1h 55m",
+    "image": "posters/raiders-of-the-lost-ark.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1330,6 +1379,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steve McQueen · 2h 14m",
+    "image": "posters/12-years-a-slave.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1357,6 +1407,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Denis Villeneuve · 2h 35m",
+    "image": "posters/dune.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1384,6 +1435,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Paul Haggis · 1h 52m",
+    "image": "posters/crash.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1411,6 +1463,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Quentin Tarantino · 2h 45m",
+    "image": "posters/django-unchained.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1438,6 +1491,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Tom McCarthy · 2h 9m",
+    "image": "posters/spotlight.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1465,6 +1519,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Christopher Nolan · 2h 44m",
+    "image": "posters/the-dark-knight-rises.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1492,6 +1547,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Peter Jackson · 2h 41m",
+    "image": "posters/the-hobbit-the-desolation-of-smaug.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1519,6 +1575,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Jonathan Nolan and Lisa Joy · 4 seasons",
+    "image": "posters/westworld.png",
     "links": [
       {
         "name": "IMDb",
@@ -1546,6 +1603,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Mark Gatiss and Steven Moffat · 4 seasons",
+    "image": "posters/sherlock.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -1573,6 +1631,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Jon Favreau · 3 seasons",
+    "image": "posters/the-mandalorian.png",
     "links": [
       {
         "name": "IMDb",
@@ -1600,6 +1659,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By J. J. Abrams, Damon Lindelof and Jeffrey Lieber · 6 seasons",
+    "image": "posters/lost.png",
     "links": [
       {
         "name": "IMDb",
@@ -1627,6 +1687,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Jac Schaeffer · 9 episodes",
+    "image": "posters/wandavision.png",
     "links": [
       {
         "name": "IMDb",
@@ -1654,6 +1715,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Malcolm Spellman · 6 episodes",
+    "image": "posters/the-falcon-and-the-winter-soldier.png",
     "links": [
       {
         "name": "IMDb",
@@ -1681,6 +1743,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Larry David and Jerry Seinfeld · 9 seasons",
+    "image": "posters/seinfeld.png",
     "links": [
       {
         "name": "IMDb",
@@ -1708,6 +1771,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By James Burrows, Glen Charles and Les Charles · 11 seasons",
+    "image": "posters/cheers.png",
     "links": [
       {
         "name": "IMDb",
@@ -1735,6 +1799,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Gene Roddenberry · 7 seasons",
+    "image": "posters/star-trek-the-next-generation.png",
     "links": [
       {
         "name": "IMDb",
@@ -1762,6 +1827,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Susan Harris · 7 seasons",
+    "image": "posters/the-golden-girls.png",
     "links": [
       {
         "name": "IMDb",
@@ -1789,6 +1855,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Anthony Yerkovich · 5 seasons",
+    "image": "posters/miami-vice.png",
     "links": [
       {
         "name": "IMDb",
@@ -1816,6 +1883,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Frank Lupo and Stephen J. Cannell · 5 seasons",
+    "image": "posters/the-a-team.png",
     "links": [
       {
         "name": "IMDb",
@@ -1843,6 +1911,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Lee David Zlotoff · 7 seasons",
+    "image": "posters/macgyver.png",
     "links": [
       {
         "name": "IMDb",
@@ -1870,6 +1939,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Jeff Franklin · 8 seasons",
+    "image": "posters/full-house.png",
     "links": [
       {
         "name": "IMDb",
@@ -1897,6 +1967,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Glen A. Larson · 4 seasons",
+    "image": "posters/knight-rider.png",
     "links": [
       {
         "name": "IMDb",
@@ -1924,6 +1995,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Ron Leavitt and Michael G. Moye · 11 seasons",
+    "image": "posters/married-with-children.png",
     "links": [
       {
         "name": "IMDb",
@@ -1951,6 +2023,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Crane and Marta Kauffman · 10 seasons",
+    "image": "posters/friends.png",
     "links": [
       {
         "name": "IMDb",
@@ -1978,6 +2051,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Chris Carter · 11 seasons",
+    "image": "posters/the-x-files.webp",
     "links": [
       {
         "name": "IMDb",
@@ -2005,6 +2079,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Michael Crichton · 15 seasons",
+    "image": "posters/er.png",
     "links": [
       {
         "name": "IMDb",
@@ -2032,6 +2107,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Joss Whedon · 7 seasons",
+    "image": "posters/buffy-the-vampire-slayer.png",
     "links": [
       {
         "name": "IMDb",
@@ -2059,6 +2135,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Chase · 6 seasons",
+    "image": "posters/the-sopranos.png",
     "links": [
       {
         "name": "IMDb",
@@ -2086,6 +2163,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Rick Berman and Michael Piller · 7 seasons",
+    "image": "posters/star-trek-deep-space-nine.png",
     "links": [
       {
         "name": "IMDb",
@@ -2113,6 +2191,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Brad Wright and Jonathan Glassner · 10 seasons",
+    "image": "posters/stargate-sg-1.png",
     "links": [
       {
         "name": "IMDb",
@@ -2140,6 +2219,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Darren Star · 6 seasons",
+    "image": "posters/sex-and-the-city.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2167,6 +2247,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Andy Borowitz and Susan Borowitz · 6 seasons",
+    "image": "posters/the-fresh-prince-of-bel-air.png",
     "links": [
       {
         "name": "IMDb",
@@ -2194,6 +2275,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Lynch and Mark Frost · 3 seasons",
+    "image": "posters/twin-peaks.png",
     "links": [
       {
         "name": "IMDb",
@@ -2221,6 +2303,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Simon · 5 seasons",
+    "image": "posters/the-wire.png",
     "links": [
       {
         "name": "IMDb",
@@ -2248,6 +2331,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Greg Daniels · 9 seasons",
+    "image": "posters/the-office.png",
     "links": [
       {
         "name": "IMDb",
@@ -2275,6 +2359,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Joel Surnow and Robert Cochran · 9 seasons",
+    "image": "posters/24.png",
     "links": [
       {
         "name": "IMDb",
@@ -2302,6 +2387,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By David Shore · 8 seasons",
+    "image": "posters/house.png",
     "links": [
       {
         "name": "IMDb",
@@ -2329,6 +2415,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Marc Cherry · 8 seasons",
+    "image": "posters/desperate-housewives.png",
     "links": [
       {
         "name": "IMDb",
@@ -2356,6 +2443,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Paul Scheuring · 5 seasons",
+    "image": "posters/prison-break.png",
     "links": [
       {
         "name": "IMDb",
@@ -2383,6 +2471,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Ronald D. Moore · 4 seasons",
+    "image": "posters/battlestar-galactica.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2410,6 +2499,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Joss Whedon · 1 season",
+    "image": "posters/firefly.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2437,6 +2527,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Mitchell Hurwitz · 5 seasons",
+    "image": "posters/arrested-development.png",
     "links": [
       {
         "name": "IMDb",
@@ -2464,6 +2555,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Chuck Lorre and Bill Prady · 12 seasons",
+    "image": "posters/the-big-bang-theory.png",
     "links": [
       {
         "name": "IMDb",
@@ -2491,6 +2583,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Matthew Weiner · 7 seasons",
+    "image": "posters/mad-men.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2518,6 +2611,7 @@
     "category": "Other TV",
     "order": null,
     "meta": "By Vince Gilligan · 5 seasons",
+    "image": "posters/breaking-bad.png",
     "links": [
       {
         "name": "IMDb",
@@ -2545,6 +2639,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Robert Zemeckis · 1h 56m",
+    "image": "posters/back-to-the-future.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2572,6 +2667,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Irvin Kershner · 2h 4m",
+    "image": "posters/the-empire-strikes-back.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2599,6 +2695,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Stanley Kubrick · 2h 26m",
+    "image": "posters/the-shining.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2626,6 +2723,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 1h 55m",
+    "image": "posters/et-the-extra-terrestrial.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2653,6 +2751,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Ridley Scott · 1h 57m",
+    "image": "posters/blade-runner.png",
     "links": [
       {
         "name": "IMDb",
@@ -2680,6 +2779,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Richard Marquand · 2h 11m",
+    "image": "posters/return-of-the-jedi.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2707,6 +2807,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by James Cameron · 1h 47m",
+    "image": "posters/the-terminator.png",
     "links": [
       {
         "name": "IMDb",
@@ -2734,6 +2835,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Ivan Reitman · 1h 45m",
+    "image": "posters/ghostbusters.png",
     "links": [
       {
         "name": "IMDb",
@@ -2761,6 +2863,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John Hughes · 1h 37m",
+    "image": "posters/the-breakfast-club.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2788,6 +2891,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by James Cameron · 2h 17m",
+    "image": "posters/aliens.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2815,6 +2919,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Tony Scott · 1h 49m",
+    "image": "posters/top-gun.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2842,6 +2947,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Rob Reiner · 1h 38m",
+    "image": "posters/the-princess-bride.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2869,6 +2975,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Stanley Kubrick · 1h 56m",
+    "image": "posters/full-metal-jacket.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2896,6 +3003,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John McTiernan · 2h 12m",
+    "image": "posters/die-hard.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2923,6 +3031,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Tim Burton · 2h 6m",
+    "image": "posters/batman.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2950,6 +3059,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John Landis · 2h 13m",
+    "image": "posters/the-blues-brothers.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -2977,6 +3087,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Martin Scorsese · 2h 9m",
+    "image": "posters/raging-bull.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3004,6 +3115,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Jim Abrahams, David Zucker and Jerry Zucker · 1h 28m",
+    "image": "posters/airplane.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3031,6 +3143,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John Carpenter · 1h 49m",
+    "image": "posters/the-thing.png",
     "links": [
       {
         "name": "IMDb",
@@ -3058,6 +3171,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Brian De Palma · 2h 50m",
+    "image": "posters/scarface.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3085,6 +3199,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Martin Brest · 1h 45m",
+    "image": "posters/beverly-hills-cop.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3112,6 +3227,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John G. Avildsen · 2h 6m",
+    "image": "posters/the-karate-kid.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3139,6 +3255,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Richard Donner · 1h 54m",
+    "image": "posters/the-goonies.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3166,6 +3283,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John Hughes · 1h 43m",
+    "image": "posters/ferris-bueller-s-day-off.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3193,6 +3311,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Oliver Stone · 2h",
+    "image": "posters/platoon.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3220,6 +3339,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John McTiernan · 1h 47m",
+    "image": "posters/predator.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3247,6 +3367,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 2h 7m",
+    "image": "posters/indiana-jones-and-the-last-crusade.png",
     "links": [
       {
         "name": "IMDb",
@@ -3274,6 +3395,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Martin Scorsese · 2h 25m",
+    "image": "posters/goodfellas.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3301,6 +3423,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Chris Columbus · 1h 43m",
+    "image": "posters/home-alone.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3328,6 +3451,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by James Cameron · 2h 17m",
+    "image": "posters/terminator-2-judgment-day.png",
     "links": [
       {
         "name": "IMDb",
@@ -3355,6 +3479,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Jonathan Demme · 1h 58m",
+    "image": "posters/the-silence-of-the-lambs.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3382,6 +3507,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Quentin Tarantino · 1h 39m",
+    "image": "posters/reservoir-dogs.png",
     "links": [
       {
         "name": "IMDb",
@@ -3409,6 +3535,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 2h 7m",
+    "image": "posters/jurassic-park.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3436,6 +3563,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 3h 16m",
+    "image": "posters/schindler-s-list.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3463,6 +3591,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Robert Zemeckis · 2h 21m",
+    "image": "posters/forrest-gump.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3490,6 +3619,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Frank Darabont · 2h 22m",
+    "image": "posters/the-shawshank-redemption.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3517,6 +3647,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Quentin Tarantino · 2h 34m",
+    "image": "posters/pulp-fiction.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3544,6 +3675,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by John Lasseter · 1h 21m",
+    "image": "posters/toy-story.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3571,6 +3703,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by James Cameron · 3h 14m",
+    "image": "posters/titanic.png",
     "links": [
       {
         "name": "IMDb",
@@ -3598,6 +3731,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by Steven Spielberg · 2h 49m",
+    "image": "posters/saving-private-ryan.jpg",
     "links": [
       {
         "name": "IMDb",
@@ -3625,6 +3759,7 @@
     "category": "Other film",
     "order": null,
     "meta": "Directed by The Wachowskis · 2h 16m",
+    "image": "posters/the-matrix.png",
     "links": [
       {
         "name": "IMDb",
@@ -3652,6 +3787,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Queen · The Game · 3m 35s",
+    "image": "posters/another-one-bites-the-dust.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3679,6 +3815,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Journey · Escape · 4m 11s",
+    "image": "posters/don-t-stop-believin.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3706,6 +3843,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Phil Collins · Face Value · 5m 36s",
+    "image": "posters/in-the-air-tonight.png",
     "links": [
       {
         "name": "YouTube",
@@ -3733,6 +3871,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Michael Jackson · Thriller · 4m 54s",
+    "image": "posters/billie-jean.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3760,6 +3899,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Michael Jackson · Thriller · 4m 18s",
+    "image": "posters/beat-it.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3787,6 +3927,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Survivor · Eye of the Tiger · 4m 5s",
+    "image": "posters/eye-of-the-tiger.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3814,6 +3955,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Toto · Toto IV · 4m 55s",
+    "image": "posters/africa.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3841,6 +3983,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Eurythmics · Sweet Dreams (Are Made of This) · 3m 36s",
+    "image": "posters/sweet-dreams-are-made-of-this.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3868,6 +4011,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Bonnie Tyler · Faster Than the Speed of Night · 5m 32s",
+    "image": "posters/total-eclipse-of-the-heart.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3895,6 +4039,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Cyndi Lauper · She's So Unusual · 3m 58s",
+    "image": "posters/girls-just-want-to-have-fun.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3922,6 +4067,7 @@
     "category": "Music",
     "order": null,
     "meta": "By The Police · Synchronicity · 4m 13s",
+    "image": "posters/every-breath-you-take.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3949,6 +4095,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Prince · Purple Rain · 8m 41s",
+    "image": "posters/purple-rain.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -3976,6 +4123,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Tina Turner · Private Dancer · 3m 46s",
+    "image": "posters/what-s-love-got-to-do-with-it.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4003,6 +4151,7 @@
     "category": "Music",
     "order": null,
     "meta": "By a-ha · Hunting High and Low · 3m 46s",
+    "image": "posters/take-on-me.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4030,6 +4179,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Tears for Fears · Songs from the Big Chair · 4m 11s",
+    "image": "posters/everybody-wants-to-rule-the-world.png",
     "links": [
       {
         "name": "YouTube",
@@ -4057,6 +4207,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Simple Minds · The Breakfast Club soundtrack · 4m 20s",
+    "image": "posters/don-t-you-forget-about-me.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4084,6 +4235,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Bon Jovi · Slippery When Wet · 4m 9s",
+    "image": "posters/livin-on-a-prayer.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4111,6 +4263,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Europe · The Final Countdown · 5m 1s",
+    "image": "posters/the-final-countdown.png",
     "links": [
       {
         "name": "YouTube",
@@ -4138,6 +4291,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Run-D.M.C. and Aerosmith · Raising Hell · 5m 10s",
+    "image": "posters/walk-this-way.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4165,6 +4319,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Guns N' Roses · Appetite for Destruction · 5m 56s",
+    "image": "posters/sweet-child-o-mine.png",
     "links": [
       {
         "name": "YouTube",
@@ -4192,6 +4347,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Rick Astley · Whenever You Need Somebody · 3m 33s",
+    "image": "posters/never-gonna-give-you-up.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4219,6 +4375,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Whitney Houston · Whitney · 4m 52s",
+    "image": "posters/i-wanna-dance-with-somebody-who-loves-me.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4246,6 +4403,7 @@
     "category": "Music",
     "order": null,
     "meta": "By U2 · The Joshua Tree · 4m 56s",
+    "image": "posters/with-or-without-you.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4273,6 +4431,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Michael Jackson · Bad · 4m 17s",
+    "image": "posters/smooth-criminal.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4300,6 +4459,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Phil Collins · ...But Seriously · 5m 22s",
+    "image": "posters/another-day-in-paradise.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4327,6 +4487,7 @@
     "category": "Music",
     "order": null,
     "meta": "By The B-52's · Cosmic Thing · 4m 15s",
+    "image": "posters/love-shack.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4354,6 +4515,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Madonna · Like a Prayer · 5m 33s",
+    "image": "posters/like-a-prayer.png",
     "links": [
       {
         "name": "YouTube",
@@ -4381,6 +4543,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Soft Cell · Non-Stop Erotic Cabaret · 2m 42s",
+    "image": "posters/tainted-love.png",
     "links": [
       {
         "name": "YouTube",
@@ -4408,6 +4571,7 @@
     "category": "Music",
     "order": null,
     "meta": "By The Human League · Dare · 3m 57s",
+    "image": "posters/don-t-you-want-me.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4435,6 +4599,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Dexys Midnight Runners · Too-Rye-Ay · 4m 12s",
+    "image": "posters/come-on-eileen.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4462,6 +4627,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Prince · Purple Rain · 5m 52s",
+    "image": "posters/when-doves-cry.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4489,6 +4655,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Madonna · Like a Virgin · 3m 38s",
+    "image": "posters/like-a-virgin.png",
     "links": [
       {
         "name": "YouTube",
@@ -4516,6 +4683,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Bruce Springsteen · Born in the U.S.A. · 4m 2s",
+    "image": "posters/dancing-in-the-dark.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4543,6 +4711,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Wham! · Make It Big · 3m 51s",
+    "image": "posters/wake-me-up-before-you-go-go.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4570,6 +4739,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Huey Lewis and the News · Back to the Future soundtrack · 3m 53s",
+    "image": "posters/the-power-of-love.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4597,6 +4767,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Guns N' Roses · Appetite for Destruction · 4m 31s",
+    "image": "posters/welcome-to-the-jungle.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4624,6 +4795,7 @@
     "category": "Music",
     "order": null,
     "meta": "By George Michael · Faith · 3m 16s",
+    "image": "posters/faith.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4651,6 +4823,7 @@
     "category": "Music",
     "order": null,
     "meta": "By U2 · The Joshua Tree · 4m 37s",
+    "image": "posters/i-still-haven-t-found-what-i-m-looking-for.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4678,6 +4851,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Tom Petty · Full Moon Fever · 4m 14s",
+    "image": "posters/free-fallin.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4705,6 +4879,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Metallica · Metallica · 6m 28s",
+    "image": "posters/nothing-else-matters.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4732,6 +4907,7 @@
     "category": "Music",
     "order": null,
     "meta": "By R.E.M. · Out of Time · 4m 29s",
+    "image": "posters/losing-my-religion.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4759,6 +4935,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Guns N' Roses · Use Your Illusion I · 8m 57s",
+    "image": "posters/november-rain.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4786,6 +4963,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Nirvana · Nevermind · 5m 1s",
+    "image": "posters/smells-like-teen-spirit.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4813,6 +4991,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Whitney Houston · The Bodyguard soundtrack · 4m 31s",
+    "image": "posters/i-will-always-love-you.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4840,6 +5019,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Radiohead · Pablo Honey · 3m 58s",
+    "image": "posters/creep.png",
     "links": [
       {
         "name": "YouTube",
@@ -4867,6 +5047,7 @@
     "category": "Music",
     "order": null,
     "meta": "By The Cranberries · No Need to Argue · 5m 6s",
+    "image": "posters/zombie.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4894,6 +5075,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Alanis Morissette · Jagged Little Pill · 3m 48s",
+    "image": "posters/ironic.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4921,6 +5103,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Coolio · Gangsta's Paradise · 4m 1s",
+    "image": "posters/gangsta-s-paradise.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4948,6 +5131,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Oasis · (What's the Story) Morning Glory? · 4m 18s",
+    "image": "posters/wonderwall.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -4975,6 +5159,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Spice Girls · Spice · 2m 52s",
+    "image": "posters/wannabe.png",
     "links": [
       {
         "name": "YouTube",
@@ -5002,6 +5187,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Fugees · The Score · 4m 58s",
+    "image": "posters/killing-me-softly-with-his-song.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -5029,6 +5215,7 @@
     "category": "Music",
     "order": null,
     "meta": "By The Verve · Urban Hymns · 5m 58s",
+    "image": "posters/bitter-sweet-symphony.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -5056,6 +5243,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Aerosmith · Armageddon soundtrack · 4m 59s",
+    "image": "posters/i-don-t-want-to-miss-a-thing.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -5083,6 +5271,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Britney Spears · ...Baby One More Time · 3m 31s",
+    "image": "posters/baby-one-more-time.png",
     "links": [
       {
         "name": "YouTube",
@@ -5110,6 +5299,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Backstreet Boys · Millennium · 3m 33s",
+    "image": "posters/i-want-it-that-way.jpg",
     "links": [
       {
         "name": "YouTube",
@@ -5137,6 +5327,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Ricky Martin · Ricky Martin · 4m 3s",
+    "image": "posters/livin-la-vida-loca.png",
     "links": [
       {
         "name": "YouTube",
@@ -5164,6 +5355,7 @@
     "category": "Music",
     "order": null,
     "meta": "By Santana and Rob Thomas · Supernatural · 4m 58s",
+    "image": "posters/smooth.jpg",
     "links": [
       {
         "name": "YouTube",

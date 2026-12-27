@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:29 ET
+
+- Make the cards easier to read on phones while keeping four cards per row and 16 cards per page: narrower card padding, gaps and page margins on small screens, and link names such as JustWatch, Wikipedia and Apple Music stay on one line at 320 px instead of breaking in the middle. Add one image to each of the 192 entries in `data/catalog.json` (`image`, stored under `posters/`): film posters, TV title cards or logos and song covers, taken from the 250 px infobox image on each title's English Wikipedia article. Show the image at the top of each card with a 2:3 box for films, 16:9 for TV and 1:1 for songs, allow `'self'` images in the content security policy, bump the cache to `search-page-v49` and update the README.
+
+## 2026-12-27
+
 ### 17:08 ET
 
 - Remove the compact tip badge from the catalog page. Remove the `tip.jao.life` script tag, remove `https://tip.jao.life` from `script-src` and `'unsafe-inline'` from `style-src` in the content security policy, take the tip widget script out of the service worker cache, bump the cache to `search-page-v48` and update the README.
