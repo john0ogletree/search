@@ -1,5 +1,6 @@
-// Shows one actor or actress in person.html, built from data/cast.json and
-// data/mcu.json. The person is named in the address hash, for example
+// Shows one actor or actress in person.html, built from data/cast.json,
+// data/mcu.json and data/mcu-cast.json. The person is named in the address
+// hash, for example
 // person.html#robert-downey-jr. No framework and no build step.
 (function () {
   'use strict';
@@ -42,7 +43,7 @@
     return label;
   }
 
-  function showPerson(cast, films, works, key) {
+  function showPerson(cast, films, works, mcuCast, key) {
     var person = cast && cast[key];
     if (!person) {
       showError('This person is not in the cast list.');
@@ -86,8 +87,9 @@
 
     mcuList.textContent = '';
     var mcu = films.filter(function (film) {
-      return Array.isArray(film.cast) && film.cast.some(function (credit) {
-        return credit && (credit === key || credit.id === key);
+      var list = mcuCast && mcuCast[slug(String(film.title || ''))];
+      return Array.isArray(list) && list.some(function (credit) {
+        return credit && credit.id === key;
       });
     });
     mcu.sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
@@ -144,7 +146,10 @@
     var worksPromise = fetch('./data/works.json', { cache: 'no-cache' })
       .then(function (response) { return response.ok ? response.json() : []; })
       .catch(function () { return []; });
-    Promise.all([castPromise, filmsPromise, worksPromise])
+    var mcuCastPromise = fetch('./data/mcu-cast.json', { cache: 'no-cache' })
+      .then(function (response) { return response.ok ? response.json() : {}; })
+      .catch(function () { return {}; });
+    Promise.all([castPromise, filmsPromise, worksPromise, mcuCastPromise])
       .then(function (results) {
         var now = '';
         try {
@@ -153,7 +158,8 @@
         if (now !== key) return;
         var films = Array.isArray(results[1]) ? results[1].slice() : [];
         var works = Array.isArray(results[2]) ? results[2] : [];
-        showPerson(results[0], films, works, key);
+        var mcuCast = results[3] && typeof results[3] === 'object' ? results[3] : {};
+        showPerson(results[0], films, works, mcuCast, key);
       })
       .catch(function () {
         body.hidden = true;

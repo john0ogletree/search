@@ -1,5 +1,6 @@
 // Shows one film's page in film.html, built from data/mcu.json, and the cast
-// with their other films and TV, built from data/cast.json. The film is named
+// with roles from data/mcu-cast.json and their other films and TV from
+// data/cast.json. The film is named
 // in the address hash, for example film.html#iron-man. No framework and no
 // build step.
 (function () {
@@ -52,17 +53,23 @@
     return label;
   }
 
+  function loadJson(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (response) {
+      if (!response.ok) throw new Error('bad status ' + response.status);
+      return response.json();
+    });
+  }
+
   function showCast(film, key) {
     if (!castEl || !castListEl) return;
     castEl.hidden = true;
     castListEl.textContent = '';
-    if (!Array.isArray(film.cast) || !film.cast.length) return;
-    fetch('./data/cast.json', { cache: 'no-cache' })
-      .then(function (response) {
-        if (!response.ok) throw new Error('bad status ' + response.status);
-        return response.json();
-      })
-      .then(function (cast) {
+    var filmSlug = slug(String(film.title || ''));
+    Promise.all([loadJson('./data/mcu-cast.json'), loadJson('./data/cast.json')])
+      .then(function (results) {
+        var list = results[0] && results[0][filmSlug];
+        var cast = results[1];
+        if (!Array.isArray(list) || !list.length) return;
         // The visitor may have moved to another film while this loaded.
         var now = '';
         try {
@@ -70,7 +77,7 @@
         } catch (err) {}
         if (now !== key) return;
         var fragment = document.createDocumentFragment();
-        film.cast.forEach(function (entry) {
+        list.forEach(function (entry) {
           var id = entry && typeof entry === 'object' ? String(entry.id || '') : String(entry || '');
           var roleText = entry && typeof entry === 'object' ? String(entry.role || '') : '';
           var person = cast && cast[id];

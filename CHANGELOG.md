@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 02:50 ET
+
+- Move the MCU film cast lists out of `data/mcu.json` into `data/mcu-cast.json`, keyed by film slug, so the search page does not load the cast lists. `film.js` and `person.js` now read `data/mcu-cast.json`. Keep the new file in the offline cache, bump the cache to `search-page-v27` and update the README.
+
+## 2026-12-27
+
 ### 02:45 ET
 
 - Fill every MCU film cast list with all of its IMDb cast credits. Each film in `data/mcu.json` now has its full cast in IMDb order, as `id` and `role`, and the film page shows each role, with a note for voice parts, archive footage, deleted scenes and uncredited parts. Add 4,226 people to `data/cast.json` for the rest of the cast, and add the MCU role to the descriptions of the 10 people who came from the other work pages (Ian McKellen, Andy Serkis, Karl Urban, Matt Damon and others). Bump the cache to `search-page-v26` and update the README.
