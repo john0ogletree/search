@@ -1,0 +1,2810 @@
+[
+  {
+    "id": "iron-man",
+    "title": "Iron Man",
+    "year": "2008",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 1,
+    "meta": "Phase One · The Infinity Saga · Directed by Jon Favreau",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0371746/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Iron+Man"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Iron+Man+2008+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Iron+Man+2008+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-incredible-hulk",
+    "title": "The Incredible Hulk",
+    "year": "2008",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 2,
+    "meta": "Phase One · The Infinity Saga · Directed by Louis Leterrier",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0800080/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Incredible+Hulk"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Incredible+Hulk+2008+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Incredible+Hulk+2008+trailer"
+      }
+    ]
+  },
+  {
+    "id": "iron-man-2",
+    "title": "Iron Man 2",
+    "year": "2010",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 3,
+    "meta": "Phase One · The Infinity Saga · Directed by Jon Favreau",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1228705/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Iron+Man+2"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Iron+Man+2+2010+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Iron+Man+2+2010+trailer"
+      }
+    ]
+  },
+  {
+    "id": "thor",
+    "title": "Thor",
+    "year": "2011",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 4,
+    "meta": "Phase One · The Infinity Saga · Directed by Kenneth Branagh",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0800369/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Thor"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Thor+2011+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Thor+2011+trailer"
+      }
+    ]
+  },
+  {
+    "id": "captain-america-the-first-avenger",
+    "title": "Captain America: The First Avenger",
+    "year": "2011",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 5,
+    "meta": "Phase One · The Infinity Saga · Directed by Joe Johnston",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0458339/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Captain+America%3A+The+First+Avenger"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Captain+America%3A+The+First+Avenger+2011+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Captain+America%3A+The+First+Avenger+2011+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-avengers",
+    "title": "The Avengers",
+    "year": "2012",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 6,
+    "meta": "Phase One · The Infinity Saga · Directed by Joss Whedon",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0848228/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Avengers"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Avengers+2012+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Avengers+2012+trailer"
+      }
+    ]
+  },
+  {
+    "id": "iron-man-3",
+    "title": "Iron Man 3",
+    "year": "2013",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 7,
+    "meta": "Phase Two · The Infinity Saga · Directed by Shane Black",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1300854/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Iron+Man+3"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Iron+Man+3+2013+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Iron+Man+3+2013+trailer"
+      }
+    ]
+  },
+  {
+    "id": "thor-the-dark-world",
+    "title": "Thor: The Dark World",
+    "year": "2013",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 8,
+    "meta": "Phase Two · The Infinity Saga · Directed by Alan Taylor",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1981115/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Thor%3A+The+Dark+World"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Thor%3A+The+Dark+World+2013+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Thor%3A+The+Dark+World+2013+trailer"
+      }
+    ]
+  },
+  {
+    "id": "captain-america-the-winter-soldier",
+    "title": "Captain America: The Winter Soldier",
+    "year": "2014",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 9,
+    "meta": "Phase Two · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1843866/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Captain+America%3A+The+Winter+Soldier"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Captain+America%3A+The+Winter+Soldier+2014+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Captain+America%3A+The+Winter+Soldier+2014+trailer"
+      }
+    ]
+  },
+  {
+    "id": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy",
+    "year": "2014",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 10,
+    "meta": "Phase Two · The Infinity Saga · Directed by James Gunn",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt2015381/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Guardians+of+the+Galaxy"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Guardians+of+the+Galaxy+2014+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Guardians+of+the+Galaxy+2014+trailer"
+      }
+    ]
+  },
+  {
+    "id": "avengers-age-of-ultron",
+    "title": "Avengers: Age of Ultron",
+    "year": "2015",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 11,
+    "meta": "Phase Two · The Infinity Saga · Directed by Joss Whedon",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt2395427/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Avengers%3A+Age+of+Ultron"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Avengers%3A+Age+of+Ultron+2015+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Avengers%3A+Age+of+Ultron+2015+trailer"
+      }
+    ]
+  },
+  {
+    "id": "ant-man",
+    "title": "Ant-Man",
+    "year": "2015",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 12,
+    "meta": "Phase Two · The Infinity Saga · Directed by Peyton Reed",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0478970/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Ant-Man"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ant-Man+2015+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Ant-Man+2015+trailer"
+      }
+    ]
+  },
+  {
+    "id": "captain-america-civil-war",
+    "title": "Captain America: Civil War",
+    "year": "2016",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 13,
+    "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt3498820/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Captain+America%3A+Civil+War"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Captain+America%3A+Civil+War+2016+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Captain+America%3A+Civil+War+2016+trailer"
+      }
+    ]
+  },
+  {
+    "id": "doctor-strange",
+    "title": "Doctor Strange",
+    "year": "2016",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 14,
+    "meta": "Phase Three · The Infinity Saga · Directed by Scott Derrickson",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1211837/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Doctor+Strange"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Doctor+Strange+2016+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Doctor+Strange+2016+trailer"
+      }
+    ]
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-2",
+    "title": "Guardians of the Galaxy Vol. 2",
+    "year": "2017",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 15,
+    "meta": "Phase Three · The Infinity Saga · Directed by James Gunn",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt3896198/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Guardians+of+the+Galaxy+Vol.+2"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Guardians+of+the+Galaxy+Vol.+2+2017+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Guardians+of+the+Galaxy+Vol.+2+2017+trailer"
+      }
+    ]
+  },
+  {
+    "id": "spider-man-homecoming",
+    "title": "Spider-Man: Homecoming",
+    "year": "2017",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 16,
+    "meta": "Phase Three · The Infinity Saga · Directed by Jon Watts",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt2250912/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Spider-Man%3A+Homecoming"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Spider-Man%3A+Homecoming+2017+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Spider-Man%3A+Homecoming+2017+trailer"
+      }
+    ]
+  },
+  {
+    "id": "thor-ragnarok",
+    "title": "Thor: Ragnarok",
+    "year": "2017",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 17,
+    "meta": "Phase Three · The Infinity Saga · Directed by Taika Waititi",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt3501632/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Thor%3A+Ragnarok"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Thor%3A+Ragnarok+2017+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Thor%3A+Ragnarok+2017+trailer"
+      }
+    ]
+  },
+  {
+    "id": "black-panther",
+    "title": "Black Panther",
+    "year": "2018",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 18,
+    "meta": "Phase Three · The Infinity Saga · Directed by Ryan Coogler",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1825683/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Black+Panther"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Black+Panther+2018+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Black+Panther+2018+trailer"
+      }
+    ]
+  },
+  {
+    "id": "avengers-infinity-war",
+    "title": "Avengers: Infinity War",
+    "year": "2018",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 19,
+    "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt4154756/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Avengers%3A+Infinity+War"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Avengers%3A+Infinity+War+2018+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Avengers%3A+Infinity+War+2018+trailer"
+      }
+    ]
+  },
+  {
+    "id": "ant-man-and-the-wasp",
+    "title": "Ant-Man and the Wasp",
+    "year": "2018",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 20,
+    "meta": "Phase Three · The Infinity Saga · Directed by Peyton Reed",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt5095030/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Ant-Man+and+the+Wasp"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ant-Man+and+the+Wasp+2018+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Ant-Man+and+the+Wasp+2018+trailer"
+      }
+    ]
+  },
+  {
+    "id": "captain-marvel",
+    "title": "Captain Marvel",
+    "year": "2019",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 21,
+    "meta": "Phase Three · The Infinity Saga · Directed by Anna Boden and Ryan Fleck",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt4154664/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Captain+Marvel"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Captain+Marvel+2019+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Captain+Marvel+2019+trailer"
+      }
+    ]
+  },
+  {
+    "id": "avengers-endgame",
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 22,
+    "meta": "Phase Three · The Infinity Saga · Directed by Anthony and Joe Russo",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt4154796/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Avengers%3A+Endgame"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Avengers%3A+Endgame+2019+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Avengers%3A+Endgame+2019+trailer"
+      }
+    ]
+  },
+  {
+    "id": "spider-man-far-from-home",
+    "title": "Spider-Man: Far From Home",
+    "year": "2019",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 23,
+    "meta": "Phase Three · The Infinity Saga · Directed by Jon Watts",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt6320628/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Spider-Man%3A+Far+From+Home"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Spider-Man%3A+Far+From+Home+2019+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Spider-Man%3A+Far+From+Home+2019+trailer"
+      }
+    ]
+  },
+  {
+    "id": "black-widow",
+    "title": "Black Widow",
+    "year": "2021",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 24,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Cate Shortland",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt3480822/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Black+Widow"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Black+Widow+2021+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Black+Widow+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "shang-chi-and-the-legend-of-the-ten-rings",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": "2021",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 25,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Destin Daniel Cretton",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9376612/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Shang-Chi+and+the+Legend+of+the+Ten+Rings"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Shang-Chi+and+the+Legend+of+the+Ten+Rings+2021+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Shang-Chi+and+the+Legend+of+the+Ten+Rings+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "eternals",
+    "title": "Eternals",
+    "year": "2021",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 26,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Chloé Zhao",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9032400/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Eternals"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Eternals+2021+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Eternals+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "spider-man-no-way-home",
+    "title": "Spider-Man: No Way Home",
+    "year": "2021",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 27,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Jon Watts",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt10872600/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Spider-Man%3A+No+Way+Home"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Spider-Man%3A+No+Way+Home+2021+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Spider-Man%3A+No+Way+Home+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "doctor-strange-in-the-multiverse-of-madness",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": "2022",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 28,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Sam Raimi",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9419884/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Doctor+Strange+in+the+Multiverse+of+Madness"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Doctor+Strange+in+the+Multiverse+of+Madness+2022+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Doctor+Strange+in+the+Multiverse+of+Madness+2022+trailer"
+      }
+    ]
+  },
+  {
+    "id": "thor-love-and-thunder",
+    "title": "Thor: Love and Thunder",
+    "year": "2022",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 29,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Taika Waititi",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt10648342/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Thor%3A+Love+and+Thunder"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Thor%3A+Love+and+Thunder+2022+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Thor%3A+Love+and+Thunder+2022+trailer"
+      }
+    ]
+  },
+  {
+    "id": "black-panther-wakanda-forever",
+    "title": "Black Panther: Wakanda Forever",
+    "year": "2022",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 30,
+    "meta": "Phase Four · The Multiverse Saga · Directed by Ryan Coogler",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9114286/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Black+Panther%3A+Wakanda+Forever"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Black+Panther%3A+Wakanda+Forever+2022+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Black+Panther%3A+Wakanda+Forever+2022+trailer"
+      }
+    ]
+  },
+  {
+    "id": "ant-man-and-the-wasp-quantumania",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": "2023",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 31,
+    "meta": "Phase Five · The Multiverse Saga · Directed by Peyton Reed",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt10954600/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Ant-Man+and+the+Wasp%3A+Quantumania"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ant-Man+and+the+Wasp%3A+Quantumania+2023+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Ant-Man+and+the+Wasp%3A+Quantumania+2023+trailer"
+      }
+    ]
+  },
+  {
+    "id": "guardians-of-the-galaxy-vol-3",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": "2023",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 32,
+    "meta": "Phase Five · The Multiverse Saga · Directed by James Gunn",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt6791350/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Guardians+of+the+Galaxy+Vol.+3"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Guardians+of+the+Galaxy+Vol.+3+2023+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Guardians+of+the+Galaxy+Vol.+3+2023+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-marvels",
+    "title": "The Marvels",
+    "year": "2023",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 33,
+    "meta": "Phase Five · The Multiverse Saga · Directed by Nia DaCosta",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt10676048/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Marvels"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Marvels+2023+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Marvels+2023+trailer"
+      }
+    ]
+  },
+  {
+    "id": "deadpool-wolverine",
+    "title": "Deadpool & Wolverine",
+    "year": "2024",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 34,
+    "meta": "Phase Five · The Multiverse Saga · Directed by Shawn Levy",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt6263850/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Deadpool+%26+Wolverine"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Deadpool+%26+Wolverine+2024+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Deadpool+%26+Wolverine+2024+trailer"
+      }
+    ]
+  },
+  {
+    "id": "captain-america-brave-new-world",
+    "title": "Captain America: Brave New World",
+    "year": "2025",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 35,
+    "meta": "Phase Five · The Multiverse Saga · Directed by Julius Onah",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt14513804/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Captain+America%3A+Brave+New+World"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Captain+America%3A+Brave+New+World+2025+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Captain+America%3A+Brave+New+World+2025+trailer"
+      }
+    ]
+  },
+  {
+    "id": "thunderbolts",
+    "title": "Thunderbolts*",
+    "year": "2025",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 36,
+    "meta": "Phase Five · The Multiverse Saga · Directed by Jake Schreier",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt20969586/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Thunderbolts%2A"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Thunderbolts%2A+2025+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Thunderbolts%2A+2025+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-fantastic-four-first-steps",
+    "title": "The Fantastic Four: First Steps",
+    "year": "2025",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 37,
+    "meta": "Phase Six · The Multiverse Saga · Directed by Matt Shakman",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt10676052/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Fantastic+Four%3A+First+Steps"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Fantastic+Four%3A+First+Steps+2025+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Fantastic+Four%3A+First+Steps+2025+trailer"
+      }
+    ]
+  },
+  {
+    "id": "spider-man-brand-new-day",
+    "title": "Spider-Man: Brand New Day",
+    "year": "2026",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 38,
+    "meta": "Phase Six · The Multiverse Saga · Directed by Destin Daniel Cretton",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt22084616/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Spider-Man%3A+Brand+New+Day"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Spider-Man%3A+Brand+New+Day+2026+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Spider-Man%3A+Brand+New+Day+2026+trailer"
+      }
+    ]
+  },
+  {
+    "id": "avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "year": "2026",
+    "kind": "film",
+    "category": "MCU film",
+    "order": 39,
+    "meta": "Phase Six · The Multiverse Saga · Directed by Anthony and Joe Russo",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt21357150/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Avengers%3A+Doomsday"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Avengers%3A+Doomsday+2026+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Avengers%3A+Doomsday+2026+trailer"
+      }
+    ]
+  },
+  {
+    "id": "oppenheimer",
+    "title": "Oppenheimer",
+    "year": "2023",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Christopher Nolan · 3h",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt15398776/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Oppenheimer"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Oppenheimer+2023+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Oppenheimer+2023+trailer"
+      }
+    ]
+  },
+  {
+    "id": "sherlock-holmes",
+    "title": "Sherlock Holmes",
+    "year": "2009",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Guy Ritchie · 2h 8m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0988045/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Sherlock+Holmes"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sherlock+Holmes+2009+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Sherlock+Holmes+2009+trailer"
+      }
+    ]
+  },
+  {
+    "id": "fellowship-of-the-ring",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": "2001",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Peter Jackson · 2h 58m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0120737/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Lord+of+the+Rings%3A+The+Fellowship+of+the+Ring"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Lord+of+the+Rings%3A+The+Fellowship+of+the+Ring+2001+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Lord+of+the+Rings%3A+The+Fellowship+of+the+Ring+2001+trailer"
+      }
+    ]
+  },
+  {
+    "id": "two-towers",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": "2002",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Peter Jackson · 2h 59m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0167261/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Lord+of+the+Rings%3A+The+Two+Towers"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Lord+of+the+Rings%3A+The+Two+Towers+2002+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Lord+of+the+Rings%3A+The+Two+Towers+2002+trailer"
+      }
+    ]
+  },
+  {
+    "id": "return-of-the-king",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": "2003",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Peter Jackson · 3h 21m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0167260/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Lord+of+the+Rings%3A+The+Return+of+the+King"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Lord+of+the+Rings%3A+The+Return+of+the+King+2003+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Lord+of+the+Rings%3A+The+Return+of+the+King+2003+trailer"
+      }
+    ]
+  },
+  {
+    "id": "stranger-things",
+    "title": "Stranger Things",
+    "year": "2016",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By The Duffer Brothers · 5 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt4574334/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Stranger+Things"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Stranger+Things+2016+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Stranger+Things+2016+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-martian",
+    "title": "The Martian",
+    "year": "2015",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Ridley Scott · 2h 24m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt3659388/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Martian"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Martian+2015+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Martian+2015+trailer"
+      }
+    ]
+  },
+  {
+    "id": "game-of-thrones",
+    "title": "Game of Thrones",
+    "year": "2011",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By David Benioff and D. B. Weiss · 8 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0944947/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Game+of+Thrones"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Game+of+Thrones+2011+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Game+of+Thrones+2011+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-dark-knight",
+    "title": "The Dark Knight",
+    "year": "2008",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Christopher Nolan · 2h 32m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0468569/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Dark+Knight"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Dark+Knight+2008+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Dark+Knight+2008+trailer"
+      }
+    ]
+  },
+  {
+    "id": "raiders-of-the-lost-ark",
+    "title": "Raiders of the Lost Ark",
+    "year": "1981",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 1h 55m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0082971/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Raiders+of+the+Lost+Ark"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Raiders+of+the+Lost+Ark+1981+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Raiders+of+the+Lost+Ark+1981+trailer"
+      }
+    ]
+  },
+  {
+    "id": "12-years-a-slave",
+    "title": "12 Years a Slave",
+    "year": "2013",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steve McQueen · 2h 14m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt2024544/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=12+Years+a+Slave"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=12+Years+a+Slave+2013+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=12+Years+a+Slave+2013+trailer"
+      }
+    ]
+  },
+  {
+    "id": "dune",
+    "title": "Dune",
+    "year": "2021",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Denis Villeneuve · 2h 35m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1160419/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Dune"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Dune+2021+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Dune+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "crash",
+    "title": "Crash",
+    "year": "2004",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Paul Haggis · 1h 52m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0375679/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Crash"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Crash+2004+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Crash+2004+trailer"
+      }
+    ]
+  },
+  {
+    "id": "django-unchained",
+    "title": "Django Unchained",
+    "year": "2012",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Quentin Tarantino · 2h 45m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1853728/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Django+Unchained"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Django+Unchained+2012+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Django+Unchained+2012+trailer"
+      }
+    ]
+  },
+  {
+    "id": "spotlight",
+    "title": "Spotlight",
+    "year": "2015",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Tom McCarthy · 2h 9m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1895587/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Spotlight"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Spotlight+2015+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Spotlight+2015+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-dark-knight-rises",
+    "title": "The Dark Knight Rises",
+    "year": "2012",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Christopher Nolan · 2h 44m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1345836/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Dark+Knight+Rises"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Dark+Knight+Rises+2012+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Dark+Knight+Rises+2012+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-hobbit-the-desolation-of-smaug",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "year": "2013",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Peter Jackson · 2h 41m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1170358/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Hobbit%3A+The+Desolation+of+Smaug"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Hobbit%3A+The+Desolation+of+Smaug+2013+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Hobbit%3A+The+Desolation+of+Smaug+2013+trailer"
+      }
+    ]
+  },
+  {
+    "id": "westworld",
+    "title": "Westworld",
+    "year": "2016",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Jonathan Nolan and Lisa Joy · 4 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0475784/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Westworld"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Westworld+2016+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Westworld+2016+trailer"
+      }
+    ]
+  },
+  {
+    "id": "sherlock",
+    "title": "Sherlock",
+    "year": "2010",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Mark Gatiss and Steven Moffat · 4 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt1475582/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Sherlock"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sherlock+2010+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Sherlock+2010+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-mandalorian",
+    "title": "The Mandalorian",
+    "year": "2019",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Jon Favreau · 3 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt8111088/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Mandalorian"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Mandalorian+2019+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Mandalorian+2019+trailer"
+      }
+    ]
+  },
+  {
+    "id": "lost",
+    "title": "Lost",
+    "year": "2004",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By J. J. Abrams, Damon Lindelof and Jeffrey Lieber · 6 seasons",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0411008/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Lost"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Lost+2004+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Lost+2004+trailer"
+      }
+    ]
+  },
+  {
+    "id": "wandavision",
+    "title": "WandaVision",
+    "year": "2021",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Jac Schaeffer · 9 episodes",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9140560/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=WandaVision"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=WandaVision+2021+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=WandaVision+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-falcon-and-the-winter-soldier",
+    "title": "The Falcon and the Winter Soldier",
+    "year": "2021",
+    "kind": "TV",
+    "category": "Other TV",
+    "order": null,
+    "meta": "By Malcolm Spellman · 6 episodes",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt9208876/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Falcon+and+the+Winter+Soldier"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Falcon+and+the+Winter+Soldier+2021+TV+series"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Falcon+and+the+Winter+Soldier+2021+trailer"
+      }
+    ]
+  },
+  {
+    "id": "back-to-the-future",
+    "title": "Back to the Future",
+    "year": "1985",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Robert Zemeckis · 1h 56m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0088763/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Back+to+the+Future"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Back+to+the+Future+1985+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Back+to+the+Future+1985+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-empire-strikes-back",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": "1980",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Irvin Kershner · 2h 4m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0080684/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Star+Wars%3A+Episode+V+-+The+Empire+Strikes+Back"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Star+Wars%3A+Episode+V+-+The+Empire+Strikes+Back+1980+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Star+Wars%3A+Episode+V+-+The+Empire+Strikes+Back+1980+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-shining",
+    "title": "The Shining",
+    "year": "1980",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Stanley Kubrick · 2h 26m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0081505/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Shining"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Shining+1980+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Shining+1980+trailer"
+      }
+    ]
+  },
+  {
+    "id": "et-the-extra-terrestrial",
+    "title": "E.T. the Extra-Terrestrial",
+    "year": "1982",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Steven Spielberg · 1h 55m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0083866/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=E.T.+the+Extra-Terrestrial"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=E.T.+the+Extra-Terrestrial+1982+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=E.T.+the+Extra-Terrestrial+1982+trailer"
+      }
+    ]
+  },
+  {
+    "id": "blade-runner",
+    "title": "Blade Runner",
+    "year": "1982",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Ridley Scott · 1h 57m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0083658/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Blade+Runner"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Blade+Runner+1982+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Blade+Runner+1982+trailer"
+      }
+    ]
+  },
+  {
+    "id": "return-of-the-jedi",
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "year": "1983",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Richard Marquand · 2h 11m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0086190/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Star+Wars%3A+Episode+VI+-+Return+of+the+Jedi"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Star+Wars%3A+Episode+VI+-+Return+of+the+Jedi+1983+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Star+Wars%3A+Episode+VI+-+Return+of+the+Jedi+1983+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-terminator",
+    "title": "The Terminator",
+    "year": "1984",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by James Cameron · 1h 47m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0088247/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Terminator"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Terminator+1984+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Terminator+1984+trailer"
+      }
+    ]
+  },
+  {
+    "id": "ghostbusters",
+    "title": "Ghostbusters",
+    "year": "1984",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Ivan Reitman · 1h 45m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0087332/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Ghostbusters"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Ghostbusters+1984+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Ghostbusters+1984+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-breakfast-club",
+    "title": "The Breakfast Club",
+    "year": "1985",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John Hughes · 1h 37m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0088847/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Breakfast+Club"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Breakfast+Club+1985+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Breakfast+Club+1985+trailer"
+      }
+    ]
+  },
+  {
+    "id": "aliens",
+    "title": "Aliens",
+    "year": "1986",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by James Cameron · 2h 17m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0090605/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Aliens"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Aliens+1986+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Aliens+1986+trailer"
+      }
+    ]
+  },
+  {
+    "id": "top-gun",
+    "title": "Top Gun",
+    "year": "1986",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Tony Scott · 1h 49m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0092099/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Top+Gun"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Top+Gun+1986+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Top+Gun+1986+trailer"
+      }
+    ]
+  },
+  {
+    "id": "the-princess-bride",
+    "title": "The Princess Bride",
+    "year": "1987",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Rob Reiner · 1h 38m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0093779/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=The+Princess+Bride"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Princess+Bride+1987+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=The+Princess+Bride+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "full-metal-jacket",
+    "title": "Full Metal Jacket",
+    "year": "1987",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Stanley Kubrick · 1h 56m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0093058/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Full+Metal+Jacket"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Full+Metal+Jacket+1987+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Full+Metal+Jacket+1987+trailer"
+      }
+    ]
+  },
+  {
+    "id": "die-hard",
+    "title": "Die Hard",
+    "year": "1988",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by John McTiernan · 2h 12m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0095016/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Die+Hard"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Die+Hard+1988+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Die+Hard+1988+trailer"
+      }
+    ]
+  },
+  {
+    "id": "batman",
+    "title": "Batman",
+    "year": "1989",
+    "kind": "film",
+    "category": "Other film",
+    "order": null,
+    "meta": "Directed by Tim Burton · 2h 6m",
+    "links": [
+      {
+        "name": "IMDb",
+        "url": "https://www.imdb.com/title/tt0096895/"
+      },
+      {
+        "name": "JustWatch",
+        "url": "https://www.justwatch.com/us/search?q=Batman"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Batman+1989+film"
+      },
+      {
+        "name": "Trailer",
+        "url": "https://www.youtube.com/results?search_query=Batman+1989+trailer"
+      }
+    ]
+  },
+  {
+    "id": "another-one-bites-the-dust",
+    "title": "Another One Bites the Dust",
+    "year": "1980",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Queen · The Game · 3m 35s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Another+One+Bites+the+Dust+Queen"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Another%20One%20Bites%20the%20Dust%20Queen"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Another+One+Bites+the+Dust+Queen"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Another+One+Bites+the+Dust+Queen+song"
+      }
+    ]
+  },
+  {
+    "id": "don-t-stop-believin",
+    "title": "Don't Stop Believin'",
+    "year": "1981",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Journey · Escape · 4m 11s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Don%27t+Stop+Believin%27+Journey"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Don%27t%20Stop%20Believin%27%20Journey"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Don%27t+Stop+Believin%27+Journey"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Don%27t+Stop+Believin%27+Journey+song"
+      }
+    ]
+  },
+  {
+    "id": "in-the-air-tonight",
+    "title": "In the Air Tonight",
+    "year": "1981",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Phil Collins · Face Value · 5m 36s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=In+the+Air+Tonight+Phil+Collins"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/In%20the%20Air%20Tonight%20Phil%20Collins"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=In+the+Air+Tonight+Phil+Collins"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=In+the+Air+Tonight+Phil+Collins+song"
+      }
+    ]
+  },
+  {
+    "id": "billie-jean",
+    "title": "Billie Jean",
+    "year": "1982",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Michael Jackson · Thriller · 4m 54s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Billie+Jean+Michael+Jackson"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Billie%20Jean%20Michael%20Jackson"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Billie+Jean+Michael+Jackson"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Billie+Jean+Michael+Jackson+song"
+      }
+    ]
+  },
+  {
+    "id": "beat-it",
+    "title": "Beat It",
+    "year": "1982",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Michael Jackson · Thriller · 4m 18s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Beat+It+Michael+Jackson"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Beat%20It%20Michael%20Jackson"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Beat+It+Michael+Jackson"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Beat+It+Michael+Jackson+song"
+      }
+    ]
+  },
+  {
+    "id": "eye-of-the-tiger",
+    "title": "Eye of the Tiger",
+    "year": "1982",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Survivor · Eye of the Tiger · 4m 5s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Eye+of+the+Tiger+Survivor"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Eye%20of%20the%20Tiger%20Survivor"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Eye+of+the+Tiger+Survivor"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Eye+of+the+Tiger+Survivor+song"
+      }
+    ]
+  },
+  {
+    "id": "africa",
+    "title": "Africa",
+    "year": "1982",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Toto · Toto IV · 4m 55s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Africa+Toto"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Africa%20Toto"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Africa+Toto"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Africa+Toto+song"
+      }
+    ]
+  },
+  {
+    "id": "sweet-dreams-are-made-of-this",
+    "title": "Sweet Dreams (Are Made of This)",
+    "year": "1983",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Eurythmics · Sweet Dreams (Are Made of This) · 3m 36s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Sweet+Dreams+%28Are+Made+of+This%29+Eurythmics"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Sweet%20Dreams%20%28Are%20Made%20of%20This%29%20Eurythmics"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Sweet+Dreams+%28Are+Made+of+This%29+Eurythmics"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sweet+Dreams+%28Are+Made+of+This%29+Eurythmics+song"
+      }
+    ]
+  },
+  {
+    "id": "total-eclipse-of-the-heart",
+    "title": "Total Eclipse of the Heart",
+    "year": "1983",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Bonnie Tyler · Faster Than the Speed of Night · 5m 32s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Total+Eclipse+of+the+Heart+Bonnie+Tyler"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Total%20Eclipse%20of%20the%20Heart%20Bonnie%20Tyler"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Total+Eclipse+of+the+Heart+Bonnie+Tyler"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Total+Eclipse+of+the+Heart+Bonnie+Tyler+song"
+      }
+    ]
+  },
+  {
+    "id": "girls-just-want-to-have-fun",
+    "title": "Girls Just Want to Have Fun",
+    "year": "1983",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Cyndi Lauper · She's So Unusual · 3m 58s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Girls+Just+Want+to+Have+Fun+Cyndi+Lauper"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Girls%20Just%20Want%20to%20Have%20Fun%20Cyndi%20Lauper"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Girls+Just+Want+to+Have+Fun+Cyndi+Lauper"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Girls+Just+Want+to+Have+Fun+Cyndi+Lauper+song"
+      }
+    ]
+  },
+  {
+    "id": "every-breath-you-take",
+    "title": "Every Breath You Take",
+    "year": "1983",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By The Police · Synchronicity · 4m 13s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Every+Breath+You+Take+The+Police"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Every%20Breath%20You%20Take%20The%20Police"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Every+Breath+You+Take+The+Police"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Every+Breath+You+Take+The+Police+song"
+      }
+    ]
+  },
+  {
+    "id": "purple-rain",
+    "title": "Purple Rain",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Prince · Purple Rain · 8m 41s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Purple+Rain+Prince"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Purple%20Rain%20Prince"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Purple+Rain+Prince"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Purple+Rain+Prince+song"
+      }
+    ]
+  },
+  {
+    "id": "what-s-love-got-to-do-with-it",
+    "title": "What's Love Got to Do with It",
+    "year": "1984",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Tina Turner · Private Dancer · 3m 46s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=What%27s+Love+Got+to+Do+with+It+Tina+Turner"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/What%27s%20Love%20Got%20to%20Do%20with%20It%20Tina%20Turner"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=What%27s+Love+Got+to+Do+with+It+Tina+Turner"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=What%27s+Love+Got+to+Do+with+It+Tina+Turner+song"
+      }
+    ]
+  },
+  {
+    "id": "take-on-me",
+    "title": "Take on Me",
+    "year": "1985",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By a-ha · Hunting High and Low · 3m 46s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Take+on+Me+a-ha"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Take%20on%20Me%20a-ha"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Take+on+Me+a-ha"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Take+on+Me+a-ha+song"
+      }
+    ]
+  },
+  {
+    "id": "everybody-wants-to-rule-the-world",
+    "title": "Everybody Wants to Rule the World",
+    "year": "1985",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Tears for Fears · Songs from the Big Chair · 4m 11s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Everybody+Wants+to+Rule+the+World+Tears+for+Fears"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Everybody%20Wants%20to%20Rule%20the%20World%20Tears%20for%20Fears"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Everybody+Wants+to+Rule+the+World+Tears+for+Fears"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Everybody+Wants+to+Rule+the+World+Tears+for+Fears+song"
+      }
+    ]
+  },
+  {
+    "id": "don-t-you-forget-about-me",
+    "title": "Don't You (Forget About Me)",
+    "year": "1985",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Simple Minds · The Breakfast Club soundtrack · 4m 20s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Don%27t+You+%28Forget+About+Me%29+Simple+Minds"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Don%27t%20You%20%28Forget%20About%20Me%29%20Simple%20Minds"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Don%27t+You+%28Forget+About+Me%29+Simple+Minds"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Don%27t+You+%28Forget+About+Me%29+Simple+Minds+song"
+      }
+    ]
+  },
+  {
+    "id": "livin-on-a-prayer",
+    "title": "Livin' on a Prayer",
+    "year": "1986",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Bon Jovi · Slippery When Wet · 4m 9s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Livin%27+on+a+Prayer+Bon+Jovi"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Livin%27%20on%20a%20Prayer%20Bon%20Jovi"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Livin%27+on+a+Prayer+Bon+Jovi"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Livin%27+on+a+Prayer+Bon+Jovi+song"
+      }
+    ]
+  },
+  {
+    "id": "the-final-countdown",
+    "title": "The Final Countdown",
+    "year": "1986",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Europe · The Final Countdown · 5m 1s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=The+Final+Countdown+Europe"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/The%20Final%20Countdown%20Europe"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=The+Final+Countdown+Europe"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=The+Final+Countdown+Europe+song"
+      }
+    ]
+  },
+  {
+    "id": "walk-this-way",
+    "title": "Walk This Way",
+    "year": "1986",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Run-D.M.C. and Aerosmith · Raising Hell · 5m 10s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Walk+This+Way+Run-D.M.C.+and+Aerosmith"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Walk%20This%20Way%20Run-D.M.C.%20and%20Aerosmith"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Walk+This+Way+Run-D.M.C.+and+Aerosmith"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Walk+This+Way+Run-D.M.C.+and+Aerosmith+song"
+      }
+    ]
+  },
+  {
+    "id": "sweet-child-o-mine",
+    "title": "Sweet Child o' Mine",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Guns N' Roses · Appetite for Destruction · 5m 56s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Sweet+Child+o%27+Mine+Guns+N%27+Roses"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Sweet%20Child%20o%27%20Mine%20Guns%20N%27%20Roses"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Sweet+Child+o%27+Mine+Guns+N%27+Roses"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Sweet+Child+o%27+Mine+Guns+N%27+Roses+song"
+      }
+    ]
+  },
+  {
+    "id": "never-gonna-give-you-up",
+    "title": "Never Gonna Give You Up",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Rick Astley · Whenever You Need Somebody · 3m 33s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Never+Gonna+Give+You+Up+Rick+Astley"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Never%20Gonna%20Give%20You%20Up%20Rick%20Astley"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Never+Gonna+Give+You+Up+Rick+Astley"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Never+Gonna+Give+You+Up+Rick+Astley+song"
+      }
+    ]
+  },
+  {
+    "id": "i-wanna-dance-with-somebody-who-loves-me",
+    "title": "I Wanna Dance with Somebody (Who Loves Me)",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Whitney Houston · Whitney · 4m 52s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=I+Wanna+Dance+with+Somebody+%28Who+Loves+Me%29+Whitney+Houston"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/I%20Wanna%20Dance%20with%20Somebody%20%28Who%20Loves%20Me%29%20Whitney%20Houston"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=I+Wanna+Dance+with+Somebody+%28Who+Loves+Me%29+Whitney+Houston"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=I+Wanna+Dance+with+Somebody+%28Who+Loves+Me%29+Whitney+Houston+song"
+      }
+    ]
+  },
+  {
+    "id": "with-or-without-you",
+    "title": "With or Without You",
+    "year": "1987",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By U2 · The Joshua Tree · 4m 56s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=With+or+Without+You+U2"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/With%20or%20Without%20You%20U2"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=With+or+Without+You+U2"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=With+or+Without+You+U2+song"
+      }
+    ]
+  },
+  {
+    "id": "smooth-criminal",
+    "title": "Smooth Criminal",
+    "year": "1988",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Michael Jackson · Bad · 4m 17s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Smooth+Criminal+Michael+Jackson"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Smooth%20Criminal%20Michael%20Jackson"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Smooth+Criminal+Michael+Jackson"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Smooth+Criminal+Michael+Jackson+song"
+      }
+    ]
+  },
+  {
+    "id": "another-day-in-paradise",
+    "title": "Another Day in Paradise",
+    "year": "1989",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Phil Collins · ...But Seriously · 5m 22s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Another+Day+in+Paradise+Phil+Collins"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Another%20Day%20in%20Paradise%20Phil%20Collins"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Another+Day+in+Paradise+Phil+Collins"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Another+Day+in+Paradise+Phil+Collins+song"
+      }
+    ]
+  },
+  {
+    "id": "love-shack",
+    "title": "Love Shack",
+    "year": "1989",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By The B-52's · Cosmic Thing · 4m 15s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Love+Shack+The+B-52%27s"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Love%20Shack%20The%20B-52%27s"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Love+Shack+The+B-52%27s"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Love+Shack+The+B-52%27s+song"
+      }
+    ]
+  },
+  {
+    "id": "like-a-prayer",
+    "title": "Like a Prayer",
+    "year": "1989",
+    "kind": "song",
+    "category": "Music",
+    "order": null,
+    "meta": "By Madonna · Like a Prayer · 5m 33s",
+    "links": [
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/results?search_query=Like+a+Prayer+Madonna"
+      },
+      {
+        "name": "Spotify",
+        "url": "https://open.spotify.com/search/Like%20a%20Prayer%20Madonna"
+      },
+      {
+        "name": "Apple Music",
+        "url": "https://music.apple.com/us/search?term=Like+a+Prayer+Madonna"
+      },
+      {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/w/index.php?search=Like+a+Prayer+Madonna+song"
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 {
-  "name": "Search — jao.life",
-  "short_name": "Search",
-  "description": "Search the MCU film lineup in release order, grouped by saga and phase.",
+  "name": "Catalog — jao.life",
+  "short_name": "Catalog",
+  "description": "A catalog of films, TV and music with links to IMDb, where to stream, Wikipedia and trailers.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

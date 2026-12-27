@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:12 ET
+
+- Rework the site into a catalog of links. Replace the film, cast, other work and music pages and their data files with one `data/catalog.json` of 104 entries: 39 MCU films, 30 other films, 8 other TV titles and 27 songs. Each entry shows its title, year, category and meta line, with outbound links: IMDb, JustWatch, Wikipedia and a trailer search for films and TV, and YouTube, Spotify, Apple Music and Wikipedia for songs. `search.js` now lists the whole catalog, filters it in the browser and shows the links. Remove `film.html`, `film.js`, `person.html`, `person.js`, `work.html`, `work.js`, `music.html`, `music.js`, `data/mcu.json`, `data/mcu-cast.json`, `data/cast.json`, `data/works.json`, `data/cast-search.json` and `data/music.json`. Update the manifest, the 404 page and the README, bump the cache to `search-page-v43`.
+
+## 2026-12-27
+
 ### 15:58 ET
 
 - Add 26 more 1980s music pages to `data/music.json`: Another One Bites the Dust, Don't Stop Believin', Billie Jean, Beat It, Eye of the Tiger, Africa, Sweet Dreams (Are Made of This), Total Eclipse of the Heart, Girls Just Want to Have Fun, Every Breath You Take, Purple Rain, What's Love Got to Do with It, Take on Me, Everybody Wants to Rule the World, Don't You (Forget About Me), Livin' on a Prayer, The Final Countdown, Walk This Way, Sweet Child o' Mine, Never Gonna Give You Up, I Wanna Dance with Somebody (Who Loves Me), With or Without You, Smooth Criminal, Another Day in Paradise, Love Shack and Like a Prayer. Bump the cache to `search-page-v42` and update the README.
