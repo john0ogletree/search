@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 16:45 ET
+
+- Add `data/cast.json`, a linked file of actors and actresses with their other films and TV. Each film in `data/mcu.json` now has a `cast` array of ids, and `film.html` shows a Cast and other work list from the linked file. Add `.film-cast*` styles to `kernel.css`, keep `data/cast.json` in the offline cache, bump the cache to `search-page-v20` and update the README.
+
+## 2026-12-27
+
 ### 16:05 ET
 
 - Restore the repo and site after the earlier deletion. The files are back as they were at cache `search-page-v19`, with the MCU-only search, the film pages built from `data/mcu.json`, film descriptions and the shared search and film styles.

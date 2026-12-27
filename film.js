@@ -1,6 +1,7 @@
-// Shows one film's page in film.html, built from data/mcu.json. The film is
-// named in the address hash, for example film.html#iron-man. No framework and
-// no build step.
+// Shows one film's page in film.html, built from data/mcu.json, and the cast
+// with their other films and TV, built from data/cast.json. The film is named
+// in the address hash, for example film.html#iron-man. No framework and no
+// build step.
 (function () {
   'use strict';
 
@@ -13,6 +14,8 @@
   var metaEl = document.getElementById('filmMeta');
   var descEl = document.getElementById('filmDesc');
   var factsEl = document.getElementById('filmFacts');
+  var castEl = document.getElementById('filmCast');
+  var castListEl = document.getElementById('filmCastList');
 
   var SAGA_BY_PHASE = {
     'Phase One': 'The Infinity Saga',
@@ -39,6 +42,62 @@
     error.appendChild(link);
   }
 
+  function workLabel(work) {
+    var label = String(work.title || '');
+    var year = String(work.year || '');
+    var kind = String(work.kind || '');
+    if (year && kind) return label + ' (' + year + ', ' + kind + ')';
+    if (year) return label + ' (' + year + ')';
+    if (kind) return label + ' (' + kind + ')';
+    return label;
+  }
+
+  function showCast(film, key) {
+    if (!castEl || !castListEl) return;
+    castEl.hidden = true;
+    castListEl.textContent = '';
+    if (!Array.isArray(film.cast) || !film.cast.length) return;
+    fetch('./data/cast.json', { cache: 'no-cache' })
+      .then(function (response) {
+        if (!response.ok) throw new Error('bad status ' + response.status);
+        return response.json();
+      })
+      .then(function (cast) {
+        // The visitor may have moved to another film while this loaded.
+        var now = '';
+        try {
+          now = decodeURIComponent(window.location.hash.slice(1));
+        } catch (err) {}
+        if (now !== key) return;
+        var fragment = document.createDocumentFragment();
+        film.cast.forEach(function (id) {
+          var person = cast && cast[id];
+          if (!person) return;
+          var item = document.createElement('li');
+          item.className = 'film-cast-item';
+
+          var name = document.createElement('span');
+          name.className = 'film-cast-name';
+          name.textContent = String(person.name || '');
+          item.appendChild(name);
+
+          var works = Array.isArray(person.other) ? person.other : [];
+          var line = document.createElement('span');
+          line.className = 'film-cast-other';
+          line.textContent = works.length
+            ? 'Other films and TV: ' + works.map(workLabel).join(', ')
+            : 'No other films or TV listed.';
+          item.appendChild(line);
+
+          fragment.appendChild(item);
+        });
+        if (!fragment.childNodes.length) return;
+        castListEl.appendChild(fragment);
+        castEl.hidden = false;
+      })
+      .catch(function () {});
+  }
+
   function showFilm(films, total) {
     var key = '';
     try {
@@ -54,6 +113,7 @@
       }
     }
     if (!film) {
+      if (castEl) castEl.hidden = true;
       showError('This film is not in the MCU lineup.');
       document.title = 'Film not found — jao.life';
       return;
@@ -78,6 +138,7 @@
     error.hidden = true;
     body.hidden = false;
     document.title = title + ' (' + year + ') — jao.life';
+    showCast(film, key);
   }
 
   function load() {
@@ -92,6 +153,7 @@
         showFilm(films, films.length);
       })
       .catch(function () {
+        if (castEl) castEl.hidden = true;
         body.hidden = true;
         error.hidden = false;
         error.textContent = 'The film list could not be loaded. Check your connection and try again.';

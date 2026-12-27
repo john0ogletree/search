@@ -1,0 +1,2382 @@
+{
+  "alfred-molina": {
+    "name": "Alfred Molina",
+    "other": [
+      {
+        "title": "Raiders of the Lost Ark",
+        "year": "1981",
+        "kind": "film"
+      },
+      {
+        "title": "Frida",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Spider-Man 2",
+        "year": "2004",
+        "kind": "film"
+      }
+    ]
+  },
+  "angela-bassett": {
+    "name": "Angela Bassett",
+    "other": [
+      {
+        "title": "Boyz n the Hood",
+        "year": "1991",
+        "kind": "film"
+      },
+      {
+        "title": "Malcolm X",
+        "year": "1992",
+        "kind": "film"
+      },
+      {
+        "title": "What's Love Got to Do with It",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "9-1-1",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "angelina-jolie": {
+    "name": "Angelina Jolie",
+    "other": [
+      {
+        "title": "Girl, Interrupted",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Tomb Raider",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Maleficent",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "anthony-hopkins": {
+    "name": "Anthony Hopkins",
+    "other": [
+      {
+        "title": "The Silence of the Lambs",
+        "year": "1991",
+        "kind": "film"
+      },
+      {
+        "title": "The Remains of the Day",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "Hannibal",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Westworld",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
+  },
+  "anthony-mackie": {
+    "name": "Anthony Mackie",
+    "other": [
+      {
+        "title": "The Hurt Locker",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "8 Mile",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Falcon and the Winter Soldier",
+        "year": "2021",
+        "kind": "TV"
+      }
+    ]
+  },
+  "awkwafina": {
+    "name": "Awkwafina",
+    "other": [
+      {
+        "title": "Ocean's 8",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Crazy Rich Asians",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "The Farewell",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "barry-keoghan": {
+    "name": "Barry Keoghan",
+    "other": [
+      {
+        "title": "Dunkirk",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "The Banshees of Inisherin",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Saltburn",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "ben-kingsley": {
+    "name": "Ben Kingsley",
+    "other": [
+      {
+        "title": "Gandhi",
+        "year": "1982",
+        "kind": "film"
+      },
+      {
+        "title": "Schindler's List",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "Sexy Beast",
+        "year": "2000",
+        "kind": "film"
+      }
+    ]
+  },
+  "ben-mendelsohn": {
+    "name": "Ben Mendelsohn",
+    "other": [
+      {
+        "title": "The Dark Knight Rises",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "Rogue One",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Bloodline",
+        "year": "2015",
+        "kind": "TV"
+      }
+    ]
+  },
+  "benedict-cumberbatch": {
+    "name": "Benedict Cumberbatch",
+    "other": [
+      {
+        "title": "Sherlock",
+        "year": "2010",
+        "kind": "TV"
+      },
+      {
+        "title": "The Imitation Game",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "12 Years a Slave",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "benedict-wong": {
+    "name": "Benedict Wong",
+    "other": [
+      {
+        "title": "Sunshine",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Marco Polo",
+        "year": "2014",
+        "kind": "TV"
+      }
+    ]
+  },
+  "bradley-cooper": {
+    "name": "Bradley Cooper",
+    "other": [
+      {
+        "title": "The Hangover",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "A Star Is Born",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "American Sniper",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "brian-tyree-henry": {
+    "name": "Brian Tyree Henry",
+    "other": [
+      {
+        "title": "Atlanta",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Bullet Train",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "brie-larson": {
+    "name": "Brie Larson",
+    "other": [
+      {
+        "title": "Short Term 12",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Room",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Kong: Skull Island",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
+  },
+  "cate-blanchett": {
+    "name": "Cate Blanchett",
+    "other": [
+      {
+        "title": "Elizabeth",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Blue Jasmine",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Carol",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "chadwick-boseman": {
+    "name": "Chadwick Boseman",
+    "other": [
+      {
+        "title": "42",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Get on Up",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Marshall",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Ma Rainey's Black Bottom",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
+  },
+  "chiwetel-ejiofor": {
+    "name": "Chiwetel Ejiofor",
+    "other": [
+      {
+        "title": "12 Years a Slave",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Love Actually",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Children of Men",
+        "year": "2006",
+        "kind": "film"
+      }
+    ]
+  },
+  "chris-evans": {
+    "name": "Chris Evans",
+    "other": [
+      {
+        "title": "Knives Out",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Snowpiercer",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Sunshine",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "The Gray Man",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "chris-hemsworth": {
+    "name": "Chris Hemsworth",
+    "other": [
+      {
+        "title": "Rush",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Extraction",
+        "year": "2020",
+        "kind": "film"
+      },
+      {
+        "title": "Snow White and the Huntsman",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "chris-pratt": {
+    "name": "Chris Pratt",
+    "other": [
+      {
+        "title": "The LEGO Movie",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Jurassic World",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Parks and Recreation",
+        "year": "2009",
+        "kind": "TV"
+      }
+    ]
+  },
+  "christian-bale": {
+    "name": "Christian Bale",
+    "other": [
+      {
+        "title": "American Psycho",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "The Dark Knight",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "The Fighter",
+        "year": "2010",
+        "kind": "film"
+      }
+    ]
+  },
+  "christopher-eccleston": {
+    "name": "Christopher Eccleston",
+    "other": [
+      {
+        "title": "Doctor Who",
+        "year": "2005",
+        "kind": "TV"
+      },
+      {
+        "title": "28 Days Later",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Shallow Grave",
+        "year": "1994",
+        "kind": "film"
+      }
+    ]
+  },
+  "corey-stoll": {
+    "name": "Corey Stoll",
+    "other": [
+      {
+        "title": "House of Cards",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "Midnight in Paris",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "The Bourne Legacy",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "danai-gurira": {
+    "name": "Danai Gurira",
+    "other": [
+      {
+        "title": "The Walking Dead",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "All Eyez on Me",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
+  },
+  "danny-ramirez": {
+    "name": "Danny Ramirez",
+    "other": [
+      {
+        "title": "The Falcon and the Winter Soldier",
+        "year": "2021",
+        "kind": "TV"
+      },
+      {
+        "title": "Top Gun: Maverick",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "dave-bautista": {
+    "name": "Dave Bautista",
+    "other": [
+      {
+        "title": "Blade Runner 2049",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Dune",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Spectre",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "david-harbour": {
+    "name": "David Harbour",
+    "other": [
+      {
+        "title": "Gran Torino",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Hellboy",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "don-cheadle": {
+    "name": "Don Cheadle",
+    "other": [
+      {
+        "title": "Hotel Rwanda",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Crash",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Ocean's Eleven",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "House of Lies",
+        "year": "2012",
+        "kind": "TV"
+      }
+    ]
+  },
+  "ebon-moss-bachrach": {
+    "name": "Ebon Moss-Bachrach",
+    "other": [
+      {
+        "title": "Girls",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "The Bear",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "edward-norton": {
+    "name": "Edward Norton",
+    "other": [
+      {
+        "title": "Fight Club",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "American History X",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "The Grand Budapest Hotel",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Primal Fear",
+        "year": "1996",
+        "kind": "film"
+      }
+    ]
+  },
+  "elizabeth-olsen": {
+    "name": "Elizabeth Olsen",
+    "other": [
+      {
+        "title": "Martha Marcy May Marlene",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Godzilla",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "WandaVision",
+        "year": "2021",
+        "kind": "TV"
+      }
+    ]
+  },
+  "emma-corrin": {
+    "name": "Emma Corrin",
+    "other": [
+      {
+        "title": "The Crown",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "Lady Chatterley's Lover",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "evangeline-lilly": {
+    "name": "Evangeline Lilly",
+    "other": [
+      {
+        "title": "Lost",
+        "year": "2004",
+        "kind": "TV"
+      },
+      {
+        "title": "The Hobbit: The Desolation of Smaug",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "florence-pugh": {
+    "name": "Florence Pugh",
+    "other": [
+      {
+        "title": "Little Women",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Midsommar",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Don't Worry Darling",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "gemma-chan": {
+    "name": "Gemma Chan",
+    "other": [
+      {
+        "title": "Humans",
+        "year": "2015",
+        "kind": "TV"
+      },
+      {
+        "title": "Crazy Rich Asians",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
+  },
+  "giancarlo-esposito": {
+    "name": "Giancarlo Esposito",
+    "other": [
+      {
+        "title": "Breaking Bad",
+        "year": "2009",
+        "kind": "TV"
+      },
+      {
+        "title": "Better Call Saul",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "The Mandalorian",
+        "year": "2019",
+        "kind": "TV"
+      }
+    ]
+  },
+  "guy-pearce": {
+    "name": "Guy Pearce",
+    "other": [
+      {
+        "title": "Memento",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "L.A. Confidential",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "The King's Speech",
+        "year": "2010",
+        "kind": "film"
+      }
+    ]
+  },
+  "gwyneth-paltrow": {
+    "name": "Gwyneth Paltrow",
+    "other": [
+      {
+        "title": "Shakespeare in Love",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "Se7en",
+        "year": "1995",
+        "kind": "film"
+      },
+      {
+        "title": "The Royal Tenenbaums",
+        "year": "2001",
+        "kind": "film"
+      }
+    ]
+  },
+  "harrison-ford": {
+    "name": "Harrison Ford",
+    "other": [
+      {
+        "title": "Star Wars: Episode IV – A New Hope",
+        "year": "1977",
+        "kind": "film"
+      },
+      {
+        "title": "Raiders of the Lost Ark",
+        "year": "1981",
+        "kind": "film"
+      },
+      {
+        "title": "Blade Runner",
+        "year": "1982",
+        "kind": "film"
+      },
+      {
+        "title": "The Fugitive",
+        "year": "1993",
+        "kind": "film"
+      }
+    ]
+  },
+  "hayley-atwell": {
+    "name": "Hayley Atwell",
+    "other": [
+      {
+        "title": "The Duchess",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Testament of Youth",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Agent Carter",
+        "year": "2015",
+        "kind": "TV"
+      },
+      {
+        "title": "Mission: Impossible – Dead Reckoning",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "hugh-jackman": {
+    "name": "Hugh Jackman",
+    "other": [
+      {
+        "title": "X-Men",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "The Prestige",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Les Misérables",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "Logan",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
+  },
+  "hugo-weaving": {
+    "name": "Hugo Weaving",
+    "other": [
+      {
+        "title": "The Matrix",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "V for Vendetta",
+        "year": "2005",
+        "kind": "film"
+      }
+    ]
+  },
+  "iman-vellani": {
+    "name": "Iman Vellani",
+    "other": [
+      {
+        "title": "Ms. Marvel",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "jacob-batalon": {
+    "name": "Jacob Batalon",
+    "other": [
+      {
+        "title": "Reginald the Vampire",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "jake-gyllenhaal": {
+    "name": "Jake Gyllenhaal",
+    "other": [
+      {
+        "title": "Donnie Darko",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Brokeback Mountain",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Nightcrawler",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Prisoners",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "james-spader": {
+    "name": "James Spader",
+    "other": [
+      {
+        "title": "The Blacklist",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "sex, lies, and videotape",
+        "year": "1989",
+        "kind": "film"
+      },
+      {
+        "title": "Boston Legal",
+        "year": "2004",
+        "kind": "TV"
+      }
+    ]
+  },
+  "jamie-foxx": {
+    "name": "Jamie Foxx",
+    "other": [
+      {
+        "title": "Collateral",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Ray",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Django Unchained",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "jeff-bridges": {
+    "name": "Jeff Bridges",
+    "other": [
+      {
+        "title": "The Big Lebowski",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "Crazy Heart",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "True Grit",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Tron",
+        "year": "1982",
+        "kind": "film"
+      }
+    ]
+  },
+  "jeff-goldblum": {
+    "name": "Jeff Goldblum",
+    "other": [
+      {
+        "title": "The Fly",
+        "year": "1986",
+        "kind": "film"
+      },
+      {
+        "title": "Jurassic Park",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "Independence Day",
+        "year": "1996",
+        "kind": "film"
+      }
+    ]
+  },
+  "jeremy-renner": {
+    "name": "Jeremy Renner",
+    "other": [
+      {
+        "title": "The Hurt Locker",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "The Town",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Arrival",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Mayor of Kingstown",
+        "year": "2021",
+        "kind": "TV"
+      }
+    ]
+  },
+  "jon-bernthal": {
+    "name": "Jon Bernthal",
+    "other": [
+      {
+        "title": "The Walking Dead",
+        "year": "2010",
+        "kind": "TV"
+      },
+      {
+        "title": "The Wolf of Wall Street",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "The Punisher",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Ford v Ferrari",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "jon-favreau": {
+    "name": "Jon Favreau",
+    "other": [
+      {
+        "title": "Elf",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Chef",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "The Jungle Book",
+        "year": "2016",
+        "kind": "film"
+      }
+    ]
+  },
+  "jonathan-majors": {
+    "name": "Jonathan Majors",
+    "other": [
+      {
+        "title": "The Last Black Man in San Francisco",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Lovecraft Country",
+        "year": "2020",
+        "kind": "TV"
+      },
+      {
+        "title": "Creed III",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "joseph-quinn": {
+    "name": "Joseph Quinn",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2022",
+        "kind": "TV"
+      },
+      {
+        "title": "A Quiet Place: Day One",
+        "year": "2024",
+        "kind": "film"
+      }
+    ]
+  },
+  "jude-law": {
+    "name": "Jude Law",
+    "other": [
+      {
+        "title": "The Talented Mr. Ripley",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Road to Perdition",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Sherlock Holmes",
+        "year": "2009",
+        "kind": "film"
+      }
+    ]
+  },
+  "julia-garner": {
+    "name": "Julia Garner",
+    "other": [
+      {
+        "title": "Ozark",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Inventing Anna",
+        "year": "2022",
+        "kind": "TV"
+      },
+      {
+        "title": "The Assistant",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "julia-louis-dreyfus": {
+    "name": "Julia Louis-Dreyfus",
+    "other": [
+      {
+        "title": "Seinfeld",
+        "year": "1989",
+        "kind": "TV"
+      },
+      {
+        "title": "Veep",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "Enough Said",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "karen-gillan": {
+    "name": "Karen Gillan",
+    "other": [
+      {
+        "title": "Doctor Who",
+        "year": "2010",
+        "kind": "TV"
+      },
+      {
+        "title": "Jumanji: Welcome to the Jungle",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Oculus",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "kathryn-newton": {
+    "name": "Kathryn Newton",
+    "other": [
+      {
+        "title": "Big Little Lies",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Blockers",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Freaky",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
+  },
+  "kit-harington": {
+    "name": "Kit Harington",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Pompeii",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
+  },
+  "kumail-nanjiani": {
+    "name": "Kumail Nanjiani",
+    "other": [
+      {
+        "title": "Silicon Valley",
+        "year": "2014",
+        "kind": "TV"
+      },
+      {
+        "title": "The Big Sick",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
+  },
+  "lashana-lynch": {
+    "name": "Lashana Lynch",
+    "other": [
+      {
+        "title": "No Time to Die",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "The Woman King",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "letitia-wright": {
+    "name": "Letitia Wright",
+    "other": [
+      {
+        "title": "Black Mirror",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Death on the Nile",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "lewis-pullman": {
+    "name": "Lewis Pullman",
+    "other": [
+      {
+        "title": "Bad Times at the El Royale",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Top Gun: Maverick",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Lessons in Chemistry",
+        "year": "2023",
+        "kind": "TV"
+      }
+    ]
+  },
+  "liv-tyler": {
+    "name": "Liv Tyler",
+    "other": [
+      {
+        "title": "The Lord of the Rings: The Fellowship of the Ring",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Armageddon",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "The Leftovers",
+        "year": "2014",
+        "kind": "TV"
+      }
+    ]
+  },
+  "lupita-nyongo": {
+    "name": "Lupita Nyong'o",
+    "other": [
+      {
+        "title": "12 Years a Slave",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: The Force Awakens",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Us",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "marisa-tomei": {
+    "name": "Marisa Tomei",
+    "other": [
+      {
+        "title": "My Cousin Vinny",
+        "year": "1992",
+        "kind": "film"
+      },
+      {
+        "title": "The Wrestler",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Crazy, Stupid, Love.",
+        "year": "2011",
+        "kind": "film"
+      }
+    ]
+  },
+  "mark-ruffalo": {
+    "name": "Mark Ruffalo",
+    "other": [
+      {
+        "title": "Spotlight",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Shutter Island",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "The Kids Are All Right",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Poor Things",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "martin-freeman": {
+    "name": "Martin Freeman",
+    "other": [
+      {
+        "title": "Love Actually",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Sherlock",
+        "year": "2010",
+        "kind": "TV"
+      },
+      {
+        "title": "The Hobbit: An Unexpected Journey",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "matthew-macfadyen": {
+    "name": "Matthew Macfadyen",
+    "other": [
+      {
+        "title": "Pride & Prejudice",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Succession",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "michael-b-jordan": {
+    "name": "Michael B. Jordan",
+    "other": [
+      {
+        "title": "Fruitvale Station",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Creed",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Just Mercy",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "michael-douglas": {
+    "name": "Michael Douglas",
+    "other": [
+      {
+        "title": "Wall Street",
+        "year": "1987",
+        "kind": "film"
+      },
+      {
+        "title": "Fatal Attraction",
+        "year": "1987",
+        "kind": "film"
+      },
+      {
+        "title": "The Game",
+        "year": "1997",
+        "kind": "film"
+      }
+    ]
+  },
+  "michael-keaton": {
+    "name": "Michael Keaton",
+    "other": [
+      {
+        "title": "Batman",
+        "year": "1989",
+        "kind": "film"
+      },
+      {
+        "title": "Beetlejuice",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "Birdman",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Spotlight",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "michael-pena": {
+    "name": "Michael Peña",
+    "other": [
+      {
+        "title": "Crash",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "End of Watch",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "michelle-pfeiffer": {
+    "name": "Michelle Pfeiffer",
+    "other": [
+      {
+        "title": "Dangerous Liaisons",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "The Fabulous Baker Boys",
+        "year": "1989",
+        "kind": "film"
+      },
+      {
+        "title": "Batman Returns",
+        "year": "1992",
+        "kind": "film"
+      }
+    ]
+  },
+  "michelle-yeoh": {
+    "name": "Michelle Yeoh",
+    "other": [
+      {
+        "title": "Tomorrow Never Dies",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "Crouching Tiger, Hidden Dragon",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "Everything Everywhere All at Once",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "mickey-rourke": {
+    "name": "Mickey Rourke",
+    "other": [
+      {
+        "title": "The Wrestler",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Sin City",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Nine 1/2 Weeks",
+        "year": "1986",
+        "kind": "film"
+      }
+    ]
+  },
+  "morena-baccarin": {
+    "name": "Morena Baccarin",
+    "other": [
+      {
+        "title": "Firefly",
+        "year": "2002",
+        "kind": "TV"
+      },
+      {
+        "title": "Homeland",
+        "year": "2011",
+        "kind": "TV"
+      }
+    ]
+  },
+  "natalie-portman": {
+    "name": "Natalie Portman",
+    "other": [
+      {
+        "title": "Léon: The Professional",
+        "year": "1994",
+        "kind": "film"
+      },
+      {
+        "title": "Black Swan",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode I – The Phantom Menace",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Jackie",
+        "year": "2016",
+        "kind": "film"
+      }
+    ]
+  },
+  "olga-kurylenko": {
+    "name": "Olga Kurylenko",
+    "other": [
+      {
+        "title": "Hitman",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "Quantum of Solace",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Oblivion",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "paul-rudd": {
+    "name": "Paul Rudd",
+    "other": [
+      {
+        "title": "Clueless",
+        "year": "1995",
+        "kind": "film"
+      },
+      {
+        "title": "Anchorman",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "The 40-Year-Old Virgin",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Friends",
+        "year": "2002",
+        "kind": "TV"
+      }
+    ]
+  },
+  "pedro-pascal": {
+    "name": "Pedro Pascal",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2014",
+        "kind": "TV"
+      },
+      {
+        "title": "Narcos",
+        "year": "2015",
+        "kind": "TV"
+      },
+      {
+        "title": "The Mandalorian",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "The Last of Us",
+        "year": "2023",
+        "kind": "TV"
+      }
+    ]
+  },
+  "pom-klementieff": {
+    "name": "Pom Klementieff",
+    "other": [
+      {
+        "title": "Mission: Impossible – Dead Reckoning",
+        "year": "2023",
+        "kind": "film"
+      },
+      {
+        "title": "The Guardians of the Galaxy Holiday Special",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "rachel-mcadams": {
+    "name": "Rachel McAdams",
+    "other": [
+      {
+        "title": "Mean Girls",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "The Notebook",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Spotlight",
+        "year": "2015",
+        "kind": "film"
+      }
+    ]
+  },
+  "rachel-weisz": {
+    "name": "Rachel Weisz",
+    "other": [
+      {
+        "title": "The Mummy",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "The Constant Gardener",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "The Favourite",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
+  },
+  "ralph-ineson": {
+    "name": "Ralph Ineson",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "The Witch",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "The Green Knight",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "richard-madden": {
+    "name": "Richard Madden",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Cinderella",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Bodyguard",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "robert-downey-jr": {
+    "name": "Robert Downey Jr.",
+    "other": [
+      {
+        "title": "Sherlock Holmes",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Oppenheimer",
+        "year": "2023",
+        "kind": "film"
+      },
+      {
+        "title": "Zodiac",
+        "year": "2007",
+        "kind": "film"
+      },
+      {
+        "title": "Chaplin",
+        "year": "1992",
+        "kind": "film"
+      }
+    ]
+  },
+  "robert-redford": {
+    "name": "Robert Redford",
+    "other": [
+      {
+        "title": "Butch Cassidy and the Sundance Kid",
+        "year": "1969",
+        "kind": "film"
+      },
+      {
+        "title": "The Sting",
+        "year": "1973",
+        "kind": "film"
+      },
+      {
+        "title": "All the President's Men",
+        "year": "1976",
+        "kind": "film"
+      }
+    ]
+  },
+  "russell-crowe": {
+    "name": "Russell Crowe",
+    "other": [
+      {
+        "title": "Gladiator",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "A Beautiful Mind",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "Les Misérables",
+        "year": "2012",
+        "kind": "film"
+      }
+    ]
+  },
+  "ryan-reynolds": {
+    "name": "Ryan Reynolds",
+    "other": [
+      {
+        "title": "The Proposal",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Deadpool",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Free Guy",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "sadie-sink": {
+    "name": "Sadie Sink",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Fear Street Part Two: 1978",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "The Whale",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "salma-hayek": {
+    "name": "Salma Hayek",
+    "other": [
+      {
+        "title": "Desperado",
+        "year": "1995",
+        "kind": "film"
+      },
+      {
+        "title": "Dogma",
+        "year": "1999",
+        "kind": "film"
+      },
+      {
+        "title": "Frida",
+        "year": "2002",
+        "kind": "film"
+      }
+    ]
+  },
+  "samuel-l-jackson": {
+    "name": "Samuel L. Jackson",
+    "other": [
+      {
+        "title": "Pulp Fiction",
+        "year": "1994",
+        "kind": "film"
+      },
+      {
+        "title": "Jurassic Park",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "Django Unchained",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "Snakes on a Plane",
+        "year": "2006",
+        "kind": "film"
+      }
+    ]
+  },
+  "scarlett-johansson": {
+    "name": "Scarlett Johansson",
+    "other": [
+      {
+        "title": "Lost in Translation",
+        "year": "2003",
+        "kind": "film"
+      },
+      {
+        "title": "Marriage Story",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Jojo Rabbit",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Her",
+        "year": "2013",
+        "kind": "film"
+      }
+    ]
+  },
+  "sebastian-stan": {
+    "name": "Sebastian Stan",
+    "other": [
+      {
+        "title": "The Martian",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "I, Tonya",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Pam & Tommy",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
+  },
+  "shira-haas": {
+    "name": "Shira Haas",
+    "other": [
+      {
+        "title": "Shtisel",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "Unorthodox",
+        "year": "2020",
+        "kind": "TV"
+      }
+    ]
+  },
+  "simu-liu": {
+    "name": "Simu Liu",
+    "other": [
+      {
+        "title": "Kim's Convenience",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Barbie",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
+  },
+  "taika-waititi": {
+    "name": "Taika Waititi",
+    "other": [
+      {
+        "title": "What We Do in the Shadows",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Hunt for the Wilderpeople",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Jojo Rabbit",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "tenoch-huerta": {
+    "name": "Tenoch Huerta",
+    "other": [
+      {
+        "title": "Sin nombre",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Narcos: Mexico",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "terrence-howard": {
+    "name": "Terrence Howard",
+    "other": [
+      {
+        "title": "Hustle & Flow",
+        "year": "2005",
+        "kind": "film"
+      },
+      {
+        "title": "Crash",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Empire",
+        "year": "2015",
+        "kind": "TV"
+      }
+    ]
+  },
+  "tessa-thompson": {
+    "name": "Tessa Thompson",
+    "other": [
+      {
+        "title": "Creed",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Westworld",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Sorry to Bother You",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
+  },
+  "teyonah-parris": {
+    "name": "Teyonah Parris",
+    "other": [
+      {
+        "title": "Dear White People",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "WandaVision",
+        "year": "2021",
+        "kind": "TV"
+      },
+      {
+        "title": "Candyman",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "tim-blake-nelson": {
+    "name": "Tim Blake Nelson",
+    "other": [
+      {
+        "title": "O Brother, Where Art Thou?",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "Watchmen",
+        "year": "2009",
+        "kind": "film"
+      }
+    ]
+  },
+  "tim-roth": {
+    "name": "Tim Roth",
+    "other": [
+      {
+        "title": "Pulp Fiction",
+        "year": "1994",
+        "kind": "film"
+      },
+      {
+        "title": "Reservoir Dogs",
+        "year": "1992",
+        "kind": "film"
+      },
+      {
+        "title": "Lie to Me",
+        "year": "2009",
+        "kind": "TV"
+      }
+    ]
+  },
+  "tom-hiddleston": {
+    "name": "Tom Hiddleston",
+    "other": [
+      {
+        "title": "War Horse",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Crimson Peak",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Kong: Skull Island",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "The Night Manager",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
+  },
+  "tom-holland": {
+    "name": "Tom Holland",
+    "other": [
+      {
+        "title": "The Impossible",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "Cherry",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Uncharted",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
+  },
+  "tommy-lee-jones": {
+    "name": "Tommy Lee Jones",
+    "other": [
+      {
+        "title": "Men in Black",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "The Fugitive",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "No Country for Old Men",
+        "year": "2007",
+        "kind": "film"
+      }
+    ]
+  },
+  "tony-leung": {
+    "name": "Tony Leung",
+    "other": [
+      {
+        "title": "In the Mood for Love",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "Infernal Affairs",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Hero",
+        "year": "2002",
+        "kind": "film"
+      }
+    ]
+  },
+  "vanessa-kirby": {
+    "name": "Vanessa Kirby",
+    "other": [
+      {
+        "title": "The Crown",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Mission: Impossible – Fallout",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Pieces of a Woman",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
+  },
+  "vin-diesel": {
+    "name": "Vin Diesel",
+    "other": [
+      {
+        "title": "The Fast and the Furious",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "xXx",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "The Iron Giant",
+        "year": "1999",
+        "kind": "film"
+      }
+    ]
+  },
+  "will-poulter": {
+    "name": "Will Poulter",
+    "other": [
+      {
+        "title": "We're the Millers",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "The Maze Runner",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Dopesick",
+        "year": "2021",
+        "kind": "TV"
+      }
+    ]
+  },
+  "willem-dafoe": {
+    "name": "Willem Dafoe",
+    "other": [
+      {
+        "title": "Platoon",
+        "year": "1986",
+        "kind": "film"
+      },
+      {
+        "title": "Shadow of the Vampire",
+        "year": "2000",
+        "kind": "film"
+      },
+      {
+        "title": "The Lighthouse",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "william-hurt": {
+    "name": "William Hurt",
+    "other": [
+      {
+        "title": "Kiss of the Spider Woman",
+        "year": "1985",
+        "kind": "film"
+      },
+      {
+        "title": "Broadcast News",
+        "year": "1987",
+        "kind": "film"
+      },
+      {
+        "title": "The Big Chill",
+        "year": "1983",
+        "kind": "film"
+      }
+    ]
+  },
+  "winston-duke": {
+    "name": "Winston Duke",
+    "other": [
+      {
+        "title": "Us",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Nine Days",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
+  },
+  "wyatt-russell": {
+    "name": "Wyatt Russell",
+    "other": [
+      {
+        "title": "Everybody Wants Some!!",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Overlord",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Lodge 49",
+        "year": "2018",
+        "kind": "TV"
+      }
+    ]
+  },
+  "xochitl-gomez": {
+    "name": "Xochitl Gomez",
+    "other": [
+      {
+        "title": "The Baby-Sitters Club",
+        "year": "2020",
+        "kind": "TV"
+      }
+    ]
+  },
+  "zawe-ashton": {
+    "name": "Zawe Ashton",
+    "other": [
+      {
+        "title": "Fresh Meat",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Velvet Buzzsaw",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
+  },
+  "zendaya": {
+    "name": "Zendaya",
+    "other": [
+      {
+        "title": "The Greatest Showman",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Euphoria",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "Dune",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
+  },
+  "zoe-saldana": {
+    "name": "Zoe Saldana",
+    "other": [
+      {
+        "title": "Avatar",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Star Trek",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+        "year": "2003",
+        "kind": "film"
+      }
+    ]
+  }
+}
