@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 03:15 ET
+
+- Make the search cover the cast: a search for an actor or a role name now finds the MCU films that person is in. Add `data/mcu-cast-search.json`, a small index with each film's cast names and roles as one text, and `search.js` loads it with `data/mcu.json`, so the search page does not load the full cast lists. Update the search hint and the empty message, keep the new file in the offline cache, bump the cache to `search-page-v29` and update the README.
+
+## 2026-12-27
+
 ### 02:55 ET
 
 - Add a fifth other work page: The Lord of the Rings: The Return of the King (2003), directed by Peter Jackson, in `data/works.json`, with its description and 24 cast members with roles. Add 1 new person to `data/cast.json` (John Noble). Add The Return of the King to the other work of the cast members from the earlier pages, and update their descriptions to name all of their Lord of the Rings films. Bump the cache to `search-page-v28` and update the README.

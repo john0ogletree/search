@@ -1,7 +1,8 @@
-// Searches the MCU film lineup in data/mcu.json. The page loads the list once
-// and searches it in the browser: no request leaves the site, and there are no
-// cookies. Films that match show under their saga and phase headings, in
-// release order.
+// Searches the MCU film lineup from data/mcu.json and the cast search index
+// data/mcu-cast-search.json, which has each film's cast names and roles as one
+// text. The page loads both files once and searches them in the browser: no
+// request leaves the site, and there are no cookies. Films that match show
+// under their saga and phase headings, in release order.
 (function () {
   'use strict';
 
@@ -49,13 +50,18 @@
     if (items || loading) return;
     loading = true;
     failed = false;
-    fetch('./data/mcu.json', { cache: 'no-cache' })
-      .then(function (response) {
-        if (!response.ok) throw new Error('bad status ' + response.status);
-        return response.json();
-      })
-      .then(function (data) {
-        var films = Array.isArray(data) ? data : [];
+    var filmsPromise = fetch('./data/mcu.json', { cache: 'no-cache' }).then(function (response) {
+      if (!response.ok) throw new Error('bad status ' + response.status);
+      return response.json();
+    });
+    // The cast index is small; when it fails, the film search still works.
+    var castPromise = fetch('./data/mcu-cast-search.json', { cache: 'no-cache' })
+      .then(function (response) { return response.ok ? response.json() : {}; })
+      .catch(function () { return {}; });
+    Promise.all([filmsPromise, castPromise])
+      .then(function (results) {
+        var films = Array.isArray(results[0]) ? results[0] : [];
+        var castText = results[1] && typeof results[1] === 'object' ? results[1] : {};
         items = films.map(function (film) {
           var title = String(film.title || '');
           var year = String(film.year || '');
@@ -67,6 +73,8 @@
             + film.order + ' of ' + films.length + ' in release order';
           if (!film.list) text += ' added to complete the MCU lineup';
           if (film.review) text += ' with a review on review.jao.life';
+          var cast = castText[slug(title)];
+          if (typeof cast === 'string' && cast) text += ' Cast: ' + cast;
           var name = title + ' (' + year + ')';
           return {
             title: name,
@@ -216,7 +224,7 @@
       mcuBox.hidden = true;
       status.textContent = '';
       empty.hidden = false;
-      empty.textContent = 'No results for “' + query + '”. Try a film title, a year, a director, a phase or a saga.';
+      empty.textContent = 'No results for “' + query + '”. Try a film title, an actor, a role, a year, a director, a phase or a saga.';
       return;
     }
     empty.hidden = true;
