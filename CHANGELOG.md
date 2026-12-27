@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 10:42 ET
+
+- Add 14 other work pages from IMDb cast lists: Raiders of the Lost Ark (1981), 12 Years a Slave (2013), Dune (2021), Crash (2004), Django Unchained (2012), Spotlight (2015), The Dark Knight Rises (2012), The Hobbit: The Desolation of Smaug (2013), Westworld (2016), Sherlock (2010), The Mandalorian (2019), Lost (2004), WandaVision (2021) and The Falcon and the Winter Soldier (2021), with each director, runtime, description and cast with roles. The films use the full IMDb cast in credits order and the TV series use the full IMDb series cast. Add 2,351 new people to `data/cast.json`, add the new titles and roles to the other work and descriptions of 233 cast members already on the site, update `data/work-cast-search.json`, change the work page description from "main cast" to "cast", bump the cache to `search-page-v35` and update the README.
+
+## 2026-12-27
+
 ### 10:31 ET
 
 - Add the rest of the IMDb cast for Stranger Things (739 people) and Game of Thrones (859 people), with each role. Replace the 30-person casts from the earlier step with the full IMDb series cast lists in IMDb order, add 1,439 new people to `data/cast.json`, add the two titles and roles to the other work and descriptions of cast members already on the site, update `data/work-cast-search.json`, bump the cache to `search-page-v34` and update the README.
