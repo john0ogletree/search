@@ -120,6 +120,7 @@
             title: name,
             site: site,
             url: WORK_URL + encodeURIComponent(String(work.id || '')),
+            text: text,
             work: true,
             year: parseInt(year, 10) || 0,
             order: null,
