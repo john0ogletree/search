@@ -10,7 +10,7 @@ The catalog has 192 entries: 39 MCU films, 56 other films, 40 other TV titles an
 
 ## How the page works
 
-The page loads `data/catalog.json` once and filters it in the browser: no request leaves the site, and there are no cookies. With an empty search box it lists every entry in three groups: MCU films in release order, other films and TV by year, and music by year. Typing looks for every typed word in the title, year, category and the short meta line. Results show under the same three headings, best match first. The `/` key jumps to the search box, Escape clears it, and the page keeps the query in the address bar as `?q=`, so a search link can be shared.
+The page loads `data/catalog.json` once and filters it in the browser: no request leaves the site, and there are no cookies. It shows 16 cards per page, in four rows of four, at every screen width. With an empty search box the entries are in this order: MCU films in release order, then other films and TV by year, then music by year. Typing looks for every typed word in the title, year, category and the short meta line; results are in the same group order, and best match first within each group. The Previous and Next buttons under the status line move between pages; they are hidden when there is one page. A new search starts on page 1. The `/` key jumps to the search box, Escape clears it, and the page keeps the query in the address bar as `?q=`, so a search link can be shared.
 
 Every page shows a notice that the site is a work in progress: a box under the heading and a line in the footer. The notice uses the `.search-wip` rule in `kernel.css`.
 
@@ -20,20 +20,20 @@ The links open other sites in a new tab. The site has no accounts, no analytics 
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet, the shared helper script and the tip widget script for offline use in the cache `search-page-v46`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the script, the catalog data, the shared stylesheet, the shared helper script and the tip widget script for offline use in the cache `search-page-v47`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that the information comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
 ## Screen sizes
 
-The page is one centred column at every width, on phones and on desktop, with the result cards in a grid of four cards per row (rows continue down the page). On small screens the card padding, gaps and text sizes shrink, but text stays at 12 px or larger. The search box, clear button, result cards and links are at least 44 px tall, and the page has no sideways scroll on phones.
+The page is one centred column at every width, on phones and on desktop, with 16 result cards on each page in four rows of four. On small screens the card padding, gaps and text sizes shrink, but text stays at 12 px or larger. In-page rows stay four cards wide on phones too. The search box, clear button, pager buttons, result cards and links are at least 44 px tall, and the page has no sideways scroll on phones.
 
 ## Files
 
 - `index.html` — the catalog page.
-- `search.js` — the filter, the result cards with links, the `/` key and the offline worker registration. It reads `data/catalog.json`.
+- `search.js` — the filter, paging (16 cards per page), the result cards with links, the `/` key and the offline worker registration. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta` and `links` (`name` and `url`).
-- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files, including the tip widget script, for offline use. The cache is named `search-page-v46`.
+- `sw.js` — keeps the catalog page, the script, the catalog data and the shared files, including the tip widget script, for offline use. The cache is named `search-page-v47`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

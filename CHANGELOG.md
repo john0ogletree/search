@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 17:03 ET
+
+- Add paging to the catalog: show 16 cards per page in four rows of four, in one grid without the group headings (each card still shows its category). The order stays MCU films in release order, then other films and TV by year, then music by year, and search results keep the same group order with the best match first within each group. Add Previous and Next buttons under the status line, hide them when there is one page, and reset to page 1 on a new search or clear. Remove the old 60-result limit on search. Bump the cache to `search-page-v47` and update the README.
+
+## 2026-12-27
+
 ### 16:52 ET
 
 - Show the catalog result cards in a four-column grid at every screen width, on phones and desktop, with tighter card spacing and 12 px text on small screens. The rules are in `kernel.css` under `.search-page`; update the screen sizes note in the README.
