@@ -2,7 +2,7 @@
 // the browser, so the site opens with no network. The network answers first
 // when there is one, and a changed file shows on the next visit.
 
-const CACHE = 'search-page-v49';
+const CACHE = 'search-page-v50';
 const CSS = 'https://css.jao.life/kernel.css';
 const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html', './search.js', './data/catalog.json'];
