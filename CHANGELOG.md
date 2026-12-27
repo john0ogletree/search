@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 15:58 ET
+
+- Add 26 more 1980s music pages to `data/music.json`: Another One Bites the Dust, Don't Stop Believin', Billie Jean, Beat It, Eye of the Tiger, Africa, Sweet Dreams (Are Made of This), Total Eclipse of the Heart, Girls Just Want to Have Fun, Every Breath You Take, Purple Rain, What's Love Got to Do with It, Take on Me, Everybody Wants to Rule the World, Don't You (Forget About Me), Livin' on a Prayer, The Final Countdown, Walk This Way, Sweet Child o' Mine, Never Gonna Give You Up, I Wanna Dance with Somebody (Who Loves Me), With or Without You, Smooth Criminal, Another Day in Paradise, Love Shack and Like a Prayer. Bump the cache to `search-page-v42` and update the README.
+
+## 2026-12-27
+
 ### 15:52 ET
 
 - Add music pages: add `data/music.json` with the song "In the Air Tonight" by Phil Collins (1981, from the album Face Value), and add `music.html` and `music.js` to show a song page at `music.html#in-the-air-tonight`. Add songs to the search under a "Music" heading, add the new files to the offline cache, bump the cache to `search-page-v41` and update the README.
