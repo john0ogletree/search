@@ -34,7 +34,7 @@ Until 26 December 2026 the search also covered the pages, reviews, updates and l
 
 ## Privacy and offline use
 
-The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v35`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
+The page sets no cookies, has no analytics and runs no trackers. The only saved value is the theme choice in this browser's local storage, under `jao-theme`. A service worker keeps the page, the film page, the scripts, the film list, the shared stylesheet and the shared helper script for offline use in the cache `search-page-v36`; the own files and the shared files are asked for from the network first, so a changed file shows on the next visit. The footer has an About this site note, a note that all the information on the site comes from public information, the updated date, links to `jao.life`, Updates and the privacy policy, and the Auto, Light and Dark theme switch from the shared helper script at `js.jao.life/site.js?v=1`.
 
 The tab icon, app icons and share card are in the `media` repo, served at `media.jao.life`, at `jao/favicon.svg`, `jao/favicon.ico`, `jao/icon-192.png`, `jao/icon-512.png`, `jao/apple-touch-icon.png` and `jao/og.png`.
 
@@ -58,7 +58,7 @@ The page is one centred column of results at every width, on phones and on deskt
 - `data/work-cast-search.json` — the cast search index for the other work pages, keyed by work id: one text with each cast member's name and role, used by `search.js`.
 - `data/cast.json` — the actors and actresses by id: `name`, `description` and `other`, a list of other films and TV with `title`, `year` and `kind` (`film` or `TV`). It holds the 8,372 people in the MCU film cast lists and the actors outside the MCU lineup who appear on an other work page.
 - `data/works.json` — films and TV outside the MCU lineup with a page: `id`, `title`, `year`, `kind`, `director`, `runtime`, `description` and `cast` (a list of `id` and `role`).
-- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the data files and the shared files for offline use. The cache is named `search-page-v35`.
+- `sw.js` — keeps the search page, the film page, the cast page, the other work page, the scripts, the data files and the shared files for offline use. The cache is named `search-page-v36`.
 - `manifest.webmanifest` — the name, colours and app icons used when the site is added to a phone home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the subdomain name for GitHub Pages.

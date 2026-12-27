@@ -6257,12 +6257,27 @@
   },
   "natalie-dormer": {
     "name": "Natalie Dormer",
-    "description": "Natalie Dormer plays Pvt. Lorraine in the Marvel Cinematic Universe, and Margaery Tyrell in Game of Thrones (2011).",
+    "description": "Natalie Dormer plays Pvt. Lorraine in the Marvel Cinematic Universe, and Margaery Tyrell in Game of Thrones (2011). Other films and TV include The Tudors, Game of Thrones, The Hunger Games: Mockingjay - Part 2 and Audrey's Children.",
     "other": [
+      {
+        "title": "The Tudors",
+        "year": "2007",
+        "kind": "TV"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Hunger Games: Mockingjay - Part 2",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Audrey's Children",
+        "year": "2024",
+        "kind": "film"
       }
     ]
   },
@@ -12208,12 +12223,27 @@
   },
   "joe-chrest": {
     "name": "Joe Chrest",
-    "description": "Joe Chrest plays Frank in the Marvel Cinematic Universe, and Ted Wheeler in Stranger Things (2016).",
+    "description": "Joe Chrest plays Frank in the Marvel Cinematic Universe, and Ted Wheeler in Stranger Things (2016). Other films and TV include 21 Jump Street, Stranger Things, Deepwater Horizon and Assassination Nation.",
     "other": [
+      {
+        "title": "21 Jump Street",
+        "year": "2012",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Deepwater Horizon",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Assassination Nation",
+        "year": "2018",
+        "kind": "film"
       }
     ]
   },
@@ -16440,12 +16470,27 @@
   },
   "peter-dinklage": {
     "name": "Peter Dinklage",
-    "description": "Peter Dinklage plays Eitri in the Marvel Cinematic Universe, and Tyrion Lannister in Game of Thrones (2011).",
+    "description": "Peter Dinklage plays Eitri in the Marvel Cinematic Universe, and Tyrion Lannister in Game of Thrones (2011). Other films and TV include The Station Agent, Game of Thrones, X-Men: Days of Future Past and Three Billboards Outside Ebbing, Missouri.",
     "other": [
+      {
+        "title": "The Station Agent",
+        "year": "2003",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "X-Men: Days of Future Past",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Three Billboards Outside Ebbing, Missouri",
+        "year": "2017",
+        "kind": "film"
       }
     ]
   },
@@ -23784,11 +23829,21 @@
   },
   "randy-havens": {
     "name": "Randy Havens",
-    "description": "Randy Havens plays Till in the Marvel Cinematic Universe, and Mr. Clarke in Stranger Things (2016).",
+    "description": "Randy Havens plays Till in the Marvel Cinematic Universe, and Mr. Clarke in Stranger Things (2016). Other films and TV include Halt and Catch Fire, Stranger Things and Grosse Pointe Garden Society.",
     "other": [
+      {
+        "title": "Halt and Catch Fire",
+        "year": "2014",
+        "kind": "TV"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Grosse Pointe Garden Society",
+        "year": "2025",
         "kind": "TV"
       }
     ]
@@ -26678,8 +26733,23 @@
   },
   "winona-ryder": {
     "name": "Winona Ryder",
-    "description": "Winona Ryder plays Joyce Byers in Stranger Things (2016).",
+    "description": "Winona Ryder plays Joyce Byers in Stranger Things (2016). Other films and TV include Heathers, Dracula, Little Women and Stranger Things.",
     "other": [
+      {
+        "title": "Heathers",
+        "year": "1988",
+        "kind": "film"
+      },
+      {
+        "title": "Dracula",
+        "year": "1992",
+        "kind": "film"
+      },
+      {
+        "title": "Little Women",
+        "year": "1994",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
@@ -26689,96 +26759,231 @@
   },
   "finn-wolfhard": {
     "name": "Finn Wolfhard",
-    "description": "Finn Wolfhard plays Mike Wheeler in Stranger Things (2016).",
+    "description": "Finn Wolfhard plays Mike Wheeler in Stranger Things (2016). Other films and TV include Stranger Things, It, Ghostbusters: Afterlife and Guillermo del Toro's Pinocchio.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "It",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Ghostbusters: Afterlife",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Guillermo del Toro's Pinocchio",
+        "year": "2022",
+        "kind": "film"
       }
     ]
   },
   "millie-bobby-brown": {
     "name": "Millie Bobby Brown",
-    "description": "Millie Bobby Brown plays Eleven/Jane Hopper in Stranger Things (2016).",
+    "description": "Millie Bobby Brown plays Eleven/Jane Hopper in Stranger Things (2016). Other films and TV include Stranger Things, Godzilla: King of the Monsters, Enola Holmes and Enola Holmes 2.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Godzilla: King of the Monsters",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Enola Holmes",
+        "year": "2020",
+        "kind": "film"
+      },
+      {
+        "title": "Enola Holmes 2",
+        "year": "2022",
+        "kind": "film"
       }
     ]
   },
   "gaten-matarazzo": {
     "name": "Gaten Matarazzo",
-    "description": "Gaten Matarazzo plays Dustin Henderson in Stranger Things (2016).",
+    "description": "Gaten Matarazzo plays Dustin Henderson in Stranger Things (2016). Other films and TV include Stranger Things, Lego Star Wars: Rebuild the Galaxy, Animal Farm and Pizza Movie.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Lego Star Wars: Rebuild the Galaxy",
+        "year": "2024",
+        "kind": "TV"
+      },
+      {
+        "title": "Animal Farm",
+        "year": "2025",
+        "kind": "film"
+      },
+      {
+        "title": "Pizza Movie",
+        "year": "2026",
+        "kind": "film"
       }
     ]
   },
   "caleb-mclaughlin": {
     "name": "Caleb McLaughlin",
-    "description": "Caleb McLaughlin plays Lucas Sinclair in Stranger Things (2016).",
+    "description": "Caleb McLaughlin plays Lucas Sinclair in Stranger Things (2016). Other films and TV include Stranger Things, The New Edition Story, The Deliverance and GOAT.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "The New Edition Story",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "The Deliverance",
+        "year": "2024",
+        "kind": "film"
+      },
+      {
+        "title": "GOAT",
+        "year": "2026",
+        "kind": "film"
       }
     ]
   },
   "natalia-dyer": {
     "name": "Natalia Dyer",
-    "description": "Natalia Dyer plays Nancy Wheeler in Stranger Things (2016).",
+    "description": "Natalia Dyer plays Nancy Wheeler in Stranger Things (2016). Other films and TV include Stranger Things, Yes, God, Yes, Tuscaloosa and Things Heard & Seen.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Yes, God, Yes",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Tuscaloosa",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Things Heard & Seen",
+        "year": "2021",
+        "kind": "film"
       }
     ]
   },
   "charlie-heaton": {
     "name": "Charlie Heaton",
-    "description": "Charlie Heaton plays Jonathan Byers in Stranger Things (2016).",
+    "description": "Charlie Heaton plays Jonathan Byers in Stranger Things (2016). Other films and TV include Stranger Things, As You Are, Shut In and The New Mutants.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "As You Are",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Shut In",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "The New Mutants",
+        "year": "2020",
+        "kind": "film"
       }
     ]
   },
   "joe-keery": {
     "name": "Joe Keery",
-    "description": "Joe Keery plays Steve Harrington in Stranger Things (2016).",
+    "description": "Joe Keery plays Steve Harrington in Stranger Things (2016). Other films and TV include Stranger Things, Spree, Free Guy and Cold Storage.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Spree",
+        "year": "2020",
+        "kind": "film"
+      },
+      {
+        "title": "Free Guy",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "Cold Storage",
+        "year": "2026",
+        "kind": "film"
       }
     ]
   },
   "noah-schnapp": {
     "name": "Noah Schnapp",
-    "description": "Noah Schnapp plays Will Byers in Stranger Things (2016).",
+    "description": "Noah Schnapp plays Will Byers in Stranger Things (2016). Other films and TV include Bridge of Spies, Stranger Things, Abe and Waiting for Anya.",
     "other": [
+      {
+        "title": "Bridge of Spies",
+        "year": "2015",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Abe",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Waiting for Anya",
+        "year": "2020",
+        "kind": "film"
       }
     ]
   },
   "cara-buono": {
     "name": "Cara Buono",
-    "description": "Cara Buono plays Karen Wheeler in Stranger Things (2016).",
+    "description": "Cara Buono plays Karen Wheeler in Stranger Things (2016). Other films and TV include The Sopranos, Mad Men, Person of Interest and Stranger Things.",
     "other": [
+      {
+        "title": "The Sopranos",
+        "year": "1999",
+        "kind": "TV"
+      },
+      {
+        "title": "Mad Men",
+        "year": "2007",
+        "kind": "TV"
+      },
+      {
+        "title": "Person of Interest",
+        "year": "2011",
+        "kind": "TV"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
@@ -26788,52 +26993,127 @@
   },
   "priah-ferguson": {
     "name": "Priah Ferguson",
-    "description": "Priah Ferguson plays Erica Sinclair in Stranger Things (2016).",
+    "description": "Priah Ferguson plays Erica Sinclair in Stranger Things (2016). Other films and TV include Stranger Things, The Curse of Bridge Hollow, Glitter Ain't Gold and My Dad the Bounty Hunter.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "The Curse of Bridge Hollow",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Glitter Ain't Gold",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "My Dad the Bounty Hunter",
+        "year": "2023",
         "kind": "TV"
       }
     ]
   },
   "maya-hawke": {
     "name": "Maya Hawke",
-    "description": "Maya Hawke plays Robin Buckley in Stranger Things (2016).",
+    "description": "Maya Hawke plays Robin Buckley in Stranger Things (2016). Other films and TV include Stranger Things, Do Revenge, Inside Out 2 and The Hunger Games: Sunrise on the Reaping.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Do Revenge",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Inside Out 2",
+        "year": "2024",
+        "kind": "film"
+      },
+      {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "year": "2026",
+        "kind": "film"
       }
     ]
   },
   "brett-gelman": {
     "name": "Brett Gelman",
-    "description": "Brett Gelman plays Murray Bauman/Murray in Stranger Things (2016).",
+    "description": "Brett Gelman plays Murray Bauman/Murray in Stranger Things (2016). Other films and TV include The Other Guys, A Very Harold & Kumar Christmas, Stranger Things and Boy Kills World.",
     "other": [
+      {
+        "title": "The Other Guys",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "A Very Harold & Kumar Christmas",
+        "year": "2011",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Boy Kills World",
+        "year": "2023",
+        "kind": "film"
       }
     ]
   },
   "dacre-montgomery": {
     "name": "Dacre Montgomery",
-    "description": "Dacre Montgomery plays Billy Hargrove in Stranger Things (2016).",
+    "description": "Dacre Montgomery plays Billy Hargrove in Stranger Things (2016). Other films and TV include Stranger Things, Elvis, Went Up the Hill and Dead Man's Wire.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Elvis",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Went Up the Hill",
+        "year": "2024",
+        "kind": "film"
+      },
+      {
+        "title": "Dead Man's Wire",
+        "year": "2025",
+        "kind": "film"
       }
     ]
   },
   "paul-reiser": {
     "name": "Paul Reiser",
-    "description": "Paul Reiser plays Dr. Sam Owens in Stranger Things (2016).",
+    "description": "Paul Reiser plays Dr. Sam Owens in Stranger Things (2016). Other films and TV include Aliens, Mad About You, Whiplash and Stranger Things.",
     "other": [
+      {
+        "title": "Aliens",
+        "year": "1986",
+        "kind": "film"
+      },
+      {
+        "title": "Mad About You",
+        "year": "1992",
+        "kind": "TV"
+      },
+      {
+        "title": "Whiplash",
+        "year": "2014",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
@@ -26859,12 +27139,27 @@
   },
   "rob-morgan": {
     "name": "Rob Morgan",
-    "description": "Rob Morgan plays Officer Powell/Chief Powell in Stranger Things (2016).",
+    "description": "Rob Morgan plays Officer Powell/Chief Powell in Stranger Things (2016). Other films and TV include Stranger Things, Mudbound, Bull and Don't Look Up.",
     "other": [
       {
         "title": "Stranger Things",
         "year": "2016",
         "kind": "TV"
+      },
+      {
+        "title": "Mudbound",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Bull",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Don't Look Up",
+        "year": "2021",
+        "kind": "film"
       }
     ]
   },
@@ -26892,10 +27187,25 @@
   },
   "catherine-curtin": {
     "name": "Catherine Curtin",
-    "description": "Catherine Curtin plays Claudia Henderson in Stranger Things (2016).",
+    "description": "Catherine Curtin plays Claudia Henderson in Stranger Things (2016). Other films and TV include Homeland, Orange Is the New Black, Stranger Things and Insecure.",
     "other": [
       {
+        "title": "Homeland",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Orange Is the New Black",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
         "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Insecure",
         "year": "2016",
         "kind": "TV"
       }
@@ -26919,8 +27229,18 @@
   },
   "aimee-mullins": {
     "name": "Aimee Mullins",
-    "description": "Aimee Mullins plays Terry Ives in Stranger Things (2016).",
+    "description": "Aimee Mullins plays Terry Ives in Stranger Things (2016). Other films and TV include Young Ones, Appropriate Behavior and Stranger Things.",
     "other": [
+      {
+        "title": "Young Ones",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Appropriate Behavior",
+        "year": "2014",
+        "kind": "film"
+      },
       {
         "title": "Stranger Things",
         "year": "2016",
@@ -27154,107 +27474,257 @@
   },
   "lena-headey": {
     "name": "Lena Headey",
-    "description": "Lena Headey plays Cersei Lannister in Game of Thrones (2011).",
+    "description": "Lena Headey plays Cersei Lannister in Game of Thrones (2011). Other films and TV include 300, Game of Thrones, The Mortal Instruments: City of Bones and Pride and Prejudice and Zombies.",
     "other": [
+      {
+        "title": "300",
+        "year": "2006",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Mortal Instruments: City of Bones",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Pride and Prejudice and Zombies",
+        "year": "2016",
+        "kind": "film"
       }
     ]
   },
   "emilia-clarke": {
     "name": "Emilia Clarke",
-    "description": "Emilia Clarke plays Daenerys Targaryen in Game of Thrones (2011).",
+    "description": "Emilia Clarke plays Daenerys Targaryen in Game of Thrones (2011). Other films and TV include Game of Thrones, Terminator Genisys, Me Before You and Solo: A Star Wars Story.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Terminator Genisys",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Me Before You",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Solo: A Star Wars Story",
+        "year": "2018",
+        "kind": "film"
       }
     ]
   },
   "sophie-turner": {
     "name": "Sophie Turner",
-    "description": "Sophie Turner plays Sansa Stark in Game of Thrones (2011).",
+    "description": "Sophie Turner plays Sansa Stark in Game of Thrones (2011). Other films and TV include Game of Thrones, Barely Lethal, X-Men: Apocalypse and X-Men: Dark Phoenix.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Barely Lethal",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "X-Men: Apocalypse",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "X-Men: Dark Phoenix",
+        "year": "2019",
+        "kind": "film"
       }
     ]
   },
   "maisie-williams": {
     "name": "Maisie Williams",
-    "description": "Maisie Williams plays Arya Stark in Game of Thrones (2011).",
+    "description": "Maisie Williams plays Arya Stark in Game of Thrones (2011). Other films and TV include Game of Thrones, The Falling, The Book of Love and The New Mutants.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Falling",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "The Book of Love",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "The New Mutants",
+        "year": "2020",
+        "kind": "film"
       }
     ]
   },
   "nikolaj-coster-waldau": {
     "name": "Nikolaj Coster-Waldau",
-    "description": "Nikolaj Coster-Waldau plays Jaime Lannister in Game of Thrones (2011).",
+    "description": "Nikolaj Coster-Waldau plays Jaime Lannister in Game of Thrones (2011). Other films and TV include Nightwatch, Game of Thrones, Oblivion and Gods of Egypt.",
     "other": [
+      {
+        "title": "Nightwatch",
+        "year": "1994",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Oblivion",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "Gods of Egypt",
+        "year": "2016",
+        "kind": "film"
       }
     ]
   },
   "iain-glen": {
     "name": "Iain Glen",
-    "description": "Iain Glen plays Jorah Mormont in Game of Thrones (2011).",
+    "description": "Iain Glen plays Jorah Mormont in Game of Thrones (2011). Other films and TV include Jack Taylor, Game of Thrones, Mrs. Wilson and The Windermere Children.",
     "other": [
+      {
+        "title": "Jack Taylor",
+        "year": "2010",
+        "kind": "TV"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Mrs. Wilson",
+        "year": "2018",
+        "kind": "TV"
+      },
+      {
+        "title": "The Windermere Children",
+        "year": "2020",
+        "kind": "film"
       }
     ]
   },
   "john-bradley": {
     "name": "John Bradley",
-    "description": "John Bradley plays Samwell Tarly in Game of Thrones (2011).",
+    "description": "John Bradley plays Samwell Tarly in Game of Thrones (2011). Other films and TV include Game of Thrones, Patient Zero, Moonfall and Marry Me.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Patient Zero",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Moonfall",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Marry Me",
+        "year": "2022",
+        "kind": "film"
       }
     ]
   },
   "alfie-allen": {
     "name": "Alfie Allen",
-    "description": "Alfie Allen plays Theon Greyjoy in Game of Thrones (2011).",
+    "description": "Alfie Allen plays Theon Greyjoy in Game of Thrones (2011). Other films and TV include The Other Boleyn Girl, Game of Thrones, John Wick and The Predator.",
     "other": [
+      {
+        "title": "The Other Boleyn Girl",
+        "year": "2008",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "John Wick",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "The Predator",
+        "year": "2018",
+        "kind": "film"
       }
     ]
   },
   "conleth-hill": {
     "name": "Conleth Hill",
-    "description": "Conleth Hill plays Lord Varys in Game of Thrones (2011).",
+    "description": "Conleth Hill plays Lord Varys in Game of Thrones (2011). Other films and TV include Whatever Works, Game of Thrones, Salmon Fishing in the Yemen and The Isle.",
     "other": [
+      {
+        "title": "Whatever Works",
+        "year": "2009",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Salmon Fishing in the Yemen",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "The Isle",
+        "year": "2018",
+        "kind": "film"
       }
     ]
   },
   "liam-cunningham": {
     "name": "Liam Cunningham",
-    "description": "Liam Cunningham plays Davos Seaworth in Game of Thrones (2011).",
+    "description": "Liam Cunningham plays Davos Seaworth in Game of Thrones (2011). Other films and TV include The Wind That Shakes the Barley, Hunger, Clash of the Titans and Game of Thrones.",
     "other": [
+      {
+        "title": "The Wind That Shakes the Barley",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Hunger",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Clash of the Titans",
+        "year": "2010",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
@@ -27264,12 +27734,27 @@
   },
   "gwendoline-christie": {
     "name": "Gwendoline Christie",
-    "description": "Gwendoline Christie plays Brienne of Tarth in Game of Thrones (2011).",
+    "description": "Gwendoline Christie plays Brienne of Tarth in Game of Thrones (2011). Other films and TV include Game of Thrones, Star Wars: Episode VII - The Force Awakens, The Hunger Games: Mockingjay - Part 2 and Star Wars: Episode VIII - The Last Jedi.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Star Wars: Episode VII - The Force Awakens",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "The Hunger Games: Mockingjay - Part 2",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Star Wars: Episode VIII - The Last Jedi",
+        "year": "2017",
+        "kind": "film"
       }
     ]
   },
@@ -27291,96 +27776,231 @@
   },
   "isaac-hempstead-wright": {
     "name": "Isaac Hempstead Wright",
-    "description": "Isaac Hempstead Wright plays Bran Stark in Game of Thrones (2011).",
+    "description": "Isaac Hempstead Wright plays Bran Stark in Game of Thrones (2011). Other films and TV include Game of Thrones, The Awakening, The Boxtrolls and Voyagers.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Awakening",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "The Boxtrolls",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Voyagers",
+        "year": "2021",
+        "kind": "film"
       }
     ]
   },
   "rory-mccann": {
     "name": "Rory McCann",
-    "description": "Rory McCann plays Sandor 'The Hound' Clegane in Game of Thrones (2011).",
+    "description": "Rory McCann plays Sandor 'The Hound' Clegane in Game of Thrones (2011). Other films and TV include Hot Fuzz, Game of Thrones, Slow West and Jumanji: The Next Level.",
     "other": [
+      {
+        "title": "Hot Fuzz",
+        "year": "2007",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Slow West",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Jumanji: The Next Level",
+        "year": "2019",
+        "kind": "film"
       }
     ]
   },
   "nathalie-emmanuel": {
     "name": "Nathalie Emmanuel",
-    "description": "Nathalie Emmanuel plays Missandei in Game of Thrones (2011).",
+    "description": "Nathalie Emmanuel plays Missandei in Game of Thrones (2011). Other films and TV include Game of Thrones, Furious 7, Maze Runner: The Scorch Trials and Megalopolis.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Furious 7",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Maze Runner: The Scorch Trials",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Megalopolis",
+        "year": "2024",
+        "kind": "film"
       }
     ]
   },
   "jerome-flynn": {
     "name": "Jerome Flynn",
-    "description": "Jerome Flynn plays Bronn in Game of Thrones (2011).",
+    "description": "Jerome Flynn plays Bronn in Game of Thrones (2011). Other films and TV include Game of Thrones, Black Mirror, Ripper Street and John Wick: Chapter 3 - Parabellum.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Black Mirror",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Ripper Street",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "John Wick: Chapter 3 - Parabellum",
+        "year": "2019",
+        "kind": "film"
       }
     ]
   },
   "daniel-portman": {
     "name": "Daniel Portman",
-    "description": "Daniel Portman plays Podrick Payne in Game of Thrones (2011).",
+    "description": "Daniel Portman plays Podrick Payne in Game of Thrones (2011). Other films and TV include Game of Thrones, Black Mirror, Vigil and Karen Pirie.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Black Mirror",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Vigil",
+        "year": "2021",
+        "kind": "TV"
+      },
+      {
+        "title": "Karen Pirie",
+        "year": "2022",
         "kind": "TV"
       }
     ]
   },
   "jacob-anderson": {
     "name": "Jacob Anderson",
-    "description": "Jacob Anderson plays Grey Worm in Game of Thrones (2011).",
+    "description": "Jacob Anderson plays Grey Worm in Game of Thrones (2011). Other films and TV include 4.3.2.1., Game of Thrones, Overlord and Interview with the Vampire.",
     "other": [
+      {
+        "title": "4.3.2.1.",
+        "year": "2010",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Overlord",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Interview with the Vampire",
+        "year": "2022",
         "kind": "TV"
       }
     ]
   },
   "ben-crompton": {
     "name": "Ben Crompton",
-    "description": "Ben Crompton plays Eddison Tollett in Game of Thrones (2011).",
+    "description": "Ben Crompton plays Eddison Tollett in Game of Thrones (2011). Other films and TV include 102 Dalmatians, Game of Thrones, Kill List and Rebecca.",
     "other": [
+      {
+        "title": "102 Dalmatians",
+        "year": "2000",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Kill List",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Rebecca",
+        "year": "2020",
+        "kind": "film"
       }
     ]
   },
   "kristofer-hivju": {
     "name": "Kristofer Hivju",
-    "description": "Kristofer Hivju plays Tormund Giantsbane in Game of Thrones (2011).",
+    "description": "Kristofer Hivju plays Tormund Giantsbane in Game of Thrones (2011). Other films and TV include Game of Thrones, The Thing, Force Majeure and In Order of Disappearance.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Thing",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Force Majeure",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "In Order of Disappearance",
+        "year": "2014",
+        "kind": "film"
       }
     ]
   },
   "julian-glover": {
     "name": "Julian Glover",
-    "description": "Julian Glover plays Grand Maester Pycelle in Game of Thrones (2011).",
+    "description": "Julian Glover plays Grand Maester Pycelle in Game of Thrones (2011). Other films and TV include Star Wars: Episode V - The Empire Strikes Back, For Your Eyes Only, Indiana Jones and the Last Crusade and Game of Thrones.",
     "other": [
+      {
+        "title": "Star Wars: Episode V - The Empire Strikes Back",
+        "year": "1980",
+        "kind": "film"
+      },
+      {
+        "title": "For Your Eyes Only",
+        "year": "1981",
+        "kind": "film"
+      },
+      {
+        "title": "Indiana Jones and the Last Crusade",
+        "year": "1989",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
@@ -27390,8 +28010,23 @@
   },
   "carice-van-houten": {
     "name": "Carice van Houten",
-    "description": "Carice van Houten plays Melisandre in Game of Thrones (2011).",
+    "description": "Carice van Houten plays Melisandre in Game of Thrones (2011). Other films and TV include Black Book, Valkyrie, Repo Men and Game of Thrones.",
     "other": [
+      {
+        "title": "Black Book",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Valkyrie",
+        "year": "2008",
+        "kind": "film"
+      },
+      {
+        "title": "Repo Men",
+        "year": "2010",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
@@ -27401,56 +28036,131 @@
   },
   "charles-dance": {
     "name": "Charles Dance",
-    "description": "Charles Dance plays Tywin Lannister in Game of Thrones (2011).",
+    "description": "Charles Dance plays Tywin Lannister in Game of Thrones (2011). Other films and TV include Alien³, Gosford Park, Game of Thrones and The Imitation Game.",
     "other": [
+      {
+        "title": "Alien³",
+        "year": "1992",
+        "kind": "film"
+      },
+      {
+        "title": "Gosford Park",
+        "year": "2001",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "The Imitation Game",
+        "year": "2014",
+        "kind": "film"
       }
     ]
   },
   "jack-gleeson": {
     "name": "Jack Gleeson",
-    "description": "Jack Gleeson plays Joffrey Baratheon in Game of Thrones (2011).",
+    "description": "Jack Gleeson plays Joffrey Baratheon in Game of Thrones (2011). Other films and TV include Batman Begins, Game of Thrones, In the Land of Saints and Sinners and House of Guinness.",
     "other": [
+      {
+        "title": "Batman Begins",
+        "year": "2005",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "In the Land of Saints and Sinners",
+        "year": "2023",
+        "kind": "film"
+      },
+      {
+        "title": "House of Guinness",
+        "year": "2025",
         "kind": "TV"
       }
     ]
   },
   "hannah-murray": {
     "name": "Hannah Murray",
-    "description": "Hannah Murray plays Gilly in Game of Thrones (2011).",
+    "description": "Hannah Murray plays Gilly in Game of Thrones (2011). Other films and TV include Game of Thrones, God Help the Girl, Bridgend and Detroit.",
     "other": [
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "God Help the Girl",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Bridgend",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Detroit",
+        "year": "2017",
+        "kind": "film"
       }
     ]
   },
   "michelle-fairley": {
     "name": "Michelle Fairley",
-    "description": "Michelle Fairley plays Catelyn Stark in Game of Thrones (2011).",
+    "description": "Michelle Fairley plays Catelyn Stark in Game of Thrones (2011). Other films and TV include Harry Potter and the Deathly Hallows: Part 1, Game of Thrones, Philomena and In the Heart of the Sea.",
     "other": [
+      {
+        "title": "Harry Potter and the Deathly Hallows: Part 1",
+        "year": "2010",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Philomena",
+        "year": "2013",
+        "kind": "film"
+      },
+      {
+        "title": "In the Heart of the Sea",
+        "year": "2015",
+        "kind": "film"
       }
     ]
   },
   "ian-mcelhinney": {
     "name": "Ian McElhinney",
-    "description": "Ian McElhinney plays Barristan Selmy in Game of Thrones (2011).",
+    "description": "Ian McElhinney plays Barristan Selmy in Game of Thrones (2011). Other films and TV include Hamlet, City of Ember, Game of Thrones and Rogue One: A Star Wars Story.",
     "other": [
+      {
+        "title": "Hamlet",
+        "year": "1996",
+        "kind": "film"
+      },
+      {
+        "title": "City of Ember",
+        "year": "2008",
+        "kind": "film"
+      },
       {
         "title": "Game of Thrones",
         "year": "2011",
         "kind": "TV"
+      },
+      {
+        "title": "Rogue One: A Star Wars Story",
+        "year": "2016",
+        "kind": "film"
       }
     ]
   },
@@ -27960,78 +28670,398 @@
   },
   "stephen-dillane": {
     "name": "Stephen Dillane",
-    "description": "Stephen Dillane plays Stannis Baratheon in Game of Thrones (2011).",
-    "other": []
+    "description": "Stephen Dillane plays Stannis Baratheon in Game of Thrones (2011). Other films and TV include Spy Game, The Hours, Game of Thrones and Darkest Hour.",
+    "other": [
+      {
+        "title": "Spy Game",
+        "year": "2001",
+        "kind": "film"
+      },
+      {
+        "title": "The Hours",
+        "year": "2002",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Darkest Hour",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
   },
   "joe-dempsie": {
     "name": "Joe Dempsie",
-    "description": "Joe Dempsie plays Gendry in Game of Thrones (2011).",
-    "other": []
+    "description": "Joe Dempsie plays Gendry in Game of Thrones (2011). Other films and TV include Skins, Game of Thrones, Blitz and Monsters: Dark Continent.",
+    "other": [
+      {
+        "title": "Skins",
+        "year": "2007",
+        "kind": "TV"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Blitz",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Monsters: Dark Continent",
+        "year": "2014",
+        "kind": "film"
+      }
+    ]
   },
   "kristian-nairn": {
     "name": "Kristian Nairn",
-    "description": "Kristian Nairn plays Hodor in Game of Thrones (2011).",
-    "other": []
+    "description": "Kristian Nairn plays Hodor in Game of Thrones (2011). Other films and TV include Game of Thrones, Ripper Street, The Appearance and Our Flag Means Death.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Ripper Street",
+        "year": "2012",
+        "kind": "TV"
+      },
+      {
+        "title": "The Appearance",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Our Flag Means Death",
+        "year": "2022",
+        "kind": "TV"
+      }
+    ]
   },
   "anton-lesser": {
     "name": "Anton Lesser",
-    "description": "Anton Lesser plays Qyburn in Game of Thrones (2011).",
-    "other": []
+    "description": "Anton Lesser plays Qyburn in Game of Thrones (2011). Other films and TV include Miss Potter, Game of Thrones, Pirates of the Caribbean: On Stranger Tides and Disobedience.",
+    "other": [
+      {
+        "title": "Miss Potter",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Pirates of the Caribbean: On Stranger Tides",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Disobedience",
+        "year": "2017",
+        "kind": "film"
+      }
+    ]
   },
   "mark-stanley": {
     "name": "Mark Stanley",
-    "description": "Mark Stanley plays Grenn in Game of Thrones (2011).",
-    "other": []
+    "description": "Mark Stanley plays Grenn in Game of Thrones (2011). Other films and TV include Game of Thrones, Dark River, Run and Sulphur and White.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Dark River",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Run",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Sulphur and White",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
   },
   "finn-jones": {
     "name": "Finn Jones",
-    "description": "Finn Jones plays Loras Tyrell in Game of Thrones (2011).",
-    "other": []
+    "description": "Finn Jones plays Loras Tyrell in Game of Thrones (2011). Other films and TV include Game of Thrones, Iron Fist, Awake and The Visitor.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Iron Fist",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Awake",
+        "year": "2021",
+        "kind": "film"
+      },
+      {
+        "title": "The Visitor",
+        "year": "2022",
+        "kind": "film"
+      }
+    ]
   },
   "sibel-kekilli": {
     "name": "Sibel Kekilli",
-    "description": "Sibel Kekilli plays Shae in Game of Thrones (2011).",
-    "other": []
+    "description": "Sibel Kekilli plays Shae in Game of Thrones (2011). Other films and TV include Tatort, Head-On, When We Leave and Game of Thrones.",
+    "other": [
+      {
+        "title": "Tatort",
+        "year": "1970",
+        "kind": "TV"
+      },
+      {
+        "title": "Head-On",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "When We Leave",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      }
+    ]
   },
   "iwan-rheon": {
     "name": "Iwan Rheon",
-    "description": "Iwan Rheon plays Ramsay Bolton/Ramsay Snow in Game of Thrones (2011).",
-    "other": []
+    "description": "Iwan Rheon plays Ramsay Bolton/Ramsay Snow in Game of Thrones (2011). Other films and TV include Misfits, Game of Thrones, Wasteland and The Dirt.",
+    "other": [
+      {
+        "title": "Misfits",
+        "year": "2009",
+        "kind": "TV"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Wasteland",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "The Dirt",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
   },
   "michael-mcelhatton": {
     "name": "Michael McElhatton",
-    "description": "Michael McElhatton plays Roose Bolton in Game of Thrones (2011).",
-    "other": []
+    "description": "Michael McElhatton plays Roose Bolton in Game of Thrones (2011). Other films and TV include Game of Thrones, Jack Ryan, Chernobyl and The Long Shadow.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Jack Ryan",
+        "year": "2018",
+        "kind": "TV"
+      },
+      {
+        "title": "Chernobyl",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "The Long Shadow",
+        "year": "2023",
+        "kind": "TV"
+      }
+    ]
   },
   "owen-teale": {
     "name": "Owen Teale",
-    "description": "Owen Teale plays Alliser Thorne in Game of Thrones (2011).",
-    "other": []
+    "description": "Owen Teale plays Alliser Thorne in Game of Thrones (2011). Other films and TV include Robin Hood, Torchwood, Game of Thrones and Something Pointless.",
+    "other": [
+      {
+        "title": "Robin Hood",
+        "year": "1991",
+        "kind": "film"
+      },
+      {
+        "title": "Torchwood",
+        "year": "2006",
+        "kind": "TV"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Something Pointless",
+        "year": "2026",
+        "kind": "film"
+      }
+    ]
   },
   "michiel-huisman": {
     "name": "Michiel Huisman",
-    "description": "Michiel Huisman plays Daario Naharis in Game of Thrones (2011).",
-    "other": []
+    "description": "Michiel Huisman plays Daario Naharis in Game of Thrones (2011). Other films and TV include Game of Thrones, The Invitation, Echo 3 and Rebel Moon - Part One: A Child of Fire.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "The Invitation",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Echo 3",
+        "year": "2022",
+        "kind": "TV"
+      },
+      {
+        "title": "Rebel Moon - Part One: A Child of Fire",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
   },
   "diana-rigg": {
     "name": "Diana Rigg",
-    "description": "Diana Rigg plays Olenna Tyrell in Game of Thrones (2011).",
-    "other": []
+    "description": "Diana Rigg plays Olenna Tyrell in Game of Thrones (2011). Other films and TV include On Her Majesty's Secret Service, The Painted Veil, Game of Thrones and Last Night in Soho.",
+    "other": [
+      {
+        "title": "On Her Majesty's Secret Service",
+        "year": "1969",
+        "kind": "film"
+      },
+      {
+        "title": "The Painted Veil",
+        "year": "2006",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Last Night in Soho",
+        "year": "2021",
+        "kind": "film"
+      }
+    ]
   },
   "dean-charles-chapman": {
     "name": "Dean-Charles Chapman",
-    "description": "Dean-Charles Chapman plays Tommen Baratheon/Martyn Lannister in Game of Thrones (2011).",
-    "other": []
+    "description": "Dean-Charles Chapman plays Tommen Baratheon/Martyn Lannister in Game of Thrones (2011). Other films and TV include Game of Thrones, Before I Go to Sleep, 1917 and Blinded by the Light.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Before I Go to Sleep",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "1917",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Blinded by the Light",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
   },
   "rose-leslie": {
     "name": "Rose Leslie",
-    "description": "Rose Leslie plays Ygritte in Game of Thrones (2011).",
-    "other": []
+    "description": "Rose Leslie plays Ygritte in Game of Thrones (2011). Other films and TV include Game of Thrones, Honeymoon, The Last Witch Hunter and Morgan.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Honeymoon",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "The Last Witch Hunter",
+        "year": "2015",
+        "kind": "film"
+      },
+      {
+        "title": "Morgan",
+        "year": "2016",
+        "kind": "film"
+      }
+    ]
   },
   "tom-wlaschiha": {
     "name": "Tom Wlaschiha",
-    "description": "Tom Wlaschiha plays Jaqen H'ghar in Game of Thrones (2011) and Dmitri Antonov in Stranger Things (2016).",
-    "other": []
+    "description": "Tom Wlaschiha plays Jaqen H'ghar in Game of Thrones (2011) and Dmitri Antonov in Stranger Things (2016). Other films and TV include Game of Thrones, Resistance, Crossing Lines, Mr. Turner and Stranger Things.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Resistance",
+        "year": "2011",
+        "kind": "film"
+      },
+      {
+        "title": "Crossing Lines",
+        "year": "2013",
+        "kind": "TV"
+      },
+      {
+        "title": "Mr. Turner",
+        "year": "2014",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "hafor-julius-bjornsson": {
     "name": "Hafþór Júlíus Björnsson",
@@ -28050,8 +29080,29 @@
   },
   "gemma-whelan": {
     "name": "Gemma Whelan",
-    "description": "Gemma Whelan plays Yara Greyjoy in Game of Thrones (2011).",
-    "other": []
+    "description": "Gemma Whelan plays Yara Greyjoy in Game of Thrones (2011). Other films and TV include The Wolfman, Gulliver's Travels, Game of Thrones and Emma.",
+    "other": [
+      {
+        "title": "The Wolfman",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Gulliver's Travels",
+        "year": "2010",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Emma.",
+        "year": "2020",
+        "kind": "film"
+      }
+    ]
   },
   "natalia-tena": {
     "name": "Natalia Tena",
@@ -28066,8 +29117,29 @@
   },
   "ellie-kendrick": {
     "name": "Ellie Kendrick",
-    "description": "Ellie Kendrick plays Meera Reed in Game of Thrones (2011).",
-    "other": []
+    "description": "Ellie Kendrick plays Meera Reed in Game of Thrones (2011). Other films and TV include An Education, Game of Thrones, Cheerful Weather for the Wedding and The Levelling.",
+    "other": [
+      {
+        "title": "An Education",
+        "year": "2009",
+        "kind": "film"
+      },
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Cheerful Weather for the Wedding",
+        "year": "2012",
+        "kind": "film"
+      },
+      {
+        "title": "The Levelling",
+        "year": "2016",
+        "kind": "film"
+      }
+    ]
   },
   "ian-whyte": {
     "name": "Ian Whyte",
@@ -28106,8 +29178,29 @@
   },
   "indira-varma": {
     "name": "Indira Varma",
-    "description": "Indira Varma plays Ellaria Sand in Game of Thrones (2011).",
-    "other": []
+    "description": "Indira Varma plays Ellaria Sand in Game of Thrones (2011). Other films and TV include Game of Thrones, This Way Up, Obi-Wan Kenobi and Obsession.",
+    "other": [
+      {
+        "title": "Game of Thrones",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "This Way Up",
+        "year": "2019",
+        "kind": "TV"
+      },
+      {
+        "title": "Obi-Wan Kenobi",
+        "year": "2022",
+        "kind": "TV"
+      },
+      {
+        "title": "Obsession",
+        "year": "2023",
+        "kind": "TV"
+      }
+    ]
   },
   "ron-donachie": {
     "name": "Ron Donachie",
@@ -32072,8 +33165,29 @@
   },
   "linda-hamilton": {
     "name": "Linda Hamilton",
-    "description": "Linda Hamilton plays Dr. Kay in Stranger Things (2016).",
-    "other": []
+    "description": "Linda Hamilton plays Dr. Kay in Stranger Things (2016). Other films and TV include The Terminator, Terminator 2: Judgment Day, Stranger Things and Terminator: Dark Fate.",
+    "other": [
+      {
+        "title": "The Terminator",
+        "year": "1984",
+        "kind": "film"
+      },
+      {
+        "title": "Terminator 2: Judgment Day",
+        "year": "1991",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Terminator: Dark Fate",
+        "year": "2019",
+        "kind": "film"
+      }
+    ]
   },
   "linnea-berthelsen": {
     "name": "Linnea Berthelsen",
@@ -32082,8 +33196,29 @@
   },
   "eduardo-franco": {
     "name": "Eduardo Franco",
-    "description": "Eduardo Franco plays Argyle in Stranger Things (2016).",
-    "other": []
+    "description": "Eduardo Franco plays Argyle in Stranger Things (2016). Other films and TV include Stranger Things, The Package, Booksmart and Hoppers.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "The Package",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Booksmart",
+        "year": "2019",
+        "kind": "film"
+      },
+      {
+        "title": "Hoppers",
+        "year": "2026",
+        "kind": "film"
+      }
+    ]
   },
   "nell-fisher": {
     "name": "Nell Fisher",
@@ -32092,13 +33227,55 @@
   },
   "mason-dye": {
     "name": "Mason Dye",
-    "description": "Mason Dye plays Jason Carver in Stranger Things (2016).",
-    "other": []
+    "description": "Mason Dye plays Jason Carver in Stranger Things (2016). Other films and TV include Teen Wolf, Bosch, V.C. Andrews' Dollanganger Saga and Stranger Things.",
+    "other": [
+      {
+        "title": "Teen Wolf",
+        "year": "2011",
+        "kind": "TV"
+      },
+      {
+        "title": "Bosch",
+        "year": "2014",
+        "kind": "TV"
+      },
+      {
+        "title": "V.C. Andrews' Dollanganger Saga",
+        "year": "2014",
+        "kind": "TV"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "amybeth-mcnulty": {
     "name": "Amybeth McNulty",
-    "description": "Amybeth McNulty plays Vickie in Stranger Things (2016).",
-    "other": []
+    "description": "Amybeth McNulty plays Vickie in Stranger Things (2016). Other films and TV include Stranger Things, Morgan, Anne with an E and She Came Back.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Morgan",
+        "year": "2016",
+        "kind": "film"
+      },
+      {
+        "title": "Anne with an E",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "She Came Back",
+        "year": "2024",
+        "kind": "film"
+      }
+    ]
   },
   "anniston-price": {
     "name": "Anniston Price",
@@ -32107,13 +33284,55 @@
   },
   "shannon-purser": {
     "name": "Shannon Purser",
-    "description": "Shannon Purser plays Barbara Holland in Stranger Things (2016).",
-    "other": []
+    "description": "Shannon Purser plays Barbara Holland in Stranger Things (2016). Other films and TV include Stranger Things, Wish Upon, Riverdale and Sierra Burgess Is a Loser.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Wish Upon",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "Riverdale",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Sierra Burgess Is a Loser",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
   },
   "andrey-ivchenko": {
     "name": "Andrey Ivchenko",
-    "description": "Andrey Ivchenko plays Grigori in Stranger Things (2016).",
-    "other": []
+    "description": "Andrey Ivchenko plays Grigori in Stranger Things (2016). Other films and TV include Stranger Things, Lucifer, xXx: Return of Xander Cage and The Best Man.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Lucifer",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "xXx: Return of Xander Cage",
+        "year": "2017",
+        "kind": "film"
+      },
+      {
+        "title": "The Best Man",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
   },
   "mark-steger": {
     "name": "Mark Steger",
@@ -32128,8 +33347,29 @@
   },
   "alex-breaux": {
     "name": "Alex Breaux",
-    "description": "Alex Breaux plays Lieutenant Robert Akers in Stranger Things (2016).",
-    "other": []
+    "description": "Alex Breaux plays Lieutenant Robert Akers in Stranger Things (2016). Other films and TV include Stranger Things, Joe Pickett, Waco: The Aftermath and American Primeval.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Joe Pickett",
+        "year": "2021",
+        "kind": "TV"
+      },
+      {
+        "title": "Waco: The Aftermath",
+        "year": "2023",
+        "kind": "TV"
+      },
+      {
+        "title": "American Primeval",
+        "year": "2025",
+        "kind": "TV"
+      }
+    ]
   },
   "jake-connelly": {
     "name": "Jake Connelly",
@@ -32148,13 +33388,55 @@
   },
   "myles-truitt": {
     "name": "Myles Truitt",
-    "description": "Myles Truitt plays Patrick McKinney in Stranger Things (2016).",
-    "other": []
+    "description": "Myles Truitt plays Patrick McKinney in Stranger Things (2016). Other films and TV include Stranger Things, The New Edition Story, Dragged Across Concrete and Kin.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "The New Edition Story",
+        "year": "2017",
+        "kind": "TV"
+      },
+      {
+        "title": "Dragged Across Concrete",
+        "year": "2018",
+        "kind": "film"
+      },
+      {
+        "title": "Kin",
+        "year": "2018",
+        "kind": "film"
+      }
+    ]
   },
   "francesca-reale": {
     "name": "Francesca Reale",
-    "description": "Francesca Reale plays Heather Holloway in Stranger Things (2016).",
-    "other": []
+    "description": "Francesca Reale plays Heather Holloway in Stranger Things (2016). Other films and TV include Stranger Things, Do Revenge, Strange World and Parachute.",
+    "other": [
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      },
+      {
+        "title": "Do Revenge",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Strange World",
+        "year": "2022",
+        "kind": "film"
+      },
+      {
+        "title": "Parachute",
+        "year": "2023",
+        "kind": "film"
+      }
+    ]
   },
   "nikola-djuricko": {
     "name": "Nikola Djuricko",
@@ -32203,13 +33485,55 @@
   },
   "jake-busey": {
     "name": "Jake Busey",
-    "description": "Jake Busey plays Bruce in Stranger Things (2016).",
-    "other": []
+    "description": "Jake Busey plays Bruce in Stranger Things (2016). Other films and TV include The Frighteners, Starship Troopers, Enemy of the State and Stranger Things.",
+    "other": [
+      {
+        "title": "The Frighteners",
+        "year": "1996",
+        "kind": "film"
+      },
+      {
+        "title": "Starship Troopers",
+        "year": "1997",
+        "kind": "film"
+      },
+      {
+        "title": "Enemy of the State",
+        "year": "1998",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "cary-elwes": {
     "name": "Cary Elwes",
-    "description": "Cary Elwes plays Mayor Larry Kline in Stranger Things (2016).",
-    "other": []
+    "description": "Cary Elwes plays Mayor Larry Kline in Stranger Things (2016). Other films and TV include The Princess Bride, Robin Hood: Men in Tights, Saw and Stranger Things.",
+    "other": [
+      {
+        "title": "The Princess Bride",
+        "year": "1987",
+        "kind": "film"
+      },
+      {
+        "title": "Robin Hood: Men in Tights",
+        "year": "1993",
+        "kind": "film"
+      },
+      {
+        "title": "Saw",
+        "year": "2004",
+        "kind": "film"
+      },
+      {
+        "title": "Stranger Things",
+        "year": "2016",
+        "kind": "TV"
+      }
+    ]
   },
   "michael-park": {
     "name": "Michael Park",
