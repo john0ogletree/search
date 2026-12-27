@@ -4,6 +4,12 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-27
 
+### 02:55 ET
+
+- Add a fifth other work page: The Lord of the Rings: The Return of the King (2003), directed by Peter Jackson, in `data/works.json`, with its description and 24 cast members with roles. Add 1 new person to `data/cast.json` (John Noble). Add The Return of the King to the other work of the cast members from the earlier pages, and update their descriptions to name all of their Lord of the Rings films. Bump the cache to `search-page-v28` and update the README.
+
+## 2026-12-27
+
 ### 02:50 ET
 
 - Move the MCU film cast lists out of `data/mcu.json` into `data/mcu-cast.json`, keyed by film slug, so the search page does not load the cast lists. `film.js` and `person.js` now read `data/mcu-cast.json`. Keep the new file in the offline cache, bump the cache to `search-page-v27` and update the README.
