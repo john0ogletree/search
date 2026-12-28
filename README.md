@@ -32,7 +32,7 @@ Each entry has a title, year, kind (`film`, `TV`, or `song`), category, an optio
 Films and TV titles link to their IMDb title page, a JustWatch search, a Wikipedia search, and a YouTube trailer search. IMDb is a film and TV information site. JustWatch searches where to watch. Wikipedia is an online encyclopedia.
 Songs link to YouTube, Spotify, Apple Music, and a Wikipedia search. Songs do not have IMDb or JustWatch links because those sites do not have pages for most songs.
 
-The poster and cover pictures are 250 px (pixels) WebP images, saved at quality level 80, about 2.7 MB in all. They come from the English Wikipedia article for each title and are stored in `posters/` under the entry id.
+The poster and cover pictures are WebP images at most 250 px (pixels) wide, saved at quality level 80, about 2.7 MB in all. They come from the English Wikipedia article for each title and are stored in `posters/` under the entry id.
 They are used only to identify the entry. The rights stay with their owners. Films use their poster, songs use their single or album cover, and TV shows use their title card or logo.
 
 ## How the page works
@@ -41,7 +41,7 @@ The site is one plain page. It loads the catalog data file (`data/catalog.json`,
 It shows 16 cards per page, in four rows of four, at every screen width.
 
 With an empty search box, the entries are in this order: MCU films in release order, then other films and TV by year, then music by year.
-Typing looks for every typed word in the title, year, category, and the short note. Results stay in the same group order, with the best match first within each group.
+Typing looks for every typed word in the title, year, kind, category, and the short note. Results stay in the same group order, with the best match first within each group.
 The **Previous** and **Next** buttons under the page count move between pages. They are hidden when there is one page. A new search starts on page 1.
 The `/` key jumps to the search box. Escape clears it. The page keeps the query in the address bar as `?q=`, so a search link can be shared.
 
@@ -74,10 +74,10 @@ The search box, clear button, pager buttons, result cards, and links are at leas
 - `index.html` — the catalog page.
 - `search.js` — the search that narrows the list, splitting the list into pages (16 cards per page), the result cards with the poster image and links, the `/` key, and starting the offline helper. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta`, `image`, and `links` (`name` and `url`).
-- `posters/` — one 250 px WebP poster, title card, or cover image for each entry, named by entry id. Each comes from the English Wikipedia page for that title.
+- `posters/` — one WebP poster, title card, or cover image for each entry, named by entry id. Each is at most 250 px wide and comes from the English Wikipedia page for that title.
 - `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v51`.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
-- `404.html` — the shared not-found page.
+- `404.html` — the not-found page for the catalog.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
 - `CHANGELOG.md` — notable changes to the site.
 
