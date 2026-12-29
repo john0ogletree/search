@@ -3,9 +3,9 @@
 // network answers first when there is one, and a changed file shows on the
 // next visit.
 
-const CACHE = 'search-page-v51';
+const CACHE = 'search-page-v52';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://js.jao.life/site.js?v=1';
+const SITE = 'https://js.jao.life/site.js?v=2';
 const FILES = ['./', './index.html', './search.js', './data/catalog.json'];
 
 // Download every poster in the catalog into the cache, so an offline reload

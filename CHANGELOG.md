@@ -2,6 +2,12 @@
 
 Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-29
+
+### 18:08 ET
+
+- Convert the catalog page from defined class names to utility classes from `kernel.css`, and use the shared utility footer and 404 page. The layout and look stay the same. Bump the offline cache to `search-page-v52`, load `site.js?v=2`, and update the README.
+
 ## 2026-12-27
 
 ### 17:42 ET

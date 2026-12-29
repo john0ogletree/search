@@ -105,12 +105,12 @@
   function buildCard(hit) {
     var item = hit.item;
     var card = document.createElement('li');
-    card.className = 'search-result-card';
+    card.className = 'flex flex-col gap-4px min-w-0 min-h-44px p-12px-14px border-1px-solid-var-line rounded-12px bg-surface color-text-primary underline-none transition-border-bg-0-15s-ease hover-border-accent hover-bg-surface-hover focus-visible-outline-2px-solid-var-accent motion-reduce:transition-none-2 max-w-600:gap-2px max-w-600:p-4px max-w-600:rounded-9px max-w-360:p-2px';
     if (item.kind) card.setAttribute('data-kind', item.kind);
 
     if (item.image) {
       var poster = document.createElement('img');
-      poster.className = 'search-result-poster';
+      poster.className = 'block w-full aspect-2-3 m-0-0-4px rounded-8px bg-surface-hover object-contain max-w-600:mb-3px max-w-600:rounded-6px' + (item.kind === 'tv' ? ' aspect-16-9' : item.kind === 'song' ? ' aspect-1-1' : '');
       poster.src = './' + item.image;
       poster.alt = '';
       poster.loading = 'lazy';
@@ -119,28 +119,28 @@
     }
 
     var site = document.createElement('span');
-    site.className = 'search-result-site';
+    site.className = 'text-accent text-12px weight-700 tracking-06em uppercase wrap-anywhere max-w-600:tracking-0-01em';
     site.textContent = item.category;
     card.appendChild(site);
 
     var title = document.createElement('span');
-    title.className = 'search-result-title';
+    title.className = 'text-clamp-12px-calc-4px-1-3vw-16px weight-650 leading-1-3 wrap-anywhere max-w-600:text-12px max-w-600:leading-1-25';
     title.textContent = item.name;
     card.appendChild(title);
 
     if (item.meta) {
       var meta = document.createElement('span');
-      meta.className = 'search-result-snippet';
+      meta.className = 'color-text-secondary text-clamp-12px-calc-7px-0-7vw-13px leading-1-45 wrap-anywhere max-w-600:text-12px max-w-600:leading-1-35';
       meta.textContent = item.meta;
       card.appendChild(meta);
     }
 
     var links = document.createElement('span');
-    links.className = 'film-cast-other';
+    links.className = 'flex flex-wrap gap-x-8px text-max-12px-calc-11px-0-2vw leading-1-3 wrap-anywhere max-w-600:text-12px max-w-600:gap-x-6px';
     item.links.forEach(function (link, i) {
       if (i > 0) links.appendChild(document.createTextNode(' '));
       var a = document.createElement('a');
-      a.className = 'film-cast-name';
+      a.className = 'inline-flex items-center self-flex-start min-h-44px min-w-0 max-w-100pct color-text-primary text-12px weight-700 leading-1-25 whitespace-normal wrap-anywhere underline underline-offset-18em hover-decoration-2px max-w-600:weight-600 max-w-600:whitespace-nowrap max-w-600:wrap-normal max-w-270:whitespace-normal max-w-270:wrap-anywhere';
       a.href = String(link.url || '#');
       a.target = '_blank';
       a.rel = 'noopener noreferrer';
@@ -225,7 +225,7 @@
     var shown = ordered.slice(start, start + PAGE_SIZE);
 
     var rows = document.createElement('ul');
-    rows.className = 'search-results';
+    rows.className = 'grid grid-template-columns-repeat-4-minmax-0-1fr gap-10px m-12px-0-0 p-0 list-none max-w-600:gap-4px max-w-360:gap-3px';
     shown.forEach(function (hit) {
       rows.appendChild(buildCard(hit));
     });
