@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Point the page share card at the `jao-og` repo, update README, and bump the page cache to `search-page-v57`.
+
 ### 14:38 ET
 
 - Update the remaining jao.life labels and description text to use the GitHub Pages addresses, and bump the saved copy to `search-page-v56`.
