@@ -4,6 +4,9 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 12:47 ET
+
+- Load icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and bump the saved copy to `search-page-v54`.
 ### 12:18 ET
 
 - Bump the saved copy to `search-page-v53` so the page picks up the semantic style sheets.
