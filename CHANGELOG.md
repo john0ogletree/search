@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Bump the saved copy to `search-page-v53` so the page picks up the semantic style sheets.
+
 ### 10:01 ET
 
 - Load the page style sheet `search.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `search-page-v52`.
