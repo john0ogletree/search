@@ -45,7 +45,7 @@ Typing looks for every typed word in the title, year, kind, category, and the sh
 The **Previous** and **Next** buttons under the page count move between pages. They are hidden when there is one page. A new search starts on page 1.
 The `/` key jumps to the search box. Escape clears it. The page keeps the query in the address bar as `?q=`, so a search link can be shared.
 
-Every page shows a work-in-progress notice: a box under the heading and a line in the footer. The notice uses utility classes from `kernel.css`.
+Every page shows a work-in-progress notice: a box under the heading and a line in the footer. The notice uses the `.search-wip` rule in `kernel.css`.
 The links open other sites in a new tab. The site has no accounts, no analytics, and no tracking.
 It has no film, cast, work, or music detail pages, and no cast lists.
 
@@ -54,11 +54,11 @@ It has no film, cast, work, or music detail pages, and no cast lists.
 The page sets no cookies, has no analytics, and runs no trackers.
 The only saved choice is the theme, kept in this browser only, in local storage under `jao-theme`.
 
-A service worker keeps the page, the script, the catalog data, the shared style sheet, and the shared helper script for offline use in the saved copy `search-page-v52`.
+A service worker keeps the page, the script, the catalog data, the shared style sheet, and the shared helper script for offline use in the saved copy `search-page-v51`.
 It also downloads every poster image into that saved copy when the copy is first set up, so an offline reload works right after the first visit.
 The page's own files and the shared files are asked for from the internet first, so a changed file shows on the next visit.
 
-The footer has an About this site note, a note that the information comes from public sources, the updated date, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=2`.
+The footer has an About this site note, a note that the information comes from public sources, the updated date, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
 
 The tab icon, home-screen icons, and share card are in the `media` repo at `media.jao.life/jao/`.
 
@@ -75,7 +75,7 @@ The search box, clear button, pager buttons, result cards, and links are at leas
 - `search.js` — the search that narrows the list, splitting the list into pages (16 cards per page), the result cards with the poster image and links, the `/` key, and starting the offline helper. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta`, `image`, and `links` (`name` and `url`).
 - `posters/` — one WebP poster, title card, or cover image for each entry, named by entry id. Each is at most 250 px wide and comes from the English Wikipedia page for that title.
-- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v52`.
+- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v51`.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the not-found page for the catalog.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
