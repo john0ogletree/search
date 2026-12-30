@@ -3,10 +3,10 @@
 // network answers first when there is one, and a changed file shows on the
 // next visit.
 
-const CACHE = 'search-page-v54';
-const CSS = 'https://css.jao.life/kernel.css';
-const PAGE_CSS = 'https://css.jao.life/search.css';
-const SITE = 'https://js.jao.life/site.js?v=1';
+const CACHE = 'search-page-v55';
+const CSS = 'https://john0ogletree.github.io/css/kernel.css';
+const PAGE_CSS = 'https://john0ogletree.github.io/css/search.css';
+const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
 const FILES = ['./', './index.html', './search.js', './data/catalog.json'];
 
 // Download every poster in the catalog into the cache, so an offline reload

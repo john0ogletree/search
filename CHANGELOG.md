@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 13:51 ET
+
+- Move Search to `https://john0ogletree.github.io/search/`, remove the custom domain and CNAME file, update manifest links, and bump the saved copy to `search-page-v55`.
+
 ### 12:47 ET
 
 - Load icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and bump the saved copy to `search-page-v54`.

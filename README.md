@@ -1,6 +1,6 @@
-# search.jao.life
+# john0ogletree.github.io/search
 
-A catalog of films, TV, and music with links to where you can learn more or watch, at [search.jao.life](https://search.jao.life).
+A catalog of films, TV, and music with links to where you can learn more or watch, at [john0ogletree.github.io/search](https://john0ogletree.github.io/search).
 
 ## In plain words
 
@@ -54,13 +54,13 @@ It has no film, cast, work, or music detail pages, and no cast lists.
 The page sets no cookies, has no analytics, and runs no trackers.
 The only saved choice is the theme, kept in this browser only, in local storage under `jao-theme`.
 
-A service worker keeps the page, the script, the catalog data, the shared style sheets, and the shared helper script for offline use in the saved copy `search-page-v54`.
+A service worker keeps the page, the script, the catalog data, the shared style sheets, and the shared helper script for offline use in the saved copy `search-page-v55`.
 It also downloads every poster image into that saved copy when the copy is first set up, so an offline reload works right after the first visit.
 The page's own files and the shared files are asked for from the internet first, so a changed file shows on the next visit.
 
-The footer has an About this site note, a note that the information comes from public sources, the updated date, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `js.jao.life/site.js?v=1`.
+The footer has an About this site note, a note that the information comes from public sources, the updated date, links to `jao.life`, Updates, and the privacy policy, and the **Auto / Light / Dark** theme switch from `john0ogletree.github.io/js/site.js?v=1`.
 
-The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/jao/`. The share card is in the `media` repo at `media.jao.life/jao/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/jao/`. The share card is in the `media` repo at `john0ogletree.github.io/media/jao/`.
 
 ## Screen sizes
 
@@ -75,10 +75,9 @@ The search box, clear button, pager buttons, result cards, and links are at leas
 - `search.js` — the search that narrows the list, splitting the list into pages (16 cards per page), the result cards with the poster image and links, the `/` key, and starting the offline helper. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta`, `image`, and `links` (`name` and `url`).
 - `posters/` — one WebP poster, title card, or cover image for each entry, named by entry id. Each is at most 250 px wide and comes from the English Wikipedia page for that title.
-- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v54`.
+- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v55`.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the not-found page for the catalog.
-- `CNAME` — the file that holds the site's web address for GitHub Pages.
 - `CHANGELOG.md` — notable changes to the site.
 
 ## History
