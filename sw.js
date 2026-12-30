@@ -3,7 +3,7 @@
 // network answers first when there is one, and a changed file shows on the
 // next visit.
 
-const CACHE = 'search-page-v55';
+const CACHE = 'search-page-v56';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/search.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';
