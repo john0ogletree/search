@@ -54,7 +54,7 @@ It has no film, cast, work, or music detail pages, and no cast lists.
 The page sets no cookies, has no analytics, and runs no trackers.
 The only saved choice is the theme, kept in this browser only, in local storage under `jao-theme`.
 
-A service worker keeps the page, the script, the catalog data, the shared style sheets, and the shared helper script for offline use in the saved copy `search-page-v57`.
+A service worker keeps the page, the script, the catalog data, the shared style sheets, and the shared helper script for offline use in the saved copy `search-page-v58`.
 It also downloads every poster image into that saved copy when the copy is first set up, so an offline reload works right after the first visit.
 The page's own files and the shared files are asked for from the internet first, so a changed file shows on the next visit.
 
@@ -64,7 +64,7 @@ The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.gith
 
 ## Screen sizes
 
-The page is one centered column at every width, on phones and on desktop, with 16 result cards on each page in four rows of four.
+The page fills the screen at every width, on phones and on desktop, with 16 result cards on each page in four rows of four.
 On small screens, the cards use narrower gaps and padding, and text stays at 12 px or larger. In-page rows stay four cards wide on phones too.
 At 320 px, the link names stay on one line instead of breaking in the middle. Below 270 px, they may wrap.
 The search box, clear button, pager buttons, result cards, and links are at least 44 px tall. The page has no sideways scroll on phones.
@@ -75,7 +75,7 @@ The search box, clear button, pager buttons, result cards, and links are at leas
 - `search.js` — the search that narrows the list, splitting the list into pages (16 cards per page), the result cards with the poster image and links, the `/` key, and starting the offline helper. It reads `data/catalog.json`.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta`, `image`, and `links` (`name` and `url`).
 - `posters/` — one WebP poster, title card, or cover image for each entry, named by entry id. Each is at most 250 px wide and comes from the English Wikipedia page for that title.
-- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v57`.
+- `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v58`.
 - `manifest.webmanifest` — the web manifest. It gives the site its name, colours, and icons for the home screen.
 - `404.html` — the not-found page for the catalog.
 - `CHANGELOG.md` — notable changes to the site.

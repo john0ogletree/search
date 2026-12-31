@@ -2,6 +2,12 @@
 
 Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-31
+
+### 15:17 ET
+
+- Make the Search page fill the screen width by dropping the 760 px width cap in `search.css`, update the README, and bump the cache to `search-page-v58`.
+
 ## 2026-12-30
 
 ### 16:31 ET
