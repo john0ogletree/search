@@ -49,14 +49,18 @@ Every page shows a work-in-progress notice: a box under the heading and a line i
 The links open other sites in a new tab. The site has no accounts, no analytics, and no tracking.
 It has no film, cast, work, or music detail pages, and no cast lists.
 
-## Search box for link pages
+## Search box for every page
 
 `search.embed.js` adds a search box to a link page, such as john0ogletree.github.io/Link-in-bio. One script tag is enough: `<script src="https://john0ogletree.github.io/search/search.embed.js" async></script>`.
-The script adds a search field above the `.filter-row` buttons and narrows the `.link-card` cards in `#linksGrid` as you type. It looks in each card's words and in the title words of its badge, such as `Android 16 · Baklava`. Every typed word must match.
+On john0ogletree.github.io/Link-in-bio it adds a search field above the `.filter-row` buttons and narrows the `.link-card` cards in `#linksGrid`. It looks in each card's words and in the title words of its badge, such as `Android 16 · Baklava`. Every typed word must match.
+On the Pictures and Icons pages it filters the cards in each `.grid`.
+On the Updates page it filters the change entries in `.updates-entry` and hides empty date blocks and sections.
+On other pages with no list it highlights the matching words in the page text.
+It does nothing when the page already has a search box, such as the Search and Reviews pages, or on a game page.
 It works with the group filter buttons: a card shows only when its group and the search both match. The clear button empties the field, and Escape clears it too.
 Press `/` to jump to the search box when you are not typing in another field. On a device with a mouse or trackpad, a small `/` key hint shows inside the empty field.
 As you type, a short list of suggestions shows under the field, up to six card titles and badge names such as `Android 16 Baklava`. Pick one with the arrow keys and Enter or Tab, or tap it. Escape clears the field and closes the list.
-It keeps nothing, sets no cookies, and makes no network requests. The host page styles it with the `.bio-search` rules in `links.css`.
+It keeps nothing, sets no cookies, and makes no network requests. Its styles are the `.bio-search` rules in `kernel.css`.
 
 ## Privacy and offline use
 

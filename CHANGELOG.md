@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 17:03 ET
+
+- Make `search.embed.js` work on every other site: filter the picture and icon cards, filter the updates entries, and highlight matching words in the page text on pages with no list. Add a check so it does nothing when a search box is already on the page. Move its styles to `kernel.css` and update the README.
+
 ### 16:48 ET
 
 - Add autocomplete to the link search box in `search.embed.js`. A short list of card titles and badge names shows under the field as you type, and you can pick one with the arrow keys and Enter or Tab, or with a tap. Update the README.
