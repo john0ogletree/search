@@ -221,6 +221,11 @@
     }
 
     function updateList() {
+      if (document.activeElement !== input) {
+        options = [];
+        closeList();
+        return;
+      }
       var query = input.value.trim().toLowerCase();
       var words = query ? query.split(/\s+/).filter(Boolean) : [];
       var found = [];
@@ -485,6 +490,13 @@
       input.value = '';
       run();
       input.focus();
+    });
+
+    // A press anywhere outside the search box closes the suggestion list, so
+    // it never covers a filter button or a link.
+    document.addEventListener('pointerdown', function (event) {
+      var target = event.target;
+      if (!target || !box.contains(target)) closeList();
     });
 
     // The filter buttons change the group on their own. This works out the

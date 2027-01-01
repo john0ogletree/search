@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 17:24 ET
+
+- Close the suggestion list when you press outside the search box, and only show it while the search field has focus, so it never covers a filter button.
+
 ### 17:20 ET
 
 - Skip web address labels in the picture and icon suggestions.
