@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 16:38 ET
+
+- Add the `/` key to jump to the search box in `search.embed.js`, keep Escape to clear it, and show a small `/` key hint inside the empty field on a device with a mouse or trackpad. Update the README.
+
 ### 16:24 ET
 
 - Add `search.embed.js`, a search box that link pages load to narrow their link cards. It searches the card words and badge words, works with the group filter buttons, and keeps nothing. Note it in the README.

@@ -99,9 +99,18 @@
     clearIcon.appendChild(x2);
     clearBtn.appendChild(clearIcon);
 
+    // A small / hint shows inside the empty field on a device with a mouse or
+    // trackpad, so it stays out of the way on a touch screen.
+    var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+    var keyHint = document.createElement('kbd');
+    keyHint.className = 'bio-search-key';
+    keyHint.setAttribute('aria-hidden', 'true');
+    keyHint.textContent = '/';
+
     box.appendChild(icon);
     box.appendChild(input);
     box.appendChild(clearBtn);
+    box.appendChild(keyHint);
 
     var status = document.createElement('p');
     status.className = 'bio-search-status';
@@ -137,6 +146,7 @@
 
       if (noResults) noResults.style.display = shown === 0 ? 'block' : 'none';
       clearBtn.hidden = input.value === '';
+      keyHint.hidden = !(finePointer && input.value === '');
       status.textContent = query ? (shown === 1 ? '1 link matches.' : shown + ' links match.') : '';
     }
 
@@ -162,6 +172,18 @@
       var target = event.target;
       if (target && target.closest && target.closest('.filter-chip')) apply();
     });
+
+    // The / key jumps to the search box, like a browser search bar. It does
+    // nothing while you type in another field.
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey) return;
+      var target = event.target;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.tagName === 'SELECT' || target.isContentEditable)) return;
+      event.preventDefault();
+      input.focus();
+    });
+
+    keyHint.hidden = !finePointer;
   }
 
   if (document.readyState === 'loading') {

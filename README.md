@@ -54,6 +54,7 @@ It has no film, cast, work, or music detail pages, and no cast lists.
 `search.embed.js` adds a search box to a link page, such as john0ogletree.github.io/Link-in-bio. One script tag is enough: `<script src="https://john0ogletree.github.io/search/search.embed.js" async></script>`.
 The script adds a search field above the `.filter-row` buttons and narrows the `.link-card` cards in `#linksGrid` as you type. It looks in each card's words and in the title words of its badge, such as `Android 16 · Baklava`. Every typed word must match.
 It works with the group filter buttons: a card shows only when its group and the search both match. The clear button empties the field, and Escape clears it too.
+Press `/` to jump to the search box when you are not typing in another field. On a device with a mouse or trackpad, a small `/` key hint shows inside the empty field.
 It keeps nothing, sets no cookies, and makes no network requests. The host page styles it with the `.bio-search` rules in `links.css`.
 
 ## Privacy and offline use
