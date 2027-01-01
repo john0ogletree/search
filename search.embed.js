@@ -32,6 +32,27 @@
       textByCard.set(card, parts.join(' ').toLowerCase().replace(/\s+/g, ' '));
     });
 
+    // The words the search suggests as you type: each card title and each
+    // badge name, such as "Android 16 Baklava".
+    var suggestions = [];
+    var seenSuggestion = {};
+    function addSuggestion(text) {
+      if (!text) return;
+      var key = text.toLowerCase();
+      if (seenSuggestion[key]) return;
+      seenSuggestion[key] = true;
+      suggestions.push(text);
+    }
+    cards.forEach(function (card) {
+      var title = card.querySelector('.bio-link-title');
+      if (title) addSuggestion((title.textContent || '').trim());
+      var badges = card.querySelectorAll('.badge');
+      for (var i = 0; i < badges.length; i += 1) {
+        var name = badges[i].getAttribute('title') || badges[i].textContent || '';
+        addSuggestion(name.replace(/\s*·\s*/g, ' ').replace(/\s+/g, ' ').trim());
+      }
+    });
+
     // Build the search box.
     var wrap = document.createElement('div');
     wrap.className = 'bio-search';
@@ -118,9 +139,85 @@
     status.setAttribute('role', 'status');
     status.setAttribute('aria-live', 'polite');
 
+    // The list of suggestions under the field.
+    var list = document.createElement('ul');
+    list.className = 'bio-search-list';
+    list.id = 'linkSearchList';
+    list.setAttribute('role', 'listbox');
+    list.setAttribute('aria-label', 'Search suggestions');
+    list.hidden = true;
+    box.appendChild(list);
+    input.setAttribute('aria-controls', 'linkSearchList');
+    input.setAttribute('aria-autocomplete', 'list');
+    input.setAttribute('aria-expanded', 'false');
+
     wrap.appendChild(box);
     wrap.appendChild(status);
     filterRow.parentNode.insertBefore(wrap, filterRow);
+
+    var options = [];
+    var activeIndex = -1;
+
+    function closeList() {
+      list.hidden = true;
+      list.textContent = '';
+      options = [];
+      activeIndex = -1;
+      input.setAttribute('aria-expanded', 'false');
+      input.removeAttribute('aria-activedescendant');
+    }
+
+    function renderList() {
+      list.textContent = '';
+      if (!options.length) {
+        closeList();
+        return;
+      }
+      options.forEach(function (text, i) {
+        var item = document.createElement('li');
+        item.className = 'bio-search-option';
+        item.id = 'linkSearchOption' + i;
+        item.setAttribute('role', 'option');
+        item.setAttribute('aria-selected', i === activeIndex ? 'true' : 'false');
+        item.textContent = text;
+        // Keep the field focused so the click picks the option.
+        item.addEventListener('mousedown', function (event) { event.preventDefault(); });
+        item.addEventListener('click', function () { choose(i); });
+        list.appendChild(item);
+      });
+      list.hidden = false;
+      input.setAttribute('aria-expanded', 'true');
+      if (activeIndex >= 0) input.setAttribute('aria-activedescendant', 'linkSearchOption' + activeIndex);
+      else input.removeAttribute('aria-activedescendant');
+    }
+
+    function updateList() {
+      var query = input.value.trim().toLowerCase();
+      var words = query ? query.split(/\s+/).filter(Boolean) : [];
+      var found = [];
+      if (words.length) {
+        suggestions.forEach(function (text) {
+          var low = text.toLowerCase();
+          if (low === query) return;
+          if (words.every(function (word) { return low.indexOf(word) !== -1; })) found.push(text);
+        });
+        // Words that start with the typed text come first.
+        var starts = found.filter(function (text) { return text.toLowerCase().indexOf(query) === 0; });
+        var rest = found.filter(function (text) { return text.toLowerCase().indexOf(query) !== 0; });
+        found = starts.concat(rest).slice(0, 6);
+      }
+      options = found;
+      activeIndex = -1;
+      renderList();
+    }
+
+    function choose(i) {
+      if (i < 0 || i >= options.length) return;
+      input.value = options[i];
+      apply();
+      closeList();
+      input.focus();
+    }
 
     function activeFilter() {
       var chip = document.querySelector('.filter-chip[aria-pressed="true"]');
@@ -148,15 +245,33 @@
       clearBtn.hidden = input.value === '';
       keyHint.hidden = !(finePointer && input.value === '');
       status.textContent = query ? (shown === 1 ? '1 link matches.' : shown + ' links match.') : '';
+      updateList();
     }
 
     input.addEventListener('input', apply);
     input.addEventListener('search', apply);
+    input.addEventListener('blur', closeList);
     input.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && input.value) {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        if (!options.length) return;
         event.preventDefault();
-        input.value = '';
-        apply();
+        var step = event.key === 'ArrowDown' ? 1 : -1;
+        activeIndex = (activeIndex + step + options.length) % options.length;
+        renderList();
+        list.children[activeIndex].scrollIntoView({ block: 'nearest' });
+      } else if (event.key === 'Enter' || event.key === 'Tab') {
+        if (event.key === 'Tab' && event.shiftKey) return;
+        if (!list.hidden && options.length) {
+          event.preventDefault();
+          choose(activeIndex >= 0 ? activeIndex : 0);
+        }
+      } else if (event.key === 'Escape') {
+        closeList();
+        if (input.value) {
+          event.preventDefault();
+          input.value = '';
+          apply();
+        }
       }
     });
 

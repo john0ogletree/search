@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 16:48 ET
+
+- Add autocomplete to the link search box in `search.embed.js`. A short list of card titles and badge names shows under the field as you type, and you can pick one with the arrow keys and Enter or Tab, or with a tap. Update the README.
+
 ### 16:38 ET
 
 - Add the `/` key to jump to the search box in `search.embed.js`, keep Escape to clear it, and show a small `/` key hint inside the empty field on a device with a mouse or trackpad. Update the README.
