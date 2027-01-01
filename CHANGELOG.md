@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 17:18 ET
+
+- Skip page changes inside the search box in the highlight watcher, so a tool page does not get stuck in a loop while it highlights.
+
 ### 17:03 ET
 
 - Make `search.embed.js` work on every other site: filter the picture and icon cards, filter the updates entries, and highlight matching words in the page text on pages with no list. Add a check so it does nothing when a search box is already on the page. Move its styles to `kernel.css` and update the README.

@@ -10,6 +10,7 @@
 (function () {
   'use strict';
 
+
   if (window.__jaoLinkSearch) return;
   window.__jaoLinkSearch = true;
 
@@ -397,11 +398,20 @@
       return marks;
     }
 
+    // Skip changes inside the search box itself, such as the status text, so
+    // they do not start the highlight work again.
+    function inSearchBox(node) {
+      var el = node && node.nodeType === 1 ? node : node && node.parentElement;
+      return !!(el && el.closest && el.closest('.bio-search'));
+    }
+
     if (mode === 'highlight' && highlightRoot && window.MutationObserver) {
-      observer = new MutationObserver(function () {
+      observer = new MutationObserver(function (records) {
         if (applying) return;
         var query = input.value.trim().toLowerCase();
         if (!query) return;
+        var relevant = records.some(function (record) { return !inSearchBox(record.target); });
+        if (!relevant) return;
         var words = query.split(/\s+/).filter(Boolean);
         var marks = runHighlight(words);
         setStatusCount(marks);
