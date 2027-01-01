@@ -69,7 +69,12 @@
         }
       });
     } else if (mode === 'grid') {
-      gridItems.forEach(function (item) { addSuggestion(item.textContent || ''); });
+      gridItems.forEach(function (item) {
+        var label = (item.textContent || '').replace(/\s+/g, ' ').trim();
+        // Skip labels that are web addresses, such as john0ogletree.github.io/icon.
+        if (label.indexOf('github.io') !== -1 || label.indexOf('http') !== -1 || label.indexOf('/') !== -1) return;
+        addSuggestion(label);
+      });
     }
 
     // Build the search box.

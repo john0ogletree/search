@@ -4,6 +4,10 @@ Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 17:20 ET
+
+- Skip web address labels in the picture and icon suggestions.
+
 ### 17:18 ET
 
 - Skip page changes inside the search box in the highlight watcher, so a tool page does not get stuck in a loop while it highlights.
