@@ -49,6 +49,13 @@ Every page shows a work-in-progress notice: a box under the heading and a line i
 The links open other sites in a new tab. The site has no accounts, no analytics, and no tracking.
 It has no film, cast, work, or music detail pages, and no cast lists.
 
+## Search box for link pages
+
+`search.embed.js` adds a search box to a link page, such as john0ogletree.github.io/Link-in-bio. One script tag is enough: `<script src="https://john0ogletree.github.io/search/search.embed.js" async></script>`.
+The script adds a search field above the `.filter-row` buttons and narrows the `.link-card` cards in `#linksGrid` as you type. It looks in each card's words and in the title words of its badge, such as `Android 16 · Baklava`. Every typed word must match.
+It works with the group filter buttons: a card shows only when its group and the search both match. The clear button empties the field, and Escape clears it too.
+It keeps nothing, sets no cookies, and makes no network requests. The host page styles it with the `.bio-search` rules in `links.css`.
+
 ## Privacy and offline use
 
 The page sets no cookies, has no analytics, and runs no trackers.
@@ -73,6 +80,7 @@ The search box, clear button, pager buttons, result cards, and links are at leas
 
 - `index.html` — the catalog page.
 - `search.js` — the search that narrows the list, splitting the list into pages (16 cards per page), the result cards with the poster image and links, the `/` key, and starting the offline helper. It reads `data/catalog.json`.
+- `search.embed.js` — the search box that other link pages load, such as john0ogletree.github.io/Link-in-bio, to narrow their link cards.
 - `data/catalog.json` — the catalog entries: `id`, `title`, `year`, `kind`, `category`, `order`, `meta`, `image`, and `links` (`name` and `url`).
 - `posters/` — one WebP poster, title card, or cover image for each entry, named by entry id. Each is at most 250 px wide and comes from the English Wikipedia page for that title.
 - `sw.js` — keeps the catalog page, the script, the catalog data, the shared files, and all poster images for offline use. The saved copy is named `search-page-v58`.

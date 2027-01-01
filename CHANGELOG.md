@@ -2,6 +2,12 @@
 
 Notable changes to search.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 16:24 ET
+
+- Add `search.embed.js`, a search box that link pages load to narrow their link cards. It searches the card words and badge words, works with the group filter buttons, and keeps nothing. Note it in the README.
+
 ## 2026-12-31
 
 ### 15:17 ET
